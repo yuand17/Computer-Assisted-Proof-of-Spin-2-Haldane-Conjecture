@@ -19,7 +19,7 @@ if [[ $(lean --version) != *'4.36.0,'* ]]; then
     exit 1
 fi
 lean --version
-modules=(SpinTwo SpinGate SpinRows SpinPrelude SpinTables SpinEnclosure SpinRayleigh SpinReflection SpinLog SpinRelay SpinGram SpinCrossing SpinStability SpinLong SpinOrdering SpinTransfer SpinInvariant SpinPressure SpinPhysical SpinRotation SpinSchedule SpinHamiltonian SpinBridge SpinResult SpinThermal SpinPurityResult)
+modules=(SpinTwo SpinGate SpinRows SpinPrelude SpinTables SpinEnclosure SpinRayleigh SpinReflection SpinLog SpinRelay SpinGram SpinCrossing SpinStability SpinLong SpinOrdering SpinTransfer SpinInvariant SpinPressure SpinPhysical SpinRotation SpinSchedule SpinHamiltonian SpinBridge SpinResult SpinThermal SpinPurityResult SpinPower SpinSpatialLimit)
 work=$(mktemp -d "${VERIFY_PARENT:-$HOME/research}/spin2-check.XXXXXXXX")
 for m in "${modules[@]}" Audit; do
     cp "$m.lean" "$work/"
@@ -63,14 +63,16 @@ batch SpinBridge
 batch SpinResult
 batch SpinThermal
 batch SpinPurityResult
+batch SpinPower
+batch SpinSpatialLimit
 # The inventory contains only #print commands, no additional theorems.
 lean -j2 --trust=0 -DwarningAsError=true Audit.lean > Audit.log 2>&1 || {
     cat Audit.log >&2
     exit 1
 }
 cat Audit.log
-[[ $(grep -c "^#print axioms " Audit.lean) == 108 ]]
-[[ $(wc -l < Audit.log) == 108 ]]
+[[ $(grep -c "^#print axioms " Audit.lean) == 120 ]]
+[[ $(wc -l < Audit.log) == 120 ]]
 if grep -Ev "^'SpinTwo[.][^']+' (does not depend on any axioms|depends on axioms: \[(propext|Classical[.]choice|Quot[.]sound)(, (propext|Classical[.]choice|Quot[.]sound))*\])$" Audit.log; then
     echo 'Unexpected axiom report' >&2
     exit 1

@@ -25,6 +25,8 @@ PASS SpinBridge
 PASS SpinResult
 PASS SpinThermal
 PASS SpinPurityResult
+PASS SpinPower
+PASS SpinSpatialLimit
 'SpinTwo.tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SpinTwo.exclude_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SpinTwo.spectral_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -133,34 +135,48 @@ PASS SpinPurityResult
 'SpinTwo.Chain.finite_of_purities' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SpinTwo.Chain.local_of_purities' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SpinTwo.Chain.periodic_of_purities' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinTwo.Purity.head_of_purity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinTwo.Purity.higher_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinTwo.Purity.normalized_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinTwo.Purity.numerator_of_list' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinTwo.Purity.denominator_of_list' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinTwo.Purity.crossing_algebra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinTwo.Chain.SpatialMomentLimits.toMomentLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinTwo.Chain.spatial_numerator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinTwo.Chain.spatial_denominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinTwo.Chain.spatial_wide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinTwo.Chain.spatial_triplet_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinTwo.Chain.periodic_from_spatial_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
 Axiom inventory passed.
-Replaying all 26 project modules over their imports.
+Replaying all 28 project modules over their imports.
 REPLAY SpinRows
 REPLAY SpinGate
 REPLAY SpinTwo
 REPLAY SpinPrelude
 REPLAY SpinTables
-REPLAY SpinEnclosure
 REPLAY SpinReflection
 REPLAY SpinRayleigh
+REPLAY SpinEnclosure
 REPLAY SpinRelay
 REPLAY SpinLog
 REPLAY SpinGram
 REPLAY SpinCrossing
 REPLAY SpinOrdering
-REPLAY SpinLong
 REPLAY SpinStability
 REPLAY SpinTransfer
+REPLAY SpinLong
 REPLAY SpinRotation
-REPLAY SpinPhysical
 REPLAY SpinInvariant
+REPLAY SpinPhysical
 REPLAY SpinPressure
 REPLAY SpinHamiltonian
 REPLAY SpinResult
 REPLAY SpinSchedule
 REPLAY SpinBridge
 REPLAY SpinPurityResult
+REPLAY SpinPower
 REPLAY SpinThermal
+REPLAY SpinSpatialLimit
 Project replay passed.
 replaying SpinTables with --fresh
 Fresh certificate replay passed.

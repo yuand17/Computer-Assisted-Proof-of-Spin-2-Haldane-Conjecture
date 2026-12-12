@@ -1,6 +1,6 @@
-import SpinPurityResult
+import SpinSpatialLimit
 
-/-! Inspect every named theorem in the 26 proof modules. -/
+/-! Inspect every named theorem in the 28 proof modules. -/
 #print axioms SpinTwo.tangent
 #print axioms SpinTwo.exclude_interval
 #print axioms SpinTwo.spectral_nonneg
@@ -109,3 +109,15 @@ import SpinPurityResult
 #print axioms SpinTwo.Chain.finite_of_purities
 #print axioms SpinTwo.Chain.local_of_purities
 #print axioms SpinTwo.Chain.periodic_of_purities
+#print axioms SpinTwo.Purity.head_of_purity
+#print axioms SpinTwo.Purity.higher_moment
+#print axioms SpinTwo.Purity.normalized_moment
+#print axioms SpinTwo.Purity.numerator_of_list
+#print axioms SpinTwo.Purity.denominator_of_list
+#print axioms SpinTwo.Purity.crossing_algebra
+#print axioms SpinTwo.Chain.SpatialMomentLimits.toMomentLimit
+#print axioms SpinTwo.Chain.spatial_numerator
+#print axioms SpinTwo.Chain.spatial_denominator
+#print axioms SpinTwo.Chain.spatial_wide
+#print axioms SpinTwo.Chain.spatial_triplet_cap
+#print axioms SpinTwo.Chain.periodic_from_spatial_limits
