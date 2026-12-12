@@ -12,14 +12,16 @@ Imagine a ring of atoms, each carrying spin 2. Each spin interacts with its two 
 
 On a ring of four sites the gap is exactly $J$, the interaction strength. What happens as we add more sites? Even if every finite ring has a positive gap, those gaps could get arbitrarily close to zero. The spin-2 Haldane conjecture predicts that a positive energy cost survives.
 
-Our manuscript, [*The periodic spin-two Haldane gap*](paper/spin2-en.pdf), presents a computer-assisted proof for independent review. For the isotropic Heisenberg antiferromagnet
+[OpenAI](https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/preprints/The-periodic-spin-one-Haldane-gap-September-24-2026/paper.pdf) proved Haldane’s conjecture for the spin-1 Heisenberg chain on even periodic rings. For spin 2, [Schollwöck and Jolicoeur](https://arxiv.org/abs/cond-mat/9501115) found early numerical evidence for a gap. Later estimates from [Todo and Kato’s quantum Monte Carlo study](https://arxiv.org/abs/cond-mat/9911047) and [Ueda and Kusakabe’s density matrix renormalization group study](https://arxiv.org/abs/1104.3633) agree on a gap of about $0.089J$. [Sirui Lu](https://github.com/LionSR/CertifiedGaps/blob/22b2759e0790197b83e2571b465aa8dc69ebc0be/models/spin2/README.md#L1180-L1185) showed that a specific upper bound on the partition function of a 256-site ring would imply a uniform gap, leaving that bound open.
+
+To our knowledge, [our manuscript](paper/spin2-en.pdf) gives the first proof of the spin-2 Haldane conjecture for the Heisenberg antiferromagnet on even periodic rings. For the isotropic Hamiltonian
 
 $$
 H_n=J\sum_{i=1}^{n}\mathbf S_i\cdot\mathbf S_{i+1},
 \qquad J>0,\qquad \mathbf S_{n+1}=\mathbf S_1,
 $$
 
-the proposed bound is
+our computer-assisted proof gives the uniform lower bound
 
 $$
 \boxed{\displaystyle
