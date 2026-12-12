@@ -1,0 +1,11 @@
+start 2026-12-12T12:55:27Z pid 3667005 cwd ROUND/workers/powers2 host 185 limit 200
+python -B -u fresh.py 6200
+branch 312 V,p,s slack in 1e-6 5976 238 253
+terminal 312 353 15016 time upper 40198 limit 43400
+branch 624 V,p,s slack in 1e-6 11702 836 588
+terminal 624 295 15764 time upper 41085 limit 43400
+branch 1248 V,p,s slack in 1e-6 11152 1183 1182
+terminal 1248 229 15940 time upper 40183 limit 43400
+all cases: gap > 1 / 6200
+elapsed_s 4.09 cpuuser 4.08 cpusys 0.00 peak_kib 14336
+end 2026-12-12T12:55:31Z rc 0

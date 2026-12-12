@@ -1,0 +1,7 @@
+branch 312 V,p,s slack in 1e-6 5976 238 253
+terminal 312 353 15016 time upper 40198 limit 43400
+branch 624 V,p,s slack in 1e-6 11702 836 588
+terminal 624 295 15764 time upper 41085 limit 43400
+branch 1248 V,p,s slack in 1e-6 11152 1183 1182
+terminal 1248 229 15940 time upper 40183 limit 43400
+all cases: gap > 1 / 6200

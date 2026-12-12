@@ -1,0 +1,25 @@
+start 2026-12-12T12:47:23Z pid 3663245 cwd ROUND host 185 limit 5200
+python -B -u replay/strict.py response 0:1:0 --seconds 4800
+intdot.py 2073f5dcbbd89593121199f02cb5f268757f901ea21952efe276dcc608a04db9
+intdot.cpp f24ddb3083eb63414b58c192d95c387270d7a6d077d1076c1229e3c8d9574260
+intdot.so 4eeb71e7de478465e98a8c9d5cc4b9fe4367a2623a4ef32befdb4ad657d2c9d7
+strict.py 1b3869e41fce226454e1b1871a09814f631057dc364a3da54037b74770c2eccc
+pid 3663272 cpu 5.3 free 784601554944
+0:1:0 left 1 res 9.58e-18 seconds 8.066 peak 282746880
+0:1:0 left 2 res 6.68e-17 seconds 33.068 peak 383188992
+0:1:0 right 1 res 9.58e-18 seconds 39.384 peak 383188992
+0:1:0 right 2 res 6.68e-17 seconds 64.937 peak 482701312
+0:1:0 base e62c3ae80d2191e0a6898194a565181cb44fbab6319e4703c00a829fc3612f55 columns 65bd226b17c9b120a2e55ae164dd216b3ddd057b78099d84c1bafb011070182d replay True seconds 65.282 peak 482701312
+0:1:0 tile 12 pairs 1 seconds 71.304 peak 482701312
+0:1:0 tile 22 pairs 1 seconds 82.171 peak 482701312
+0:1:0 tile 13 pairs 3 seconds 98.15 peak 482701312
+0:1:0 tile 23 pairs 3 seconds 151.206 peak 541495296
+0:1:0 tile 33 pairs 3 seconds 190.386 peak 541495296
+0:1:0 tile 14 pairs 1 seconds 199.804 peak 541495296
+0:1:0 tile 24 pairs 1 seconds 248.365 peak 541495296
+0:1:0 tile 34 pairs 1 seconds 301.064 peak 649912320
+0:1:0 tile 44 pairs 1 seconds 332.577 peak 649912320
+0:1:0 MATCH seconds 332.596 peak 649912320
+strict integer comparison passed response
+elapsed_s 339.83 cpuuser 337.85 cpusys 1.88 peak_kib 634680
+end 2026-12-12T12:53:03Z rc 0

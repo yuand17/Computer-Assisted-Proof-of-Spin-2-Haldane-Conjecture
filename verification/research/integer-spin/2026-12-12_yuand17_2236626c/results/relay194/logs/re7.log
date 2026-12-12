@@ -1,0 +1,18 @@
+start 2026-12-12T12:49:22Z pid 3429381 cwd ROUND host 194 limit 21000
+python -B -u replay/intdot.py relay --low 4 --high 4 --resume --tag records --seconds 20400
+intdot.py 2073f5dcbbd89593121199f02cb5f268757f901ea21952efe276dcc608a04db9
+intdot.cpp f24ddb3083eb63414b58c192d95c387270d7a6d077d1076c1229e3c8d9574260
+intdot.so adb4c5e33ea6c08e9b724c27094a5783847f1910de5124df058fcd8b3723f2da
+Five-point exact kernel, signed floors, norm and ball tests passed.
+0.35 pid 3429388 args ['replay/intdot.py', '--low', '4', '--high', '4', '--resume', '--tag', 'records', '--seconds', '20400'] free 961432813568 peak_KiB 85348
+1.11 building (4, -1) n r h 7203 58 36 peak_KiB 113124
+54.58 compression (4, -1) [42967097742, 42954953394] gram 45228 res 38871 peak_KiB 2063256
+270.61 insertions (4, -1) V W H errors / S 537751218 937298783 4653318 peak_KiB 3267688
+270.61 saved (4, -1) 34bd9cc57a7494aac285f6723a1046998f2533946fea6f1fadf6673f6938d31c peak_KiB 3267688
+270.64 building (4, 1) n r h 7310 64 41 peak_KiB 3267688
+305.39 compression (4, 1) [43620314864, 43568510735] gram 50490 res 41221 peak_KiB 4634956
+433.7 insertions (4, 1) V W H errors / S 645864958 1118654611 5287815 peak_KiB 4634956
+433.7 saved (4, 1) d8728c43a8a10215bbeafe7674abe6bf1048731cb98fa2cb5b1bfd84764f333e peak_KiB 4634956
+433.7 sectors 2 output ROUND/workers/relay2/records peak_KiB 4634956
+elapsed_s 434.82 cpuuser 420.23 cpusys 13.25 peak_kib 4634956
+end 2026-12-12T12:56:37Z rc 0

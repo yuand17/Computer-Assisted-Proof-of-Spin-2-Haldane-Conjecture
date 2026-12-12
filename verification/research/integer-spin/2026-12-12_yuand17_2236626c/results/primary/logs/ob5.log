@@ -1,0 +1,13 @@
+start 2026-12-12T12:02:56Z pid 3651997 cwd ROUND/workers/energy host 185 limit 8000
+python -B -u integer_blocks.py 5 --output ob5.json --record --resume --seconds 7200
+pid 3652027 cpu 2.2 free 788873416704
+5 -1 15149 start 0.0 133525504
+5 -1 15149 heads 0.0 133525504
+5 -1 15149 proposal 87.117 2080206848
+5 -1 15149 done bound 0.844144849269 265.068 2187337728
+5 1 15027 start 0.0 2187337728
+5 1 15027 heads 0.0 2187337728
+5 1 15027 proposal 83.064 2187337728
+5 1 15027 done bound 0.844143707958 250.17 2187337728
+elapsed_s 522.66 cpuuser 488.36 cpusys 34.77 peak_kib 2136072
+end 2026-12-12T12:11:39Z rc 0

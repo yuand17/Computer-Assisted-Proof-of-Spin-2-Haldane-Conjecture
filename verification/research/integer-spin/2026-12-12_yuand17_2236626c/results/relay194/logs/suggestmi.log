@@ -1,0 +1,9 @@
+start 2026-12-12T12:39:16Z pid 3427491 cwd ROUND host 194 limit 6000
+python -B -u workers/relay2/suggest.py --low 3 --high 4 --resume
+Proposals only, pid 3427511 scratch ROUND/scratch/relay
+(3, -1) count 128 large 87 seconds 190.43 peak_KiB 2692532 9524da603bd759e6f9fbf35b2152eba9c1cf8aae489ce3ad073396d2a7197f13
+(3, 1) count 119 large 83 seconds 326.89 peak_KiB 3405176 ef9cae087a28ed772fc26ade3357ed0fe7bd42314d3f9058055132e1ffffd2cf
+(4, -1) count 58 large 36 seconds 439.47 peak_KiB 3405176 c0f98ee5d1f6d19b0237e2824fee368c4c2732882e5feea9e4c5be8ad3cc14c4
+(4, 1) count 64 large 41 seconds 559.65 peak_KiB 3477776 170a0f9839e1c850e54a5ad37d8b22a5c099025d502c14a3154f0999f5105faa
+elapsed_s 560.66 cpuuser 549.34 cpusys 10.09 peak_kib 3477776
+end 2026-12-12T12:48:37Z rc 0

@@ -1,0 +1,12 @@
+Fresh generation logs accepted: 36
+s0e1.json Gram 115540 -> 2042 residual 85951 -> 3853
+s1e-1.json Gram 275242 -> 6816 residual 210437 -> 8495
+2026-12-12T14:12:31Z START 164 workers/relay2/endpoint.py --short CLEAN/retest/logs/short.log --records workers/relay2/records --terminal 164
+2026-12-12T14:12:38Z FINISH 164 0 7.083
+2026-12-12T14:12:38Z START 224_312 replay/build_step.py signs
+2026-12-12T14:12:39Z FINISH 224_312 0 1.001
+2026-12-12T14:12:39Z START pressure workers/pressure2/one_sign.py
+2026-12-12T14:12:39Z FINISH pressure 0 0.024
+2026-12-12T14:12:39Z START propagate replay/build_step.py propagate
+2026-12-12T14:12:39Z FINISH propagate 0 0.338
+PASS unmodified collect with the ordinary bounds and new proposals

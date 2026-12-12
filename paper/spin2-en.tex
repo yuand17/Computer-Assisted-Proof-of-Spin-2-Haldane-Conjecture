@@ -1,0 +1,1672 @@
+% !TeX encoding = UTF-8
+% Standalone manuscript. The bibliography and figures are embedded.
+% Run pdfLaTeX until references settle, or use Tectonic.
+\documentclass[11pt,letterpaper]{article}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage{lmodern}
+\else
+  \usepackage{fontspec}
+\fi
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,bm}
+\usepackage{microtype,booktabs,array,longtable}
+\usepackage{tikz}
+\IfFileExists{flafter.sty}{\usepackage{flafter}}{}
+\usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
+\IfFileExists{bookmark.sty}{\usepackage{bookmark}}{}
+\ifPDFTeX
+  \input{glyphtounicode}
+  \pdfgentounicode=1
+  \pdfglyphtounicode{tfm:lmsy10/negationslash}{0338}
+  \pdfglyphtounicode{tfm:lmsy10/mapsto}{21A6}
+  \pdfglyphtounicode{tfm:lmsy10/floorleft}{230A}
+  \pdfglyphtounicode{tfm:lmsy10/floorright}{230B}
+  \pdfglyphtounicode{tfm:lmsy10/ceilingleft}{2308}
+  \pdfglyphtounicode{tfm:lmsy10/ceilingright}{2309}
+  \pdfglyphtounicode{tfm:lmsy10/angbracketleft}{27E8}
+  \pdfglyphtounicode{tfm:lmsy10/angbracketright}{27E9}
+  \pdfglyphtounicode{tfm:lmsy10/bardbl}{2225}
+  \pdfglyphtounicode{tfm:lmex10/parenleftbig}{0028}
+  \pdfglyphtounicode{tfm:lmex10/parenrightbig}{0029}
+  \pdfglyphtounicode{tfm:lmex10/bracketleftbig}{005B}
+  \pdfglyphtounicode{tfm:lmex10/bracketrightbig}{005D}
+  \pdfglyphtounicode{tfm:lmex10/vextenddouble}{2225}
+  \pdfglyphtounicode{tfm:lmex10/parenleftbigg}{0028}
+  \pdfglyphtounicode{tfm:lmex10/parenrightbigg}{0029}
+  \pdfglyphtounicode{tfm:lmex10/bracketleftbigg}{005B}
+  \pdfglyphtounicode{tfm:lmex10/bracketrightbigg}{005D}
+  \pdfglyphtounicode{tfm:lmex10/floorleftbigg}{230A}
+  \pdfglyphtounicode{tfm:lmex10/floorrightbigg}{230B}
+  \pdfglyphtounicode{tfm:lmex10/parenleftBigg}{0028}
+  \pdfglyphtounicode{tfm:lmex10/parenrightBigg}{0029}
+  \pdfglyphtounicode{tfm:lmex10/angbracketleftBigg}{27E8}
+  \pdfglyphtounicode{tfm:lmex10/angbracketrightBigg}{27E9}
+  \pdfglyphtounicode{tfm:lmex10/parenlefttp}{239B}
+  \pdfglyphtounicode{tfm:lmex10/parenrighttp}{239E}
+  \pdfglyphtounicode{tfm:lmex10/bracketlefttp}{23A1}
+  \pdfglyphtounicode{tfm:lmex10/bracketrighttp}{23A4}
+  \pdfglyphtounicode{tfm:lmex10/bracketleftbt}{23A3}
+  \pdfglyphtounicode{tfm:lmex10/bracketrightbt}{23A6}
+  \pdfglyphtounicode{tfm:lmex10/bracelefttp}{23A7}
+  \pdfglyphtounicode{tfm:lmex10/braceleftbt}{23A9}
+  \pdfglyphtounicode{tfm:lmex10/braceleftmid}{23A8}
+  \pdfglyphtounicode{tfm:lmex10/braceex}{23AA}
+  \pdfglyphtounicode{tfm:lmex10/parenleftbt}{239D}
+  \pdfglyphtounicode{tfm:lmex10/parenrightbt}{23A0}
+  \pdfglyphtounicode{tfm:lmex10/parenleftex}{239C}
+  \pdfglyphtounicode{tfm:lmex10/parenrightex}{239F}
+  \pdfglyphtounicode{tfm:lmex10/contintegraldisplay}{222E}
+  \pdfglyphtounicode{tfm:lmex10/circleplustext}{2295}
+  \pdfglyphtounicode{tfm:lmex10/circlemultiplytext}{2297}
+  \pdfglyphtounicode{tfm:lmex10/summationtext}{2211}
+  \pdfglyphtounicode{tfm:lmex10/producttext}{220F}
+  \pdfglyphtounicode{tfm:lmex10/summationdisplay}{2211}
+  \pdfglyphtounicode{tfm:lmex10/productdisplay}{220F}
+  \pdfglyphtounicode{tfm:lmex10/hatwide}{005E}
+  \pdfglyphtounicode{tfm:lmex10/braceleftBig}{007B}
+  \pdfglyphtounicode{tfm:lmex10/bracerightBig}{007D}
+  \pdfglyphtounicode{tfm:lmex10/radicalbig}{221A}
+  \pdfglyphtounicode{tfm:lmex10/radicalBig}{221A}
+  \pdfglyphtounicode{tfm:lmex10/radicalbigg}{221A}
+  \pdfglyphtounicode{tfm:lmex10/radicalBigg}{221A}
+  \pdfglyphtounicode{tfm:lmex10/radicalbt}{221A}
+  \pdfglyphtounicode{tfm:lmex10/radicalvertex}{23D0}
+  \pdfglyphtounicode{tfm:lmex10/radicaltp}{221A}
+  \pdfinfoomitdate=1
+  \pdftrailerid{}
+  \pdfsuppressptexinfo=15
+\fi
+\hypersetup{pdftitle={The periodic spin-two Haldane gap},pdfauthor={},bookmarksdepth=2}
+\setcounter{tocdepth}{1}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\DeclareMathOperator{\Tr}{Tr}
+\DeclareMathOperator{\rank}{rank}
+\DeclareMathOperator{\diag}{diag}
+\DeclareMathOperator{\spec}{spec}
+\newcommand{\norm}[1]{\left\lVert #1\right\rVert}
+\newcommand{\abs}[1]{\left\lvert #1\right\rvert}
+\numberwithin{equation}{section}
+\setlength{\emergencystretch}{2em}
+\title{The periodic spin-two Haldane gap}
+% Insert the agreed author list and affiliations before submission.
+\author{}
+\date{December 12, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We present a computer-assisted argument for a uniform lower bound on the full spectral gap of the antiferromagnetic spin-two Heisenberg chain. For every even periodic ring of length $n\ge4$ the proposed bound is $\Delta_n>J/6200$. A comparison of adjacent magnetization sectors rules out a singlet below the first triplet. It supplies a finite-size bound that turns trial-state moments into lower bounds on ground energies. We combine three such energy inequalities with one thermal trace estimate and propagate concentration in space and imaginary time. The proof separates finite matrix checks from the analytic continuation to all lengths. We also derive uniqueness and a gap for the infinite chain under the same finite verifications.
+\end{abstract}
+\tableofcontents
+\clearpage
+
+\section{Introduction}\label{sec:intro}
+
+How much energy does it cost to excite a very long chain of spin-two atoms? On a finite ring one can ask for the two lowest eigenvalues. The difficulty is to show that their separation stays positive however many sites we add. Haldane's continuum argument predicts a qualitative distinction between integer and half-odd-integer spins~\cite{haldane}. For spin two, the quantum Monte Carlo estimate of Todo and Kato is $0.08917(4)J$~\cite{todo}. Our objective is a one-sided inequality valid for every even length. A much smaller number suffices for that purpose.
+
+\subsection{The model and the claim}
+There is one spin-two representation on each site of $\mathcal H_n=(\mathbb C^5)^{\otimes n}$. We take $\hbar=1$, so $\mathbf S_i^2=6I$ and $S_i^z$ has eigenvalues $-2,-1,0,1,2$. The only interaction is isotropic nearest-neighbor exchange,
+\begin{equation}\label{eq:model}
+ H_n=J\sum_{i=1}^n\mathbf S_i\cdot\mathbf S_{i+1},\qquad
+ J>0,\qquad \mathbf S_{n+1}=\mathbf S_1 .
+\end{equation}
+Let $E_0(n)\le E_1(n)\le\cdots$ be its eigenvalues on the full space, counted with multiplicity. Put $\Delta_n=E_1(n)-E_0(n)$, $h_n=H_n/J$ and $\delta_n=\Delta_n/J$.
+
+\begin{theorem}[Periodic chain, computer-assisted]\label{thm:main}
+For the Hamiltonian \eqref{eq:model} on even rings of length $n\ge4$, the ground state is a unique singlet and the first excited level contains a triplet. With the finite verifications of Sections~\ref{sec:energy}--\ref{sec:tail} and Appendix~\ref{app:poles},
+\begin{equation}\label{eq:uniform}
+ \boxed{\displaystyle\inf_{\substack{n\ge4\\ n\ \mathrm{even}}}
+ \frac{E_1(n)-E_0(n)}{J}>\frac1{6200}.}
+\end{equation}
+\end{theorem}
+The infimum matters. Even a strict inequality at every finite $n$ could approach equality in the limit. We will bound the entire infinite tail by a single larger constant, leaving only finitely many strict comparisons. Section~\ref{sec:bulk} treats the infinite chain separately. We make no assertion about a uniform gap with free ends.
+
+\paragraph{Four sites.}
+Here one can solve the spectral problem without writing a $625\times625$ matrix. The two sublattices have spins $\mathbf A=\mathbf S_1+\mathbf S_3$ and $\mathbf B=\mathbf S_2+\mathbf S_4$. Each site on one sublattice is adjacent to both sites on the other. Thus $h_4=\mathbf A\cdot\mathbf B$. Coupling first within each sublattice and then between them gives
+\[
+ e(u,v,s)=\tfrac12\{s(s+1)-u(u+1)-v(v+1)\},
+ \qquad 0\le u,v\le4,\quad |u-v|\le s\le u+v .
+\]
+The pair $u=v=4$ gives $-20$ at $s=0$ and $-19$ at $s=1$. If either sublattice spin is smaller, even dropping the positive term gives a lower bound of $-16$. The next singlet is at $-12$, with $u=v=3$. Thus $\delta_4=1$. Every integer-spin multiplet contains a vector of magnetization zero. A calculation in magnetization one sees the triplet but misses every singlet. For general $n$ we need a reason that the missing excited singlets cannot lie lower.
+
+\subsection{How a finite calculation can control every length}
+Subtracting the extensive part of the energy keeps the relevant exponentials moderate. Choose the following decimal exactly, without assuming any value for the limiting energy density.
+\begin{align}
+ K&=4.76124821542906,\quad G_n=h_n+nKI,\quad
+ x_n=\min\spec G_n=E_0(n)/J+nK,\quad a_n=-x_n,\label{eq:shift}\\
+ F_n(t)&=\Tr e^{-tG_n},\qquad
+ R_n(t)=e^{-ta_n}F_n(t)
+ =1+\sum_{k\ge1}e^{-t(E_k(n)-E_0(n))/J} .\label{eq:thermal}
+\end{align}
+Here $t$ is inverse temperature times $J$. The shift cancels from $R_n$. The first excited level contributes at least $3e^{-t\delta_n}$, so an upper bound $R_n(t)-1\le b$ gives $\delta_n\ge t^{-1}\log(3/b)$. If $t$ grows with $n$, a fixed small $b$ would only give a bound of order $1/n$. What we seek is a bound on $b$ that decreases \emph{exponentially} with $t$.
+
+The key observation behind the spin-one proof of OpenAI~\cite{openai} is that a partition function can be read in two directions. At fixed $n$ it sums powers of physical Boltzmann weights. At fixed $t$ it sums powers of eigenvalues of a spatial transfer operator. The two readings agree at the corners of a rectangle (Fig.~\ref{fig:axes}). This permits a comparison across lengths without guessing a finite-size scaling law. For related tensor-network and spectral formulations see Lu~\cite{lu} and Grover~\cite{grover}. The finite data and the ordering comparisons here are for spin two.
+\par
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,>=stealth]
+ \draw[->,gray] (-.75,-.38)--(9.6,-.38) node[right,black] {$n$};
+ \draw[->,gray] (-.75,-.38)--(-.75,2.48) node[above,black] {$t$};
+ \node (a) at (.8,0) {$F_w(B)$};
+ \node (b) at (7.5,0) {$F_{2w}(B)$};
+ \node (c) at (.8,2) {$F_w(2B)$};
+ \node (d) at (7.5,2) {$F_{2w}(2B)$};
+ \draw[densely dashed,gray] (a)--(b);
+ \draw[densely dashed,gray] (a)--(c);
+ \draw[->,thick,blue!50!black] (c)--node[above] {$S(w,B)$} (d);
+ \draw[->,thick,blue!50!black] (b)--node[right] {$T(w,B)$} (d);
+ \node at (4.1,1) {$\displaystyle\frac{\sum_i z_i^2}{(\sum_i z_i)^2}$};
+\end{tikzpicture}
+\caption{Two purities with a common numerator. Divide the value at the arrowhead by the square of the value at its tail. Along the vertical arrow $z_i$ are physical weights at time $B$ on $2w$ sites. Along the horizontal arrow they are spatial eigenvalue moduli at time $2B$ raised to the even power $w$. Either ratio is close to one when a single weight dominates.}\label{fig:axes}
+\end{figure}
+\par
+The numerical work enters through four inequalities,
+\begin{equation}\label{eq:inputs}
+ \boxed{\quad x_{224}>-0.00132,\qquad x_{312}>-0.000261,\qquad
+ x_{2496}<0,\qquad F_{224}(8)<67.3.\quad}
+\end{equation}
+The first two limit how large the ground weight can be. The third prevents an indefinite sequence of inconclusive comparisons. The fourth limits how much weight can be shared by all excited states. In particular, the calculation does not diagonalize a ring of 2496 spins.
+
+Sections~\ref{sec:order} and \ref{sec:space} give the spectral comparisons. Sections~\ref{sec:energy} and \ref{sec:heat} establish \eqref{eq:inputs}. Readers interested first in how these numbers imply a uniform gap can go directly to Sections~\ref{sec:propagate} and \ref{sec:tail}. Appendix~\ref{app:checks} gives the verification procedure, including a failed intermediate test and its resolution. This manuscript presents the proposed computer-assisted proof in the dated records~\cite{proof,replica,audit} for independent review.
+
+\section{The first excitation on a fixed ring}\label{sec:order}
+
+In the isotropic chain the total magnetization $M=\sum_i S_i^z$ is conserved.
+Write $\epsilon_m$ and $\epsilon_{m,2}$ for the first two eigenvalues of
+$h_n=H_n/J$ in the sector $M=m$, counting multiplicity. Only the first eigenvalue is defined for $|m|=2n$, since each saturated sector has dimension one. A uniform longitudinal
+field can compare $\epsilon_1$ with $\epsilon_0$. It shifts every state with
+$m=0$ by the same amount, so it cannot tell us where the second singlet
+lies. We first resolve this issue using the signs of the heat kernel.
+The two parts of the argument will also play different roles later.
+The ordering method works in the spatial direction, while the field
+estimate sets the scale of the energy tests \cite{proof,audit}.
+
+\begin{proposition}\label{prop:ordgap}
+For every even $n\ge4$, the ground state is a unique singlet.
+The first excited level contains a spin-one multiplet, possibly tied
+with a singlet. In units of $J$,
+\begin{align}
+ \epsilon_{m,2}&\ge \tfrac12(\epsilon_{m-1}+\epsilon_{m+1})
+                         && (|m|<2n), \label{eq:ordsector}\\
+ \epsilon_m-\epsilon_0&\ge 2m^2/n && (|m|\le 2n), \label{eq:ordfield}\\
+ \delta_n&=\epsilon_1-\epsilon_0\ge 2/n . \label{eq:ordgap}
+\end{align}
+\end{proposition}
+
+\subsection{Encoding the heat kernel in a polynomial}
+
+The fully symmetric subspace of four spin-$1/2$ particles carries spin $2$.
+We call the four binary degrees of freedom strands. Let $a=0,\ldots,4$
+count the up spins at a site. The embedding $V$ maps the state
+$|a\rangle$ to the normalized sum of all words with $a$ ones.
+We also write $V$ for the tensor product over sites. Indeed, each output
+word after raising has $a+1$ possible parents, so the matrix element is
+\[
+ S^z|a\rangle=(a-2)|a\rangle,\qquad
+ \langle a+1|S^+|a\rangle
+ =(a+1)\sqrt{\frac{\binom4{a+1}}{\binom4a}}
+ =\sqrt{(4-a)(a+1)} .
+\]
+Label a binary string on $L$ strands by its occupied set $S\subseteq[L]$.
+For a matrix $D_0$ preserving occupation, define its symbol
+\begin{equation}
+ P_{D_0}(x,y)=\sum_{S,T} (D_0)_{S,T}\,x^S y^{T^c},
+ \qquad x^S=\prod_{i\in S}x_i .
+ \label{eq:ordsymbol}
+\end{equation}
+Why complement the input? In $P_{D_0}(x,z)P_{D_1}(z,y)$ the monomial
+$\prod_i z_i$ occurs precisely when the two intermediate strings agree.
+Its coefficient is $P_{D_0D_1}(x,y)$. Disjoint tensor products give
+ordinary products of symbols.
+
+A polynomial is \emph{stable} if it has no zero when every variable has
+positive imaginary part. Products preserve this property, as do
+coefficient extraction and limits of bounded degree, allowing a zero
+polynomial. Here are details of the last two rules. If a nonzero limit
+had an interior zero, restrict to a complex line through that point on
+which it is not identically zero. On a small disk, the argument principle
+would force zeros for the approximants. This also proves real
+specialization by approaching the real value from above. The leading
+coefficient in a variable of degree $d$ is obtained by substituting $iR$,
+dividing by $(iR)^d$ and sending $R$ to infinity. Thus the degree cannot
+drop for interior choices of the other variables. For positive degree
+the logarithmic derivative in that variable is a sum of terms
+$1/(z-\zeta)$ with $\operatorname{Im}\zeta\le0$. Its imaginary part is
+strictly negative. Differentiation therefore preserves stability, and
+we extract coefficients using $[z^k]P=(\partial_z^kP)|_{z=0}/k!$.
+These facts allow us to build a stable symbol one gate at a time.
+
+For a nonzero real homogeneous quadratic $q(z)=z^{\mathsf T}Bz/2$
+with nonnegative coefficients, stability is equivalent to its Hessian
+$B$ having exactly one positive eigenvalue. In fact $q(s)>0$ for
+coordinatewise positive $s$. A zero $z=b+is$ requires both
+$b^{\mathsf T}Bs=0$ and $q(b)=q(s)$. The first condition leaves a
+positive direction precisely when $B$ has at least two, and then
+rescaling gives the second condition.
+
+On one sublattice apply $D|a\rangle=(-1)^a|a\rangle$, and denote the
+conjugated Hamiltonian by $h_n^{\mathrm s}$. Even length makes the sign
+change work on the closing bond as well. The longitudinal term is
+unchanged while $DS^\pm D=-S^\pm$. On one pair of strands across a bond
+the parallel states have energy $1/4$. The other two states give the
+block with diagonal $-1/4$ and off-diagonal $-1/2$. Thus the signed
+exchange is $I/4-C/2$, where $C=|\psi\rangle\langle\psi|$ and
+$|\psi\rangle=|10\rangle+|01\rangle$. Since $C^2=2C$,
+the heat gate at time $\tau$ is $e^{-\tau/4}(I+cC)$ with
+$c=(e^\tau-1)/2$. Its symbol after dropping the scalar, and that of the
+averaging projection $(I+\mathrm{Swap})/2$ within a site, are respectively
+\[
+ (x+u)(y+v)+c(x+y)(u+v),\qquad
+ \tfrac12\big[(x+u)(y+v)+(x+v)(y+u)\big].
+\]
+Their Hessian spectra are $(2+2c,-2c,-2,0)$ and $(2,0,-1,-1)$,
+so both are stable. Repeated cycles of the three adjacent pair averages
+on a site converge to its symmetric projection. On the orthogonal
+complement of the common fixed space, a full cycle has norm strictly
+below one by compactness, since equality would require each projection
+to fix the vector.
+
+The sum of all sixteen strand exchanges across a bond commutes with
+the site permutations and restricts to the physical exchange. For
+fixed $n,t$, the product formula with $p$ steps has error $O(p^{-2})$
+per step and $O(p^{-1})$ in total. Projecting at both ends gives the
+entrywise nonnegative matrix $V e^{-t h_n^{\mathrm s}}V^{\mathsf T}$
+with stable symbol. The same construction works on a single bond.
+
+\subsection{One minor, two estimates}
+
+The next lemma turns local information about signs into a comparison
+of global energy levels. A rank-one contribution alone has vanishing
+two-row principal minors. The first nonzero term in a suitable minor
+therefore reveals the second mode even when the leading mode dominates.
+
+\begin{lemma}\label{lem:ordminor}
+Let $T$ be real symmetric positive definite, block diagonal in occupation
+$k$, and let $W$ be a real occupation-preserving injection into the strand
+space. Suppose $D_r=WT^rW^{\mathsf T}$ is entrywise nonnegative with
+stable symbol for every positive integer $r$. Denote the top eigenvalue
+of block $k$ by $\lambda_k$. In an interior block of dimension at least
+two, assume some top eigenvector has strictly positive image under $W$
+on all $k$-sets. Then its second eigenvalue satisfies
+\begin{equation}
+ \lambda_{k,2}\le\sqrt{\lambda_{k-1}\lambda_{k+1}} .
+ \label{eq:ordminor}
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Take $k$-sets $S=I\cup\{i\}$ and $S'=I\cup\{j\}$ differing by one
+exchange. Put $U=S\cup S'$, $d_X=D_r(X,X)$ and $c=D_r(S,S')$.
+Fix the monomial $x^I y^{U^c}$ in all variables except
+$x_i,x_j,y_i,y_j$. The remaining quadratic is
+\[
+ d_Ux_ix_j+d_Iy_iy_j+d_Sx_iy_j+d_{S'}x_jy_i+c(x_iy_i+x_jy_j).
+\]
+Put $a=d_Id_U$, $b=d_Sd_{S'}$ and $e=c^2$. Expanding its Hessian
+determinant gives $(a-b-e)^2-4be\le0$ by stability. This inequality
+also holds if the quadratic vanishes identically. It implies
+$|\sqrt b-\sqrt e|\le\sqrt a$. Since $D_r$ is positive semidefinite,
+$b\ge e$, and the desired upper estimate is
+\begin{equation}
+ 0\le\det D_r[\{S,S'\},\{S,S'\}]=b-e\le2\sqrt{ab}.
+ \label{eq:orddet}
+\end{equation}
+To obtain a lower estimate, take an orthonormal eigenbasis $\chi_\ell$
+of block $k$ in decreasing eigenvalue order and set $u_\ell=W\chi_\ell$,
+choosing $u_1$ positive. The ratio $u_2/u_1$ cannot be constant since
+$W$ is injective. Any two $k$-sets are joined by a sequence of single exchanges,
+so the ratio differs across some adjacent pair.
+Keep this pair fixed as $r$ grows. Cauchy--Binet gives
+\[
+ b-e=\sum_{\ell<j}(\lambda_{k,\ell}\lambda_{k,j})^r
+     \big[u_\ell(S)u_j(S')-u_\ell(S')u_j(S)\big]^2 .
+\]
+All terms are nonnegative and the first square is a constant $\eta>0$.
+On the other hand $d_X\le\|W\|^2\lambda_{|X|}^r$. Inserting the four
+diagonal bounds into \eqref{eq:orddet} gives
+\[
+ \eta(\lambda_k\lambda_{k,2})^r
+ \le b-e\le
+ 2\|W\|^4\lambda_k^r(\lambda_{k-1}\lambda_{k+1})^{r/2}.
+\]
+Taking $r$th roots and passing to the limit proves \eqref{eq:ordminor}.
+The prefactors disappear at fixed size. In particular $W$ need not
+be an isometry.
+\end{proof}
+
+\subsection{Excluding a lower excited singlet}
+
+Within each magnetization sector the signed heat kernel has strictly
+positive entries. To see this, shift $-h_n^{\mathrm s}$ by a large
+scalar to make it entrywise nonnegative. A nearest-neighbor hop can
+move one unit of occupation into a site below capacity four. Along an
+open path in the ring, repeatedly fill the leftmost vacancy from the
+nearest occupied site to its right. Every configuration of a given sum
+thereby reaches the same packed configuration. The exponential series
+contains a positive contribution for each such path. Perron--Frobenius
+gives a simple largest heat eigenvalue and a strictly positive eigenvector
+in every sector. The embedding preserves strict positivity at every
+allowed strand word.
+
+Apply Lemma~\ref{lem:ordminor} with $T=e^{-h_n^{\mathrm s}}$, $W=V$
+and $k=2n+m$. Since $\lambda_k=e^{-\epsilon_m}$, taking negative
+logarithms yields \eqref{eq:ordsector}. In particular spin reversal
+gives $\epsilon_{0,2}\ge\epsilon_1$.
+
+To identify the spins of these states, pair the two sublattices.
+Before the sign change, join each pair of sites by four strand singlets
+and project each site onto its symmetric subspace. The projection
+commutes with rotations and preserves spin zero. Up to an overall sign,
+the sublattice transformation takes each $|10\rangle-|01\rangle$ to
+$|10\rangle+|01\rangle$. The projections only average permutations.
+The projected vector is therefore nonzero
+and overlaps the positive eigenvector in sector zero. By simplicity
+and rotation symmetry, that eigenvector has definite spin and must be
+a singlet. Replacing just one strand singlet by $|11\rangle$ gives a
+spin-one highest weight with the same overlap property in sector one.
+The spin operators here are conjugated along with the Hamiltonian.
+
+Every integer-spin multiplet contains a state with $m=0$, so the ground
+state is unique. Every positive-spin multiplet also contains $m=1$.
+The triplet just found supplies a neutral state at $\epsilon_1$, hence
+$\epsilon_{0,2}\le\epsilon_1$. The reverse inequality proved above gives
+equality. This is where the second eigenvalue in sector zero enters the
+full gap.
+
+\subsection{A field on each bond and a reflection across two cuts}
+
+We now prove \eqref{eq:ordfield}. Completing a square suggests the
+following family of dimensionless Hamiltonians with real bond fields
+$b_i$,
+\begin{equation}
+ h_n(b)=h_n+\sum_i\left[-b_i(S_i^z+S_{i+1}^z)+\frac{b_i^2}{2}I\right].
+ \label{eq:ordhfield}
+\end{equation}
+We claim its lowest energy over all fields is attained at $b=0$.
+A minimizer exists because the quadratic term dominates at large fields.
+Choose one with the fewest nonzero fields. If one field is nonzero,
+cut through that bond and the opposite one, splitting the ring into
+equal halves.
+
+Use spatial reflection followed by spin time reversal to choose the
+right basis from the left. Write a normalized ground vector as a
+coefficient matrix $C$ with $\|C\|_{\mathrm{HS}}=1$. At a cut the
+spin matrix $L_\alpha$ on the left is paired with $-\overline{L_\alpha}$
+on the right. The second factor acts by right multiplication with the
+transpose, so the spin sum acts as $L_\alpha C-CL_\alpha$. The two
+Casimirs are both $6I$. Thus the expected cut energy including its
+field, plus $6$, is
+\[
+ \frac12\sum_{\alpha=x,y,z}
+ \|L_\alpha C-CL_\alpha-\delta_{\alpha z}b_iC\|_{\mathrm{HS}}^2 .
+\]
+Form two reflected trials $P=(CC^*)^{1/2}$ and $Q=(C^*C)^{1/2}$.
+Each has unit Hilbert--Schmidt norm. For a single component $L$ and its
+field $b$ (zero on the transverse components),
+\begin{equation}
+ \|LC-CL-bC\|_{\mathrm{HS}}^2\ge
+ \tfrac12\left(\|LP-PL\|_{\mathrm{HS}}^2+
+               \|LQ-QL\|_{\mathrm{HS}}^2\right).
+ \label{eq:ordcut}
+\end{equation}
+Indeed, let $C=U\operatorname{diag}(s_i)V_0^*$,
+$A=U^*LU$ and $B=V_0^*LV_0$. Subtracting the right side from the left
+and grouping the two entries for each $i<j$ gives
+\[
+ \sum_i s_i^2|A_{ii}-B_{ii}-b|^2
+ +2\sum_{i<j}s_i s_j |A_{ij}-B_{ij}|^2\ge0 .
+\]
+What happens inside the halves? Write their internal Hamiltonians as
+$X$ and $\overline Y$ in the chosen bases, including the field constants.
+The original sum of internal expectations is
+$\Tr(P^2X)+\Tr(Q^2Y)$. Reflecting the left half onto the right gives
+$X,\overline X$ and trial $P$, with energy $2\Tr(P^2X)$ inside.
+Reflecting the right half gives $Y,\overline Y$ and trial $Q$, with
+energy $2\Tr(Q^2Y)$. Time reversal changes the signs of the copied
+fields. The mean of these internal energies is exactly the original one.
+
+Set both cut fields to zero. By \eqref{eq:ordcut} the mean total
+energy cannot increase. Both trials must therefore attain the global
+minimum. If the original halves contained $\ell$ and $r$ nonzero
+internal fields, the reflected configurations have $2\ell$ and $2r$.
+Their mean is strictly below the original count, contradicting our
+choice of minimizer. Hence $h_n(b)\ge\epsilon_0 I$ for all $b$.
+
+For a constant field each site appears twice. In sector $m$ choose
+$b_i=b=2m/n$ to obtain
+\[
+ \epsilon_0\le\epsilon_m-2bm+\tfrac12nb^2=\epsilon_m-2m^2/n .
+\]
+This proves \eqref{eq:ordfield}. At $m=1$ the ordering just established
+gives \eqref{eq:ordgap}. Its right side still tends to zero. To reach a
+uniform bound, we next compare different lengths at a common temperature.
+
+\section{Reading the partition function along the ring}\label{sec:space}
+
+At fixed length, increasing $t$ raises each Boltzmann weight to a higher power. To vary the length we need a second description of the same trace. In the expansion of the exponential, record the times and spin components of the interactions on each bond. A site then couples just two records, one from the bond to its left and one from the bond to its right. Closing the ring takes a trace over these records. This gives a single operator at each $t$ whose powers describe \emph{all} even lengths. We follow the history construction for spin one~\cite{openai} and give the ordering argument for spin two~\cite{proof,audit}.
+
+\begin{proposition}\label{prop:splist}
+For each $t>0$ there is a square-summable list of nonnegative numbers $\rho_i(t)$, ordered with repetitions, such that
+\begin{equation}\label{eq:splist}
+ F_n(t)=\sum_i\rho_i(t)^n,\qquad
+ \rho_1(t)>\rho_2(t)=\rho_3(t)=\rho_4(t)>0
+ \quad(2\mid n,\ n\ge4).
+\end{equation}
+Consequently, for even $\ell\ge n\ge4$,
+\begin{equation}\label{eq:spdensity}
+ F_\ell(t)\le F_n(t)^{\ell/n},\qquad
+ \frac{x_\ell}{\ell}\ge\frac{x_n}{n}.
+\end{equation}
+\end{proposition}
+
+\subsection{A real symmetric kernel on bond histories}
+
+Insert a twist in the closing bond from $n-1$ to $0$. Multiply $S_{n-1}^+S_0^-/2$ by $e^{i\theta}$ and its adjoint by $e^{-i\theta}$. Write $h_n(\theta)$ for this Hamiltonian in exchange units and define
+\begin{equation}\label{eq:spfourier}
+ F_n(t,\theta)=\operatorname{Tr}e^{-t(h_n(\theta)+nKI)}
+   =\sum_{w\in\mathbb Z} q_w(n)e^{iw\theta}.
+\end{equation}
+Here $t$ stays fixed. The integer $w$ counts the net transfer across this bond in an expansion in spin flips. We call it the winding number. Fourier projection also separates the magnetic weights of the spatial operator.
+
+Time reversal squares to the identity for spin two. In an orthonormal basis fixed by this antiunitary, the matrices $L_\alpha=iS^\alpha$ are real and skew-symmetric, since time reversal changes the signs of both $i$ and $S^\alpha$. Thus
+\[
+ -\mathbf S_i\cdot\mathbf S_{i+1}
+   =\sum_{\alpha=1}^3 L_\alpha\otimes L_\alpha,\qquad
+ \|L_\alpha\|=2.
+\]
+A history $u$ is a finite sequence of times $0<s_1<\cdots<s_k<t$ with a label $\alpha_j\in\{1,2,3\}$ at each time. Use Lebesgue measure on the ordered simplex, counting measure on the labels and unit mass for the empty history. For histories $u,v$ merge the two sequences in time order and denote the resulting labels by $\gamma_1,\ldots,\gamma_{k+l}$, where $l$ is the length of $v$. Coincident times form a null set. On the resulting $L^2$ space take the integral kernel
+\begin{equation}\label{eq:spkernel}
+ \mathcal K_t(u,v)=e^{-tK}
+ \operatorname{Tr}_{\mathbb C^5}(L_{\gamma_1}\cdots L_{\gamma_{k+l}}).
+\end{equation}
+Exchanging $u$ and $v$ leaves the merged sequence unchanged. The kernel is real symmetric, and the single-site trace is bounded by $5\cdot2^{k+l}$. The volume $t^k/k!$ of each simplex gives
+\[
+ \|\mathcal K_t\|_{\mathrm{HS}}^2
+ \le 25e^{-2tK}\left(\sum_{k\ge0}\frac{(12t)^k}{k!}\right)^2
+ =25e^{(24-2K)t}.
+\]
+In particular $\mathcal K_t$ is compact and self-adjoint. A rotation $g\in SO(3)$ acts on the labels of a length-$k$ history by $g^{\otimes k}$. This unitary action commutes with $\mathcal K_t$ because a common rotation of all the $L_\alpha$ conjugates the matrix product inside the trace.
+
+Let $\mathcal U_\theta$ be the rotation about the $z$ axis with orientation chosen to reproduce the twist in \eqref{eq:spfourier}. We claim
+\begin{equation}\label{eq:sphistory}
+ F_n(t,\theta)=\operatorname{Tr}(\mathcal K_t^n\mathcal U_\theta).
+\end{equation}
+Indeed, expand the exponential in ordered events, each specifying one bond and one label. Before the shift the sum of absolute trace contributions is at most $5^n e^{12nt}$, since each event has norm at most four and there are $3n$ choices. Group events by bond. Interleavings of the histories partition the product of their time simplices. The physical trace factors over sites, producing \eqref{eq:spkernel} on each adjacent pair of histories. Rotating the generators at one end of the closing bond contracts its labels with the rotation matrix at every event, precisely the insertion $\mathcal U_\theta$. One may first truncate the history lengths, use the trace formula for products of Hilbert--Schmidt operators, and remove the cutoff by Hilbert--Schmidt convergence and the absolute bound above.
+
+The eigenspace of each nonzero eigenvalue is finite dimensional and decomposes into integer-spin multiplets. List the absolute eigenvalues at axial weight $w$ as $r_{w,1}\ge r_{w,2}\ge\cdots$, appending zeros, and put $r_w=r_{w,1}$. For even $n$ the signs disappear, so
+\begin{equation}\label{eq:spwinding}
+ q_w(n)=\sum_j r_{w,j}^{\,n},\qquad r_{-w,j}=r_{w,j}.
+\end{equation}
+Every multiplet contributes once at $w=0$. Those of positive spin also contribute once at $w=1$. The spin-zero part of the trace is therefore $q_0(n)-q_1(n)$, and the rest is $3q_1(n)+2\sum_{w\ge2}q_w(n)$. We will use this count in the finite-temperature calculation.
+
+\subsection{The same determinant bound in the spatial direction}
+
+To show that a second scalar mode cannot lie above $r_1$, we return to a finite matrix. At Trotter depth $p$ set $\tau=t/p$ and use $2p$ alternating layers of disjoint bonds. Let $G$ be the signed two-site heat gate for time $\tau$ from Section~\ref{sec:order}, without the constant shift. Read its four indices across space by defining
+\begin{equation}\label{eq:spturn}
+ \mathsf R_{(a',4-a),(4-b',b)}=G_{a'b',ab},
+ \qquad a,b,a',b'\in\{0,1,2,3,4\}.
+\end{equation}
+The two complements turn conservation $a'+b'=a+b$ into equality of the new row and column occupations. Every entry allowed by this equality is strictly positive by connectivity of the two-site sector. We need two further properties.
+
+\paragraph{Positive definiteness.}
+Let $C|a\rangle=|4-a\rangle$. Conjugate $G$ by $I\otimes C$. The flip exchanges the ladder matrices and reverses $S^z$, so the conjugated matrix is
+\[
+ G'=\exp\left(\tau\sum_{\alpha=1}^3 A_\alpha\otimes A_\alpha\right),
+ \qquad (A_1,A_2,A_3)=(S^z,S^+/\sqrt2,S^-/\sqrt2).
+\]
+Group $G'_{a'c',ac}$ by row $(a',a)$ and column $(c',c)$. Each length-$k$ word in the real matrices $A_\alpha$ contributes the outer product of its vectorized entries with themselves, multiplied by $\tau^k/k!$. These words span the matrix units. Indeed, diagonal projectors are polynomials in $S^z$, and placing a power of a ladder matrix between two suitable projectors gives a nonzero multiple of any desired off-diagonal unit. This proves strict positive definiteness. Conjugation of the regrouped matrix by $I\otimes C$ gives precisely $\mathsf R$.
+
+\paragraph{Stability of the symbol.}
+In the four-strand embedding $V$, write $A',B',A,B$ for the four occupied subsets in an entry of the original gate. In the symbol of $VGV^{\mathsf T}$ the monomial uses $A',B',A^c,B^c$ because the input is complemented. In $V\mathsf R V^{\mathsf T}$ the outputs are $A',A^c$ and the inputs $(B')^c,B$. Complementing the inputs in the symbol recovers the original four subsets up to a permutation. All normalization factors agree because $\binom4a=\binom4{4-a}$. Stability thus passes to the turned gate.
+
+\paragraph{Contraction of the checkerboard.}
+Label layers $j$ modulo $2p$, with bond $(i,i+1)$ active when $i+j$ is even. If $a_{i,j}$ is the occupation just after layer $j$, use $x_{i,j}=a_{i,j}$ for even $i+j$ and $x_{i,j}=4-a_{i,j}$ otherwise. The two labels on either side of an active gate are now exactly the row and column in \eqref{eq:spturn}. On the closing bond, conjugating the gate by the axial rotation on its left site produces $e^{i\theta(a'-a)}$. The exponent $a'-a=x_j+x_{j-1}-4$ summed over all such gates counts every temporal index once, so the full twist is $e^{i\theta M}$ with $M=\sum_{j=0}^{2p-1}(x_j-2)$.
+
+Let $A,B$ be the products of $\mathsf R$ over temporal pairs $(j,j-1)$ with $j$ even and odd respectively. Both are positive definite and commute with $M$. For $n=2m$ let $F_{2m,p}$ denote the Trotter approximation. Then
+\begin{equation}\label{eq:spchecker}
+ \begin{aligned}
+ F_{2m,p}(t,\theta)
+ &=e^{-2mtK}\operatorname{Tr}\big[(AB)^m e^{i\theta M}\big]
+   =\operatorname{Tr}\big[T_p^m e^{i\theta M}\big],\\
+ T_p&=e^{-2tK} A^{1/2}BA^{1/2}.
+ \end{aligned}
+\end{equation}
+The factor $e^{-2tK}$ accounts for the shift for \emph{two} sites. The second equality follows by conjugating $AB$ by $A^{-1/2}$, which commutes with $M$. Denote the ordered eigenvalues of $T_p$ in sector $M=w$ by $\lambda_{p,w,j}$. The corresponding Fourier coefficient is $\sum_j\lambda_{p,w,j}^m$.
+
+Within a fixed sector $AB$ allows every diagonal stay and every allowed nearest-neighbor transfer in a single period. These moves connect all configurations, so $AB$ is primitive there. The sector maximum of $T_p$ has a unit eigenvector $\chi$ for which $A^{1/2}\chi$ is strictly positive by Perron--Frobenius. Set $W=VA^{1/2}$. The vector $W\chi$ is strictly positive on all sets of size $4p+w$, and
+\[
+ WT_p^rW^{\mathsf T}=e^{-2rtK}V(AB)^r A V^{\mathsf T}.
+\]
+The left side gives a Gram matrix. The right side gives nonnegative entries and a stable symbol by composition since $V^{\mathsf T}V=I$. This avoids any assumption about the symbol of $A^{1/2}$. Lemma~\ref{lem:ordminor} now yields, for $|w|<4p$,
+\begin{equation}\label{eq:spfinite}
+ \lambda_{p,w,2}\le
+ \sqrt{\lambda_{p,w-1,1}\lambda_{p,w+1,1}}.
+\end{equation}
+
+\subsection{Taking the limit without losing multiplicities}
+
+At each fixed $n=2m$, the Trotter product converges in norm uniformly in real $\theta$. Indeed the twist acts by unitary conjugation on the closing bond, so the local error bound of order $(t/p)^2$ is uniform. Comparing the Fourier coefficients of \eqref{eq:spchecker} with \eqref{eq:spwinding} gives, for every fixed $w$,
+\begin{equation}\label{eq:spmom}
+ \lim_{p\to\infty}\sum_j\lambda_{p,w,j}^{\,m}
+    =\sum_j (r_{w,j}^2)^m,\qquad m=2,3,\ldots .
+\end{equation}
+The matrix size grows with $p$, so we explain why the ranked entries also converge. For a list $(b_j)$ equal to either $(\lambda_{p,w,j})_j$ or $(r_{w,j}^2)_j$, form the measure $\sum_j b_j^2\delta_{b_j}$, where $\delta_b$ denotes unit mass at $b$. The $m=2$ bound gives uniformly bounded total masses and a common compact interval of support. Equation~\eqref{eq:spmom} gives convergence of every polynomial integral, hence weak convergence by uniform approximation. For any $c>0$ outside the limiting list, integration of $s^{-2}\mathbf 1_{\{s>c\}}$ counts the entries above $c$. This integral converges because the limiting measure assigns no mass to the only discontinuity. Bracketing each distinct positive entry by such thresholds recovers its multiplicity. Letting $c$ decrease to zero covers vanishing entries as well. Thus $\lambda_{p,w,j}\to r_{w,j}^2$. Taking $w=0$ in \eqref{eq:spfinite} gives
+\begin{equation}\label{eq:spneutral}
+ r_{0,2}\le\sqrt{r_{-1}r_1}=r_1.
+\end{equation}
+
+\subsection{An imaginary twist separates the largest modulus}
+
+It remains to show $0<r_1<r_0$. As a function of $z=e^{i\theta}$ the finite trace is analytic for $0<|z|<\infty$. In the signed basis the Laurent coefficients of every entry of $4nI-h_n^{\mathrm s}(z)$ are nonnegative. Consider a single unit of occupation traveling around an otherwise empty ring. Each hop has amplitude two. This closed path in the exponential series gives $q_1(n)\ge e^{-tn(K+4)}(2t)^n/n!>0$.
+
+Set $z=e^{nu}$ with $u>0$. Conjugation by $\exp(-u\sum_{i=0}^{n-1} i S_i^z)$ distributes the twist evenly, with factors $e^{\pm u}$ on every bond. For any finite matrix $X$,
+\[
+ |\operatorname{Tr}e^X|\le
+ \operatorname{Tr}\exp\big[(X+X^*)/2\big].
+\]
+To see this, triangularize $X$ unitarily. The diagonal of its Hermitian part contains the real parts of the eigenvalues, so the triangle inequality followed by scalar Jensen on each diagonal entry proves the bound. The Hermitian part of the transformed Hamiltonian multiplies the transverse exchange on every bond by $\cosh u$. The single-bond transverse operator has norm $\sqrt{22}$. Its neutral tridiagonal block has off-diagonal entries $2,3,3,2$ and eigenvalues $0,\pm2,\pm\sqrt{22}$. For absolute charges $1,2,3,4$ the sums of squared entries on the superdiagonal are $21,12,4,0$, respectively. Each bounds the squared norm of its block since eigenvalues come in opposite pairs.
+
+The Hermitian perturbation therefore has norm at most $n\sqrt{22}(\cosh u-1)$. Comparing eigenvalues and retaining the single nonnegative Laurent term $q_{|w|}(n)e^{nu|w|}$ gives
+\begin{equation}\label{eq:sptwist}
+ q_w(n)\le F_n(t)\exp\!\left\{
+ n\big[t\sqrt{22}(\cosh u-1)-u|w|\big]\right\}.
+\end{equation}
+For $|w|=1$ the negative term is linear in $u$ and the positive term is of order $u^2$, so the bracket is strictly negative for sufficiently small $u$ at this fixed $t$. Taking $n$th roots and sending $n$ through the even integers to infinity gives $r_1<r_0$. Here the largest modulus in the full list is $r_0$ because every multiplet has weight zero, and the power norms of a square-summable list converge to its maximum. By \eqref{eq:spneutral} the maximum is simple. Every multiplet with nonzero weight also contains weight one, so its modulus cannot exceed $r_1$. A multiplet attaining $r_1$ contains weights $0,\pm1$, so the next modulus occurs at least three times. Taking the concatenation of the lists in \eqref{eq:spwinding} proves \eqref{eq:splist}.
+
+Finally put $p_i=\rho_i(t)^n/F_n(t)$. Then
+\[
+ \frac{F_\ell(t)}{F_n(t)^{\ell/n}}
+ =\sum_i p_i^{\,\ell/n}\le\sum_i p_i=1.
+\]
+Now hold \emph{both} lengths fixed and send $t\to\infty$. Since $-t^{-1}\log F_n(t)\to x_n$, the second inequality of \eqref{eq:spdensity} follows. Thus a lower bound at one length passes to larger even rings after division by the length. This argument requires no separation of the spatial moduli uniform in temperature.
+
+\section{Ground energy bounds from finite rings}\label{sec:energy}
+
+A variational calculation gives an upper bound on the ground energy. The next part of the proof needs a lower bound as well. For example, even an exact excited eigenvector has zero energy variance. To locate the ground level we combine the moments of a trial vector with two facts already established for even rings. The first excited level is at least $2/n$ above the ground level in units of $J$, and the ground energy per site is nondecreasing with $n$. These facts suffice to turn a sequence of finite matrix inequalities into the following three inputs for the thermal argument~\cite{proof,audit}.
+\begin{equation}
+ x_{224}>-0.00132,\qquad x_{312}>-0.000261,\qquad x_{2496}<0 .
+ \label{eq:eninputs}
+\end{equation}
+All three refer to \emph{total} shifted energies $x_n=E_0(n)/J+nK$, with $K=4.76124821542906$. We treat each terminating decimal used as a threshold as an exact rational number.
+
+\subsection{How two signs locate the ground level}
+
+Set $g=2/n$ and take any nonzero vector $\phi$. Keep the three moments $M_j=\langle\phi,G_n^j\phi\rangle$, $j=0,1,2$, without dividing by the norm squared. Define
+\begin{equation}
+ \begin{aligned}
+ P_n(y)&=\langle\phi,(G_n-yI)(G_n-(y+g)I)\phi\rangle\\
+       &=M_2-(2y+g)M_1+y(y+g)M_0 .
+ \end{aligned}
+ \label{eq:enpoly}
+\end{equation}
+At $y=x_n$ the ground component contributes zero. Every other component carries a factor $d(d-g)\ge0$, where $d$ is its excitation energy in units of $J$. Thus $P_n(x_n)\ge0$ for \emph{every} choice of $\phi$. Here the gap estimate on the full Hilbert space removes any need to check which spin sectors occur in $\phi$.
+
+\begin{lemma}[Excluding an energy interval]\label{lem:enends}
+Suppose that $x_m/m\ge r$ for an even $m<n$. If $L=nr<U$ and $P_n(L),P_n(U)<0$, then $x_n>U$.
+\end{lemma}
+\begin{proof}
+Monotonicity gives $x_n\ge L$. The polynomial has positive quadratic coefficient $M_0$. On $[L,U]$ its graph lies below the chord between the two negative endpoint values. Thus no point in that interval can be $x_n$.
+\end{proof}
+
+To see how a good trial helps, write $\mu=M_1/M_0$ and $\sigma^2=M_2/M_0-\mu^2$. Completing the square gives
+\begin{equation}
+ \frac{P_n(y)}{M_0}=(y-\mu+g/2)^2+\sigma^2-g^2/4 .
+ \label{eq:envariance}
+\end{equation}
+When $\sigma<g/2$ there is an interval of negative values around $\mu-g/2$. A smaller variance widens it. A test at $U$ alone would leave open the possibility that the ground level lies to the left of the entire interval. The test at $L$ closes this possibility. Only the density $U/n$ passes to the next length, where a completely different trial can be used. The lengths need not be consecutive.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=1.07cm,y=0.91cm,>=stealth]
+ \fill[blue!7] (-1.45,0) rectangle (1.65,-1.64);
+ \draw[->,gray] (-4.45,0)--(4.52,0) node[right,black] {$y$};
+ \draw[blue!55!black,thick] (-3.8,1.4438) .. controls (-1.266667,-2.791933) and (1.266667,-2.791933) .. (3.8,1.4438);
+ \draw[densely dashed] (-1.45,0)--(-1.45,-1.27045) (1.65,0)--(1.65,-1.13405);
+ \draw[thick] (-1.45,-1.27045)--(1.65,-1.13405);
+ \fill (-1.45,-1.27045) circle(1.65pt) (1.65,-1.13405) circle(1.65pt);
+ \node[above] at (-1.45,0) {$L$};
+ \node[above] at (1.65,0) {$U$};
+ \node at (0,-.57) {$P_n(y)<0$};
+ \node[above] at (3.43,1.17) {$P_n(y)$};
+ \node[above] at (0,.84) {$x_n\ge L,\quad P_n(x_n)\ge0$};
+ \draw[->,thick,blue!55!black] (2.79,-.46)--(4.3,-.46);
+ \node[below] at (3.52,-.51) {$x_n>U$};
+\end{tikzpicture}
+\caption{How two negative values improve a lower bound. The quadratic lies below its chord on the shaded interval. The previous ring already excludes $y<L$, so the ground energy must lie to the right. The drawing is schematic.}\label{fig:quadratic}
+\end{figure}
+
+
+
+\subsection{Starting the calculation on ten sites}
+
+Every integer-spin multiplet has a component at total magnetization zero. We can therefore find the bottom of $h_{10}$ in that sector. Write the magnetic quantum numbers as digits $a_i=m_i+2\in\{0,\ldots,4\}$ of total sum $20$. Conjugation by $(-1)^{\sum_{i\ {\rm even}}a_i}$ reverses the sign of each hop, including across the seam. After this change of basis $80I-2h_{10}$ is entrywise nonnegative, since the longitudinal contribution to $h_{10}$ is at most $40$.
+
+A second diagonal similarity makes the entries integral. Multiply on the left by $\prod_i\binom4{a_i}^{1/2}$ and on the right by its inverse. Between a row $(a,b)$ and an allowed column $(a+1,b-1)$, the ladder factor $\sqrt{(4-a)(a+1)b(5-b)}$ becomes $(a+1)(5-b)$. Denote the resulting matrix by $C$. Give each of the $85\,735$ rotation orbits a positive integer value and lift these values to a vector $u$ on all words. The row sums after conjugation by $\diag(u)$ give the bound
+\begin{equation}
+ 80-2E_0(10)/J=\rho(C)
+ \le\max_i\frac{(Cu)_i}{u_i}
+ \le 175.89689197<175.9 .
+ \label{eq:enseed}
+\end{equation}
+The last comparison was checked with integers~\cite{proof}. The row ratios are constant within each orbit, so one representative suffices even if the maximizing eigenvector is unknown. The conclusion is $E_0(10)/J>-47.950$. The first test, at $n=12$, starts at $12(K-4.795)$ and ends at $-0.277800$.
+
+\subsection{Computing the moments without storing the wave function}
+
+A periodic matrix product state (MPS) specifies each amplitude by a trace of $D\times D$ matrices,
+\begin{equation}
+ \psi_n(m_1,\ldots,m_n)=\Tr(A_{m_1}\cdots A_{m_n}),\qquad -2\le m_i\le2 .
+ \label{eq:enpsi}
+\end{equation}
+Here $D$ is the bond dimension. For a word $u$ let $A_u$ be the ordered product of its letters. Each operator $O$ on a stretch of sites defines a linear map on $D\times D$ matrices,
+\begin{equation}
+ \Phi_O(Z)=\sum_{u,v}O_{vu} A_u Z A_v^\dagger,\qquad
+ T(Z)=\sum_{m=-2}^2 A_m Z A_m^\dagger .
+ \label{eq:eninsert}
+\end{equation}
+The map $T$ inserts the identity on one site. Expanding the ket and bra traces in the norm squared pairs each $A_m$ with its complex conjugate. Summing over $m$ gives the matrix of $T$ in vectorized coordinates, and closing both virtual lines gives $\Tr T^n$. This trace acts on a space of dimension $D^2$. The physical normalization contains no factor $5^{-n}$.
+
+For the first 31 lengths after the seed, take $\phi=\psi_n$ and put $Y_{ij}=\mathbf S_i\cdot\mathbf S_j+KI$. Write $B=\Phi_{Y_{12}}$, $V=\Phi_{Y_{12}^2}$ and $W=\Phi_{Y_{12}Y_{23}+Y_{23}Y_{12}}$. Expanding the sum of bonds gives
+\begin{equation}
+ \begin{aligned}
+ M_0&=\Tr T^n,\qquad M_1=n\Tr(BT^{n-2}),\\
+ M_2&=n\left[\Tr(VT^{n-2})+\Tr(WT^{n-3})
+      +\sum_{j=0}^{n-4}\Tr(BT^jBT^{n-4-j})\right].
+ \end{aligned}
+ \label{eq:enraw}
+\end{equation}
+Fix the first bond in $G_n^2$. The second bond can coincide with it, share one site on either side, or occupy one of $n-3$ positions disjoint from the first bond. The common site makes the two operator orders relevant in $W$. The first term uses $V$ because both factors act on the same pair of sites. The product $B^2$ occupies four sites and already occurs at $j=0$ in the last sum. Translation symmetry supplies the factor $n$.
+
+\subsection{From twelve sites to 164 sites}
+
+The trial tensors in this part of the calculation are fixed integer arrays with known normalization~\cite{proof}. Rotations and exchange of the two virtual legs reduce the size of the matrices. To specify the convention, write the virtual representation as $\bigoplus_i\mathbb C^{d_i}\otimes V_i$, where $V_i$ is the spin-$i$ space. On the maps from $V_j$ to $V_i$, let $Y_{ij}^{2,m}$ denote the spin-two tensor with unit Frobenius norm, with the positive highest component and the usual lowering convention. The magnetic label distinguishes it from the physical bond $Y_{ij}$ above. The matrix blocks are
+\begin{equation}
+ (A_m)_{ij}=\frac{b_{ij}}{2^{48}\sqrt{5}}\otimes Y_{ij}^{2,m},
+ \qquad b_{ji}=(-1)^{i+j}b_{ij}^{\mathsf T}.
+ \label{eq:entensor}
+\end{equation}
+This gives $A_m^\dagger=(-1)^mA_{-m}$, so $T$ is self-adjoint in the Hilbert--Schmidt inner product. The contraction splits into sectors of spin $s$ and exchange parity $\sigma=\pm1$. Denote the reduced dimensions by $d_{s,\sigma}$. Restoring magnetic multiplicities must give $\sum_{s,\sigma}(2s+1)d_{s,\sigma}=D^2$. This dimension check also covers sectors in which no individual eigenvector is retained.
+
+\paragraph{Direct contractions for $D=111$.}
+The ten lengths are $12,14,16,18,20,24,28,32,36,38$. The 21 nonempty blocks are small enough to evaluate~\eqref{eq:enraw} directly. The calculation carries a matrix center and a radius in Frobenius norm. For instance, if centers $A_c,B_c$ have radii $e_A,e_B$, a sufficient radius for their product is
+\begin{equation}
+ e_A\|B_c\|_F+\|A_c\|_F e_B+e_Ae_B+e_{\rm round}.
+ \label{eq:enround}
+\end{equation}
+The first three terms follow by expanding the product. Rounding each of $p$ entries by at most $2^{-88}$ adds at most $\lceil\sqrt p\rceil 2^{-88}$. A trace on a block of dimension $d$ amplifies a Frobenius error by at most $\sqrt d$. The raw moment intervals are recorded with denominator $2^{176}$.
+
+\paragraph{Controlling the discarded space for $D=988$.}
+The larger tensor is used at the 21 lengths
+\[
+ 40,42,\ldots,64,\quad 68,72,78,86,100,122,146,164 .
+\]
+There are 37 nonempty blocks with dimensions at most $7500$. Large powers of $T$ suppress small eigenvalues. We therefore evaluate selected modes explicitly and bound the rest as a group. The issue is how to certify that a floating-point eigensolver has missed no significant mode.
+
+In a block, round the candidate columns $Y$ and diagonal entries of $\Lambda$ to dyadic rationals. Write $Y=PL$ for the polar decomposition, with $P^{\mathsf T}P=I$, and put $Q=I-PP^{\mathsf T}$. The Gram defect $\gamma=\|Y^{\mathsf T}Y-I\|_F<10^{-10}$ implies $L\ge\sqrt{1-\gamma}\,I$. For $R=TY-Y\Lambda$ and $E=P^{\mathsf T}TP-\Lambda$, self-adjointness gives
+\[
+ EL+LE=P^{\mathsf T}R+R^{\mathsf T}P,\qquad QTPL=QR .
+\]
+Diagonalizing $L$ in the first identity bounds $\|E\|_F$ by $\|P^{\mathsf T}R\|_F/\sqrt{1-\gamma}$. The second identity bounds each off-diagonal block. Summing their squared errors yields
+\begin{equation}
+ \|T-(P\Lambda P^{\mathsf T}+QTQ)\|_F
+ \le\sqrt{\frac{2}{1-\gamma}}\|R\|_F
+ \le 1.415\|R\|_F<10^{-10}.
+ \label{eq:enpolar}
+\end{equation}
+A small residual verifies the selected columns. Bounding the other modes requires an additional pair of tests. Let $C_0$ approximate $T-Y\Lambda Y^{\mathsf T}$. For each sign, integer products certify a factor $L_\pm$ with
+\[
+ \left\|\frac{371}{1024}I\pm C_0-L_\pm L_\pm^{\mathsf T}\right\|_F<0.001 .
+\]
+Both Gram matrices are positive semidefinite. On the range of $Q$ the subtracted term $Y\Lambda Y^{\mathsf T}$ vanishes. Including the error in $C_0$ gives $\|QTQ\|\le q=0.364$. For instance, the complementary contribution to an ordinary power trace is at most $\|T\|_F^2q^{n-2}$ in absolute value.
+
+The two-insertion sum in~\eqref{eq:enraw} also couples retained and discarded vectors. Between eigenvalues $\lambda,\nu$ of the block approximation in~\eqref{eq:enpolar}, its weight for $k=n-4$ is
+\[
+ \sum_{j=0}^{k}\lambda^j\nu^{k-j}
+ =\frac{\lambda^{k+1}-\nu^{k+1}}{\lambda-\nu}
+ \quad (\lambda\ne\nu).
+\]
+For equal arguments the sum is $(k+1)\lambda^k$. Take a retained column $P_i$ with $|\lambda_i|>0.42$ and a complementary $|\nu|\le q$. The term with numerator $\nu^{k+1}$ is bounded by $q^{k+1}/(0.42-q)$ after division. The other term requires the inverse of $D_i=\lambda_i I-QTQ$ on the complement. With $b=QBP_i$ and an approximate solution $z$ in that subspace,
+\begin{equation}
+ b^{\mathsf T}D_i^{-1}b
+ =2b^{\mathsf T}z-z^{\mathsf T}D_i z+
+ (b-D_i z)^{\mathsf T}D_i^{-1}(b-D_i z).
+ \label{eq:enmixed}
+\end{equation}
+The final term costs at most $\|b-D_i z\|^2/(0.42-q)$. This quadratic dependence on the residual helps resolve the small signs below. For $|\lambda_i|\le0.42$ the geometric sum is bounded directly by $0.42^k/(1-q/0.42)$. When both vectors belong to the complement, the entire sum is bounded in absolute value by $(k+1)\|B\|^2\|T\|_F^2q^{k-2}$. Indeed $|\lambda^j\nu^{k-j}|$ is at most the weighted mean of $|\lambda|^k$ and $|\nu|^k$ with weights $j/k$ and $1-j/k$. Each row or column of the insertion has squared norm at most $\|B\|^2$, and the squared eigenvalues sum to at most $\|T\|_F^2$.
+
+The archived calculation uses $\|B\|\le9$, $\|V\|\le81$ and $\|W\|\le162$. For a physical operator $O$ on $\ell$ sites the bound $\|\Phi_O\|\le\|O\|\,\|T^\ell\|$ follows by Cauchy--Schwarz on the two families of MPS words in the Hilbert--Schmidt pairing, after polar decomposition of the test matrices~\cite{proof}. The single-bond spectrum before shifting is $-6,-5,-3,0,4$, so $\|Y_{12}\|<8.8$. Together with $\|T\|\le1+10^{-10}$ this gives the three bounds. The final intervals include both orders, the perturbation in~\eqref{eq:enpolar}, the insertion errors and the magnetic multiplicities~\cite{proof,audit}.
+
+\paragraph{Passing the energy bound from one length to the next.}
+At fixed $y$ the right side of~\eqref{eq:enpoly} is linear in each moment. Taking the upper endpoint for positive coefficients and the lower endpoint for negative ones bounds it from above. Table~\ref{tab:enends} shows representative rows of the accepted sequence. All 62 tests through 164 sites are strictly negative. The final step goes directly from 146 to 164. It gives
+\begin{equation}
+ \frac{x_{164}}{164}>\frac{-0.006068}{164}=-0.000037,
+ \qquad x_{224}>224(-0.000037)=-0.008288 .
+ \label{eq:en164}
+\end{equation}
+
+\begin{table}[htbp]
+\centering
+\caption{Selected endpoint tests in the original calculation~\cite{proof}. The last two columns give upper bounds rounded toward $+\infty$. Each $L$ uses the immediately preceding tested length, including lengths omitted here. The last two rows use the trial described below.}
+\label{tab:enends}
+\small
+\begin{tabular}{rrrrr}
+\toprule
+$n$ & $D$ & $U$ & $10^{12}P_n(L)$ & $10^{12}P_n(U)$\\
+\midrule
+ 12 & 111 & $-0.277800$ & $-16\,404\,709\,311$ & $-102\,894\,865$\\
+ 38 & 111 & $-0.083400$ & $-48\,773\,454$ & $-3\,509\,405$\\
+ 40 & 988 & $-0.077100$ & $-267\,083\,539$ & $-4\,463\,547$\\
+100 & 988 & $-0.014100$ & $-46\,877\,632$ & $-2\,310\,538$\\
+146 & 988 & $-0.006300$ & $-19\,030\,273$ & $-937\,210$\\
+164 & 988 & $-0.006068$ & $-4\,207\,293$ & $-296\,980$\\
+\midrule
+224 & 1573 & $-0.001320$ & $-3\,487\,932$ & $-20\,091$\\
+312 & 1573 & $-0.000261$ & $-7\,079\,877$ & $-1\,495$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Longer rings and a worked 312-site test}
+
+At $224$ and $312$ sites the bond dimension is $1573$. The multiplicity matrices in \texttt{trial\_further.json} have scale $10^{-16}$ and are expanded using the spin tensors of \cite{proof}. A virtual gauge transformation $A_m\mapsto G A_mG^{-1}$ cancels in the periodic trace. Here we do not impose the adjoint relation in \eqref{eq:entensor}. The trial uses a slightly different energy origin,
+\begin{equation}
+ \begin{aligned}
+ \kappa&=4.76124819623059,\qquad K-\kappa=0.00000001919847,\\
+ X&=h_n+n\kappa I,\qquad m_j=\langle\psi_n,X^j\psi_n\rangle,\qquad
+ \phi=(I-\tau X)\psi_n .
+ \end{aligned}
+ \label{eq:enlong}
+\end{equation}
+Use $\tau=0$ at $224$ sites and $\tau=0.0612$ at $312$ sites. The filter multiplies a component of energy $z$ under $X$ by $1-\tau z$. It can reduce the second moment while barely changing low-energy components. Its usefulness is tested by the resulting inequalities. The target energy $x_n$ still uses $K$. With $a=n(K-\kappa)-y$, the same test becomes
+\begin{equation}
+ \begin{aligned}
+ W_i&=m_i-2\tau m_{i+1}+\tau^2m_{i+2},\qquad i=0,1,2,\\
+ P_n(y)&=W_2+(2a-g)W_1-a(g-a)W_0 .
+ \end{aligned}
+ \label{eq:enfiltered}
+\end{equation}
+Thus $224$ sites require moments through degree two, and $312$ sites through degree four. At this scale the transfer space has $1573^2=2\,474\,329$ coordinates. The calculation groups the marked bonds in $X^j$ into consecutive runs. A run of $\ell$ bonds occupies $\ell+1$ sites. A companion matrix $\mathcal C(v)$ records how many sites of a run remain to be read, while the power of $v$ counts how many factors of $X$ have been inserted. The coefficient of $v^j$ in its full power trace, multiplied by $j!$, is $m_j$.
+
+There are 41 nonempty symmetry blocks among 42 labels. Contour estimates isolate 38 exterior roots within their respective blocks and bound the remaining contribution collectively. Appendix~\ref{app:poles} gives the coefficient formula, the residual checks and the interior error estimate. The roots here describe the chosen MPS contraction. Their separation enters the error estimate for $m_j$ and has no interpretation as a physical gap.
+
+\paragraph{The 224-site step.}
+The recorded intervals imply $m_0\ge1.0175$, $-599\le10^6m_1\le-590$ and $10^6m_2\le6.466$. At $L=-0.008288$ the coefficient $2a-g$ is positive. At $U=-0.00132$ it is negative. Choosing the corresponding endpoint for $m_1$ gives
+\[
+ \begin{aligned}
+ 10^6P_{224}(L)&<-5.328-4.517+6.466<0,\\
+ 10^6P_{224}(U)&<-10.2465+3.762+6.466<0 .
+ \end{aligned}
+\]
+Lemma~\ref{lem:enends} now gives $x_{224}>-0.00132$.
+
+\paragraph{The 312-site step.}
+Here $L=-312(0.00132)/224=-1287/700000$ and $U=-0.000261$. It is important to combine repeated occurrences of a moment before applying a one-sided bound. Expand
+\[
+ (1-\tau z)^2(z+a)(z+a-g)=\sum_{j=0}^{4}c_j z^j .
+\]
+At both endpoints the signs of $c_j$ in ascending order are $-,-,+,-,+$. For example, $c_1=2a-g+2\tau a(g-a)$ stays negative since $2a-g<-0.0027$ and the correction is at most $\tau g^2/2<0.000002$. Thus $\sum_j c_j\widehat m_j$ is an upper bound on $P_{312}(y)$ for the following outward choices~\cite{proof,audit},
+\begin{equation}
+ \begin{aligned}
+ \widehat m_0&=1.00210,\\
+ 10^6(\widehat m_1,\widehat m_2,\widehat m_3,\widehat m_4)
+ &=(-88.976,8.11012,114.443,1872.61).
+ \end{aligned}
+ \label{eq:encaps}
+\end{equation}
+For hand calculation, regroup this upper bound by putting
+$u_i=\widehat m_i-0.1224\widehat m_{i+1}+0.00374544\widehat m_{i+2}$.
+Then $u_0>1.00211$, $10^6u_1=-89.54003929808$, and
+\[
+ 10^6u_2=8.11012-14.0078232+7.0137483984<1.116046 .
+\]
+This last line shows the effect of the filter. At the more demanding endpoint $U$, one has $0.00026698<a<0.00026700$ and $0.00641025<g<0.00641026$. Substitution in $-a(g-a)u_0+(g-2a)|u_1|+u_2$ gives
+\begin{equation}
+ 10^6P_{312}(U)<-1.64359+0.52617+1.116046=-0.001374 .
+ \label{eq:en312}
+\end{equation}
+At $L$ the same three terms give $10^6P_{312}(L)<-8.438+0.244+1.116046<0$. Hence $x_{312}>-0.000261$. Retaining the full precision of the moment intervals gives the slightly tighter bounds in Table~\ref{tab:enends}. These small numbers measure the slack of an inequality for an unnormalized vector. Rescaling the vector changes the slack while leaving the inferred energy bound unchanged.
+
+\subsection{Why the 2496-site upper bound costs no further contraction}
+
+For the last sign the direction of the variational principle is already the desired one. Let $\lambda(v)$ be the simple root of the companion matrix in the spin-zero, positive-parity block that satisfies $\lambda(0)>0.999$. All other roots at zero have modulus below $0.999$. Consequently the norm squared has leading term $\lambda(0)^n$, and the first moment of $X$ has leading term $n\lambda(0)^{n-1}\lambda'(0)$. The remaining terms at both orders are bounded by a polynomial in $n$ times $0.999^n$. The certified coefficient intervals give
+\begin{equation}
+ \lim_{\substack{n\to\infty\\ n\ \mathrm{even}}}
+ \frac{\langle\psi_n,G_n\psi_n\rangle}{n\langle\psi_n,\psi_n\rangle}
+ =\frac{\lambda'(0)}{\lambda(0)}+K-\kappa
+ <-10^{-14}.
+ \label{eq:enslope}
+\end{equation}
+For every sufficiently large even $n\ge2496$ the trial is nonzero. Monotonicity and the variational principle in that order give
+\[
+ \frac{x_{2496}}{2496}\le\frac{x_n}{n}
+ \le\frac{\langle\psi_n,G_n\psi_n\rangle}{n\langle\psi_n,\psi_n\rangle}.
+\]
+Taking the limit on the right proves $x_{2496}<0$. Only the limiting \emph{trial} energy density was evaluated. The two inequalities transfer its sign to the exact ground energy of a fixed finite ring. Together with the two lower bounds this establishes~\eqref{eq:eninputs} from the finite enclosures.
+
+\section{Bounding the partition function at 224 sites}\label{sec:heat}
+
+The energy bounds locate the bottom of the spectrum. They say little about how many states lie just above it. This section bounds their \emph{combined} Boltzmann weight, including the ground state, at one fixed time. We will show that
+\begin{equation}\label{eq:heatgoal}
+ F_{224}(8)<67.3.
+\end{equation}
+The key is that $224=8\cdot28$. If $\lambda$ is an eigenvalue of the spatial transfer operator $L=\mathcal K_8$, its contribution at length 224 is $(\lambda^8)^{28}$. We first bound the sum of the eighth powers in the rotation-invariant subspace. A second calculation shows how much of this sum must be spent on a single eigenvalue, leaving less for the rest. We then bound the other rotation sectors. No energy estimate at 224 sites enters this calculation.
+
+\subsection{Five twists bound the scalar part}
+On the closing bond multiply the term raising the left spin by $e^{i\theta}$ and its adjoint by $e^{-i\theta}$. Denote the resulting dimensionless Hamiltonian by $h_n(\theta)$ and its shifted partition function by $F_n(8,\theta)$. By \eqref{eq:sphistory},
+\begin{equation}\label{eq:heatchar}
+ F_n(8,\theta)=\Tr(L^n \mathcal U_\theta)
+  =\sum_{s,i}\lambda_{s,i}^n\chi_s(\theta),
+ \qquad \chi_s(\theta)=\sum_{j=-s}^s e^{ij\theta}.
+\end{equation}
+Here $i$ enumerates multiplets of spin $s$ in the history space. A scalar is a copy with $s=0$. Take the weighted mean $A_8$ of $F_8(8,2\pi j/30)$ for $j=0,6,10,12,15$, with respective weights $(1,12,20,12,15)/60$. The same mean of $\chi_s$ is
+\[
+ d_s=1-s+\lfloor s/2\rfloor+\lfloor s/3\rfloor+\lfloor s/5\rfloor.
+\]
+Indeed, $d_0=1$ and the finite geometric sums give the average of $\chi_s-\chi_{s-1}=2\cos(s\theta)$ as $-1+\sum_{a\in\{2,3,5\}}\mathbf 1_{a\mid s}$. Also $\lfloor s/a\rfloor\ge(s-a+1)/a$, so $d_s\ge(s-29)/30>-1$. Integrality gives $d_s\ge0$. Some higher spins survive, for example $d_6=1$. Since all eighth powers are nonnegative,
+\begin{equation}\label{eq:heatmoment}
+ \sum_i\lambda_{0,i}^8\le A_8.
+\end{equation}
+
+\subsection{Counting the low levels of the eight-site ring}
+We need an \emph{upper} bound on a heat trace. Finding a few eigenvectors with small residuals would leave open the possibility of a missing low level. We give the counting argument and the data needed to reconstruct the heat sum from the verified intervals in \cite{proof,audit}.
+
+\paragraph{Block construction.}
+Spread the twist equally over the bonds by site rotations and apply the sublattice sign. The Hamiltonian then preserves momentum and total magnetization $m$. A word of digits $a_i=S^z_i+2$ and period $d_x$ contributes at momentum $2\pi k/8$ if $8\mid kd_x$. If a hop raises $a$ and lowers the neighboring digit $b$ in direction $\sigma=\pm1$, and the result is translate $\ell$ of a representative of period $d_z$, its entry is
+\[
+ -\sqrt{\frac{(4-a)(a+1)b(5-b)d_x}{4d_z}}\,
+ \exp\!\left(\frac{2\pi i(\sigma j+30k\ell)}{240}\right).
+\]
+The orbit normalizations give $\sqrt{d_x/d_z}$. Spin reversal with complex conjugation pairs $(m,k)$ with $(-m,-k)$. Thus at $m=0$ we use $k=0,\ldots,4$ at all five angles, counting $1,2,3$ twice. At $m=1$ we use all eight momenta at the four nonzero angles, doubling for $m=-1$. These are $25+32=57$ blocks. The dimensions per magnetization are $38165$ and $37080$, the coefficients of degrees 16 and 17 in $(1+x+\cdots+x^4)^8$.
+
+\paragraph{A check against missing levels.}
+Use the unshifted cutoff $T_*=\tau-2^{-20}$, where $\tau=-35.5$. The rounded Hermitian block differs from the exact one by at most $\epsilon=2^{-22}$ in operator norm. Indeed, with $D=2^{29}$ the real and imaginary errors per hop are each at most $2/D$ including the root and phase enclosures. At most 16 outgoing and 128 incoming terms give $\sqrt{16\cdot128}\,2\sqrt2/D=\epsilon$ by the row and column sum bound.
+
+Subtract $\tau I$ from the rounded block and partition it as $\left(\begin{smallmatrix}A&B\\B^*&C\end{smallmatrix}\right)$ with $p$ selected indices in $A$. On the complementary minor at zero twist and momentum, subtract a further $I/4$. A positive diagonal similarity gives a matrix with positive diagonal entries and strict row diagonal dominance. The reference has nonpositive off-diagonal entries. Replacing a vector by its entrywise modulus bounds each phased hop from below by the reference quadratic form, padding missing orbits with zeros. Paying both rounding errors gives $C>(1/4-2\epsilon)I>I/5$.
+
+The number of nonpositive eigenvalues is therefore that of the Schur complement $S=A-BC^{-1}B^*$. For an approximate solution $X$ of $CX=B^*$ put $R=CX-B^*$ and $W=A-\operatorname{Herm}(BX)$, where $\operatorname{Herm}(D)=(D+D^*)/2$. Substitution gives
+\begin{align*}
+ S-W&=\operatorname{Herm}(X^*R)-R^*C^{-1}R,\\
+ \|S-W\|&\le\eta=\|R\|_F(\|X\|_F+5\|R\|_F).
+\end{align*}
+For $r$ proposed intervals one needs $p-r$ independent positive directions of $S$. Round $W$ to $W_0$ with error at most $p/2^{23}$. For $p-r$ trial columns $V$ with diagonal centers $\Lambda$, the checks give $\gamma=\|V^*V-I\|_F<10^{-3}$ and $\|\Lambda\|\le256$. Thus, writing $e=\|W_0V-V\Lambda\|_F$,
+\[
+ \|V^*SV-\Lambda\|\le
+ 2e+256\gamma+(1+\gamma)(\eta+p/2^{23}).
+\]
+The smallest diagonal entry exceeds the right side by more than $0.178$ and $0.224$ in the two sectors, respectively. Thus at most $r$ exact eigenvalues lie below $T_*<\tau-\epsilon$. Conversely, for every center $\xi$ the residual norm of a normalized vector in the rounded block plus $\epsilon$ fits within the distance to the nearer interval endpoint. The $r$ disjoint intervals in each block lie below $T_*$, so they exhaust the low spectrum with multiplicity.
+
+\begin{table}[tbp]
+\centering
+\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}rrr rrrr r@{}}
+\toprule
+$j$&$b_j$&$m$&\multicolumn{4}{c}{$-10^9\ell$}&$F_8$ upper\\
+\midrule
+0 &1&0 &38521873266&37976305940&36887775903&&32.8704412981\\
+6 &12&0&38290546771&37904029181&36759567747&&5.2620300237\\
+  &&1&37652146261&36718311148&&&\\
+10&20&0&38002637580&37815294162&36444485317&&0.6096315546\\
+  &&1&37117331849&35592120125&36441859109&35629296967&\\
+12&12&0&37893299240&37780153229&36170536749&&0.2917616116\\
+  &&1&36787918882&35741261511&36271180613&35848328174&\\
+15&15&0&37827884239&37758074787&35718249897&&0.1936534238\\
+  &&1&36281862445&35999645576&35999645571&36281862526&\\
+\bottomrule
+\end{tabular}
+\caption{Eight-site data at $\theta=2\pi j/30$ from \cite{proof}. Each integer gives the lower endpoint $\ell$ of one unshifted energy interval after division by $-10^9$. Count each $m=1$ entry twice. The last column includes all magnetizations. The angular weights are $b_j/60$.}
+\label{tab:heat8}
+\end{table}
+
+\paragraph{Restoring the other magnetizations.}
+At zero angle the three neutral levels $a,b,c$ in increasing order have upper endpoints $-38.521865010$, $-37.976293765$, $-36.887762392$. Their lower endpoints are in Table~\ref{tab:heat8}. Every multiplet has one neutral member. The bound $\epsilon_m\ge\epsilon_0+m^2/4$ from \eqref{eq:ordfield} excludes $a$ at $|m|=1$, both $a,b$ at $|m|=2$, and all three at $|m|\ge3$. The last step uses the completeness of the neutral list, since the field bound at $|m|=3$ is itself below $T_*$. Budget two additional copies of $b$ and four of $c$.
+
+At any real twist the signed product basis gives the entrywise bound $|32I-h_8(\theta)|\le32I-h_8(0)$. The exponential series bounds the entire trace at each $m$ by its zero-angle value. Hence for $j\ne0$ the omitted $|m|\ge2$ require only two extra copies of $c$ below the cutoff. Let $\mathcal D_j$ collect the tabulated lower endpoints with these multiplicities and extra copies. With $w(E)=e^{-8(E+8K)}$,
+\begin{equation}\label{eq:heatsum}
+ F_8(8,2\pi j/30)
+ \le \sum_{\ell\in\mathcal D_j}w(\ell)
+       +(5^8-|\mathcal D_j|)w(T_*).
+\end{equation}
+Denote the three zero-twist lower endpoints by $a_-,b_-,c_-$. The first row then uses $w(a_-)+3w(b_-)+5w(c_-)+(5^8-9)w(T_*)$. A possible extra copy only increases this bound, since it replaces a smaller cutoff weight. For each exponent of magnitude at most 32 the positive Taylor sum through degree 160 has remainder bounded by twice the next term. Invert for negative arguments. Combining the five rounded ceilings gives
+\[
+ A_8\le \frac{1146133733707}{600000000000}<1.911=:A_*.
+\]
+
+\subsection{Locating one scalar eigenvalue with an auxiliary boundary}
+Using \eqref{eq:heatmoment} alone would give $A_*^{28}$, far too large. To prevent all the weight from being assigned to one mode, we exhibit a scalar eigenvalue between $y=0.966$ and $H=1.0182$. A quadratic expectation suffices.
+
+\paragraph{The trial function.}
+The auxiliary space at each end has multiplicities $(4,6,7,6,3,1)$ for spins $0,\ldots,5$, hence dimension 137. The integer entries in \texttt{covariant137.json} divided by $10^{10}$ specify a scalar $Q$ and reduced vector entries $c_{ik}$, with copy indices suppressed \cite{proof}. The scalar is real symmetric on each multiplicity space and mixes equal spins only. The reduced matrices obey $c_{ik}=c_{ki}^{\mathsf T}$, ensuring that $C^z$ below is self-adjoint. From spin $k$ to spin $i$ at common weight $m$, set
+\[
+ C^z_{ik}(m)=c_{ik}
+ \begin{cases}
+ m,&i=k,\\
+ \sqrt{\max(i,k)^2-m^2},&|i-k|=1,\\
+ 0,&\text{otherwise},
+ \end{cases}
+ \quad C^+=[C^z,S^+],\quad C^-=(C^+)^*.
+\]
+These entries satisfy $[S^+,C^+]=0$, $[C^+,S^-]=2C^z$ by the ladder formula. Time reversal fixes $Q$ and $iC^\alpha$ for each Cartesian component. For a history, insert $iC^\alpha$ at each event of color $\alpha$ and $e^{-uQ}$ in each intervening interval of length $u$, including the end intervals. The trace of the ordered product defines a real rotation-invariant function $f$. Factorial simplex volumes ensure square integrability.
+
+Interleave the boundary events with those on $c=0,1,2$ physical spins. The two factors of $i$ per event give the negative sign of the interaction in the exponential. The ordered expansion therefore yields
+\begin{equation}\label{eq:heataux}
+\begin{aligned}
+ M_c&=e^{-8\cdot4.7612}\langle f,L^c f\rangle
+ =\Tr e^{-8[Q_L+Q_R+V_c+(4.7612+cK)I]},\\
+ V_0&=\mathbf C_L\cdot\mathbf C_R,\qquad
+ V_1=(\mathbf C_L+\mathbf C_R)\cdot\mathbf S_1,\\
+ V_2&=\mathbf C_L\cdot\mathbf S_1+
+       \mathbf S_1\cdot\mathbf S_2+\mathbf S_2\cdot\mathbf C_R.
+\end{aligned}
+\end{equation}
+The common shift $4.7612$ occurs once. The factor $cK$ counts only the physical sites. Coupling the spins and using interchange parity for $c=0,2$ gives $21,13,29$ blocks, respectively. Weighting each total spin $s$ by $2s+1$ restores the dimensions $18769,93845,469225$.
+
+\paragraph{Bounding the discarded space.}
+The 63 blocks use 801 trial columns and leave 66598 other reduced coordinates. To see why this suffices, let $G$ be one shifted block rounded on the $2^{-45}$ grid. Assembly on the $2^{-108}$ grid bounds the pre-rounding error per entry by $2^{-77}$. Allowing one final grid unit per entry and one for the shift gives $\|G-G_{\rm exact}\|\le5001/2^{45}$ in dimension at most 5000 \cite{audit}.
+
+Write $Y$ for the trial columns, $\Lambda$ for their diagonal energy estimates, $B_0=2^{21}$, $Z$ for $Y$ rounded to grid $1/B_0$, and $\widehat G$ for $G$ rounded to grid $1/B_0^2$. Write $R=GY-Y\Lambda$. The integer tests, with maximum absolute row sum denoted by $\|\cdot\|_\infty$, verify a factor $D_0$ and the bounds
+\begin{align*}
+ \|Z^*Z-I\|_\infty&<1/10,\qquad \|R\|_F<10^{-10},\\
+ \|\widehat G+16ZZ^*-(21/4)I-D_0D_0^*\|_\infty&<1/8.
+\end{align*}
+The purpose of $16ZZ^*$ is to raise the trial directions. For a unit vector orthogonal to $Y$ its expectation is at most $16\|Z-Y\|^2$. The compression of $G$ to this complement is therefore bounded below by
+\[
+ 21/4-1/8-5000/(2B_0^2)-16\big(5000/(2B_0)\big)^2>5.
+\]
+The Gram bound and $\|Y-Z\|\le5000/(2B_0)$ give $\sigma_{\min}(Y)>0.9$ for nonempty $Y$. Write $Y=UP$ in polar form and $D_1=U^*GU-\Lambda$. Then
+\[
+ D_1P+PD_1=U^*R+R^*U,\qquad
+ (I-UU^*)GU P=(I-UU^*)R.
+\]
+Diagonalizing $P$ bounds both $\|D_1\|$ and the off-diagonal block norm by $\|R\|_F/0.9$. The exact matrix is within $5001/2^{45}+2\cdot10^{-10}/0.9<\varepsilon=5\cdot10^{-10}$ of the direct sum of $\Lambda$ and the complement. By min--max this controls every ordered eigenvalue. In a block of size $d$ with $k$ columns and $S_\Lambda=\sum_i e^{-8\Lambda_{ii}}$, the trace thus lies between
+\[
+ (1-8\varepsilon)S_\Lambda
+ \quad\text{and}\quad
+ \frac{S_\Lambda+(d-k)e^{-40}}{1-8\varepsilon}.
+\]
+The exponential evaluator divides the absolute argument by 512, bounds the positive Taylor remainder after degree 20 by twice term 21, and squares nine times with outward rounding. Inversion handles negative arguments. After summing with spin multiplicities, the three one-sided estimates from \cite{proof,audit} are
+\[
+ M_0\le 2.06297690,\qquad M_1\ge 2.09653454,\qquad M_2\le 2.13083802.
+\]
+
+\subsection{From the quadratic form to the full trace}
+With the chosen $H,y$ these bounds give
+\begin{equation}\label{eq:heatform}
+ M_2-(H+y)M_1+HyM_0\le-0.00000051939372.
+\end{equation}
+By \eqref{eq:heataux} the left side is a positive multiple of $\langle f,(L-HI)(L-yI)f\rangle$. The polynomial is negative only on $(y,H)$, so compact self-adjointness yields a scalar eigenvalue $\lambda$ there. Set $z=\lambda^8$. By \eqref{eq:heatmoment} the other scalar eighth powers sum to at most $A_*-z$. Concentrating that remainder on a single mode bounds their 28th powers. Convexity, symmetry about $A_*/2$, and $H^8+y^8>A_*$ then give
+\[
+ \sum_i\lambda_{0,i}^{224}\le z^{28}+(A_*-z)^{28}
+ \le H^{224}+(A_*-H^8)^{28}.
+\]
+This argument never needs to identify $\lambda$ as the largest eigenvalue.
+
+Finally let $q_j$ be the Fourier coefficients of $F_{224}(8,\theta)$. Each spin $s$ contributes once to every index $|j|\le s$, so $q_0-q_1$ is exactly the scalar part and the rest is $3q_1+2\sum_{j\ge2}q_j$. The imaginary twist bound \eqref{eq:sptwist} at $u=2/75$ gives, for $j\ge1$,
+\[
+ \frac{q_j}{F_{224}(8)}
+ \le \exp\!\big(224[8\sqrt{22}(\cosh u-1)-uj]\big)
+ \le 0.9868^{224}\,0.003^{j-1}.
+\]
+Here $\sqrt{22}<4.7$, $\cosh u\le(1-u^2/2)^{-1}$ and $e^{-224u}<0.003$. Summing the geometric series and moving this fraction of the trace to the left gives the desired bound,
+\begin{equation}\label{eq:heatfinal}
+ F_{224}(8)\le
+ \frac{H^{224}+(A_*-H^8)^{28}}
+ {1-0.9868^{224}(3+2\cdot0.003/0.997)}
+ \le 67.119056810<67.3 .
+\end{equation}
+
+\section{From four finite estimates to concentration in two directions}\label{sec:propagate}
+
+Why should data at a few lengths say anything about an arbitrarily long ring? The key is to evaluate the same trace in two ways. Cooling the ring raises each thermal weight to a higher power. Lengthening it does the same to the spatial weights. A distribution concentrated on its largest entry becomes more concentrated when raised to a power and normalized again. We will quantify how much is gained in one direction and how much may be lost in the other. This is where the spectral order in \emph{both} directions enters the argument.
+
+\subsection{How the estimate at 224 sites reaches 312 sites}
+
+We use the following weakened form of \eqref{eq:inputs}, with $a_n=-x_n$ the negative of the \emph{total} shifted ground energy.
+\[
+ F_{224}(8)\le 67.3,\qquad a_{224}\le 0.00132,\qquad
+ a_{312}\le 0.000261,\qquad a_{2496}\ge 0 .
+\]
+Write $R_n(t)=e^{-ta_n}F_n(t)$. In $R_n$ the ground contributes exactly one. On changing $u$ to $t\ge u$, every excited term is multiplied by a factor at most $c=\exp[-2(t-u)/n]$ because $\delta_n\ge 2/n$. Consequently $R_n(t)-1\le c(R_n(u)-1)$. If $F_n(u)\le H$ and $a_n\le D$, undoing the normalization gives
+\begin{equation}\label{eq:radamp}
+ \begin{aligned}
+ F_n(t)&\le (1-c)e^{ta_n}+cH e^{(t-u)a_n}\\
+       &\le e^{tD}\big[1+c(He^{-uD}-1)\big].
+ \end{aligned}
+\end{equation}
+Both terms on the first line are nondecreasing with $a_n$. This explains why the replacement by $D$ is safe even though the normalization factor $e^{-ua_n}$ alone decreases with $a_n$.
+
+In space, let $b_i=\rho_i(t)^n/F_n(t)$, where $\rho_i(t)$ are the nonnegative spatial moduli including the shift. For even $m\ge n$ the ratio $F_m(t)/F_n(t)^{m/n}=\sum_i b_i^{m/n}$ is at most one. Apply \eqref{eq:radamp} at 224 from $8$ to $448$, then increase the length by the factor $312/224=39/28$. With $D_0=0.00132$ and $D=0.000261$, the scalar comparison to check is
+\begin{equation}\label{eq:raanchor}
+ \begin{aligned}
+ H_*&=e^{448D_0}\big[1+e^{-440/112}(67.3e^{-8D_0}-1)\big],\\
+ F_{312}(448)&\le H_*^{39/28}<e^{448D}(1+96 e^{-896/312}).
+ \end{aligned}
+\end{equation}
+Applying \eqref{eq:radamp} once more at 312 gives our starting estimate
+\begin{equation}\label{eq:raenvelope}
+ a_n\le D,\qquad F_n(t)\le e^{tD}(1+v e^{-2t/n})\quad(t\ge t_0),
+ \qquad (n,v,t_0)=(312,96,448).
+\end{equation}
+
+\subsection{One of three lengths must work}
+
+We now want a lower bound on the amount of concentration. Let $B>0$. Define $T$ for integer $w\ge2$ and $S$ for even $w\ge4$ by
+\begin{equation}\label{eq:rapur}
+ T(w,B)=\frac{F_{2w}(2B)}{F_{2w}(B)^2},
+ \qquad
+ S(w,B)=\frac{F_{2w}(2B)}{F_w(2B)^2}.
+\end{equation}
+The energy shift cancels from both ratios. The first ratio is the sum of squared Gibbs probabilities on a ring of length $2w$ at inverse temperature $B$. The second is the sum of squares of $\rho_i(2B)^w/F_w(2B)$. Each sum is called a purity. It is one for a single occupied level and $1/k$ for $k$ equal probabilities. In particular $S$ is a property of the spatial transfer spectrum and concerns no partition of the physical chain into subsystems.
+
+Suppose \eqref{eq:raenvelope} holds. Choose $t_0\le\tau\le B$ and $d>0$. Squaring the spatial sum bounds the trace at twice the length,
+\begin{equation}\label{eq:radouble}
+ \begin{aligned}
+ D'&=2D-d,\qquad M=e^{\tau d}(1+v e^{-2\tau/n})^2-1,\\
+ F_{2n}(\tau)&\le F_n(\tau)^2\le e^{\tau D'}(1+M).
+ \end{aligned}
+\end{equation}
+The decision now depends on a ground energy we have not calculated. We can proceed without knowing it by treating both possibilities.
+
+\emph{If $a_{2n}<D'$}, use \eqref{eq:radamp} at length $2n$ from $\tau$ onwards. The correction is $M e^{-(t-\tau)/n}$. Thus \eqref{eq:raenvelope} holds again with $(n,D,v,t_0)$ replaced by $(2n,D',V,\tau)$ for any $V\ge M e^{\tau/n}$. Move to the next row of Table~\ref{tab:rastart}.
+
+\emph{If $a_{2n}\ge D'$}, then $R_{2n}(\tau)\le 1+M$. Cooling to $B$ leaves a relative excited weight at most $M e^{(\tau-B)/n}$. Indeed $T(n,B)=R_{2n}(2B)/R_{2n}(B)^2$, whose numerator is at least one. In $S$ keep $e^{2BD'}$ in the numerator and use the parent bound \eqref{eq:raenvelope} at $2B$ in the denominator. We obtain
+\begin{equation}\label{eq:rastart}
+ T(n,B)\ge \frac{1}{(1+M e^{(\tau-B)/n})^2}>p,\qquad
+ S(n,B)\ge \frac{e^{-2Bd}}{(1+v e^{-4B/n})^2}>s .
+\end{equation}
+Equality in the comparison of $a_{2n}$ with $D'$ belongs here. In the last row $D'=0$ and $a_{2496}\ge0$, so the three rows exhaust all possibilities. The proof will work for each of the three possible starts separately.
+
+\begin{table}[htbp]
+ \centering\small
+ \caption{Parameters for \eqref{eq:radouble} and \eqref{eq:rastart}. Only the three indicated energy columns are rescaled. The first increase of $w$ takes it from $n$ to $w_1$.}\label{tab:rastart}
+ \setlength{\tabcolsep}{3.5pt}
+ \begin{tabular}{rrrrrrrrrrr}
+ \toprule
+ $n$ & $10^6D$ & $v$ & $10^6d$ & $10^6D'$ & $\tau$ & $B$ & $w_1$ & $V$ & $p$ & $s$\\
+ \midrule
+ 312  &261&96&392&130&966&1210&452&24.11&0.445&0.387\\
+ 624  &130&24.11&210&50&1528&2184&838&10.65&0.572&0.399\\
+ 1248 &50&10.65&100&0&2596&4114&1632&6.12&0.664&0.438\\
+ \bottomrule
+ \end{tabular}
+\end{table}
+
+For example, the first row tests $a_{624}$ against $0.000130$. Below this threshold the next coefficient is $24.11$. At or above it, the lower bounds are $0.445$ and $0.387$ at $(312,1210)$. Using $M$ itself for the thermal estimate retains precision. The rounded value $V$ is needed only to continue to the next row.
+
+\subsection{How much can a purity tell us about higher powers?}
+
+Let $b_0=x$ be the largest member of a probability list, and put $P_k=\sum_i b_i^k$. If all other entries satisfy $b_i\le gx$ for a known $0<g\le1$, summing $b_i^2\le gx b_i$ over the tail gives the first bound below. If the next largest entry occurs at least three times, each tail entry is at most $(1-x)/3$, giving the second.
+\begin{equation}\label{eq:rahead}
+ P_2\le x^2+gx(1-x),\qquad
+ P_2\le x^2+(1-x)^2/3 .
+\end{equation}
+Use either bound under its own hypothesis. In the second case require $P_2>1/4$. Then $x\ge P_2>1/4$, on the increasing branch of the quadratic. Equate the chosen right side to $P_2$ at $x_0\le x$. Put $u=x_0^{-1}-1$ and in the second case set $g=u/3$. In either case $P_2=(1+ug)/(1+u)^2$ and $(1-x)/x\le u$. For the second inversion it is convenient to write
+\begin{equation}\label{eq:rainv}
+ P(q)=\frac{1+q^2/3}{(1+q)^2}\quad(0\le q\le3),
+ \qquad Q(p)=P^{-1}(p)=\frac{1-p}{p+\sqrt{(4p-1)/3}} .
+\end{equation}
+
+\begin{lemma}\label{lem:ramoments}
+With the above choice of $u,g$ and $1\le j\le 2$,
+\begin{equation}\label{eq:ramoments}
+ \frac{P_{2j}}{P_2^j}\ge C_j(u,g)=\frac{1+ug^{2j-1}}{(1+ug)^j},
+ \qquad
+ \frac{P_{2j}}{P_j^2}\ge A_j(u,g)=\frac{1+ug^{2j-1}}{(1+ug^{j-1})^2}.
+\end{equation}
+The same bounds hold when $u$ is replaced by a certified upper bound, keeping $g$ fixed in the first case and using $g=u/3$ with $u\le3$ in the second.
+\end{lemma}
+
+\begin{proof}
+Sample an index $i$ with probability $b_i$ and record the number $Z=b_i$. This choice makes $\mathbb E Z=P_2$ and $\mathbb E Z^{k-1}=P_k$. For $x=1$ use the limiting value one for each ratio. The case $j=1$ follows by continuity. Otherwise replace all values except the largest by their conditional mean
+\[
+ y(x)=\frac{P_2-x^2}{1-x}.
+\]
+By Jensen's inequality this cannot increase any convex expectation or decrease any concave one. We can bring the two remaining values even closer together while preserving their mean. Indeed $P_2\le x_0$ implies $y(t)\le t$ for $x_0\le t\le x$, so $(1-t)y'(t)=y(t)-2t\le0$. Hence $[y(x),x]$ contains $[gx_0,x_0]$. At a fixed mean a two-point law on the outer endpoints has larger convex expectations, as seen by drawing the secant between them. The inner law assigns probabilities $1-x_0,x_0$ to $gx_0,x_0$, respectively.
+
+Apply these comparisons to the convex function $Z^{2j-1}$ and the concave function $Z^{j-1}$. This gives
+\[
+ P_{2j}\ge\frac{1+ug^{2j-1}}{(1+u)^{2j}},
+ \qquad P_j\le\frac{1+ug^{j-1}}{(1+u)^j}.
+\]
+Division proves \eqref{eq:ramoments}. At fixed $g$ each lower bound has the form $(1+au)/(1+bu)^c$ with $a\le b$ and $c\ge1$, hence is nonincreasing in $u$. If $g=u/3$, both have the form $(1+3z^c)/(1+3z)^c$, for $(z,c)=(g^2,j)$ or $(g^j,2)$. Differentiation gives the same monotonicity for $0\le z\le1$.
+\end{proof}
+
+For example, the list $(1/2,1/6,1/6,1/6)$ has $P_2=1/3$, $u=1$ and $g=1/3$. Squaring and renormalizing gives $(3/4,1/12,1/12,1/12)$ with purity $7/12$. Here $A_2$ gives exactly $7/12$. The same argument controls noninteger powers, which will let us increase a width by only a few sites at a time.
+
+\subsection{Increasing the width and the inverse temperature}
+
+Write $C_j(p),A_j(p)$ when the inverse pair in \eqref{eq:ramoments} is obtained from a lower bound $p$ on the purity. In space use $u=Q(p)$ and $g=u/3$. In time the ratio of a tail entry to the largest one is also at most $h=e^{-B/w}$ by $\delta_{2w}\ge1/w$. Use $u=Q(p)$ if $p\ge P(3h)$ and otherwise solve $p(1+u)^2=1+hu$ with fixed $g=h$. In interval arithmetic, select an upper bound on $h$ before inversion and use that same value throughout.
+
+The choice between the bounds has a simple interpretation. The multiplicity estimate limits a single tail entry to one third of the available tail. The energy estimate limits it to $h$ times the leading entry. At the point where these limits coincide, the relative tail is $3h$ and its model purity is $P(3h)$. Either bound remains valid on its own domain. In particular no assumption is made that all actual excited weights equal either cap.
+
+Suppose $T(w,B)\ge p$ and $S(w,B)\ge s$. First change only $w$ to $jw$. With $P_k$ now computed from the spatial list at $(w,2B)$,
+\[
+ \frac{F_{2jw}(2B)}{F_{2w}(2B)^j}=\frac{P_{2j}}{P_2^j},
+ \qquad F_{2jw}(B)\le F_{2w}(B)^j .
+\]
+Substitution into \eqref{eq:rapur} gives
+\begin{equation}\label{eq:rawide}
+ T(jw,B)\ge p^j C_j(s),\qquad S(jw,B)\ge A_j(s).
+\end{equation}
+For the second inequality, the new spatial list is $b_i^j/P_j$. Its purity is exactly $P_{2j}/P_j^2$, which explains the appearance of $A_j$. For the first inequality we bound the thermal denominator by a power of its old value. This gives $C_j$ instead.
+
+The first statement needs only $2jw$ even. The second requires $jw$ even as well. Changing only $B$ interchanges the roles of $T$ and $S$. Use \eqref{eq:rawide} first with $j=w_1/n$ from Table~\ref{tab:rastart}, then keep $z=B/w_1$ fixed. At each subsequent step the current time is $zw$. Take the nearest even integer to $1.01w$, resolving ties upwards,
+\[
+ W=2\left\lfloor\frac{101w+100}{200}\right\rfloor,\qquad j=W/w .
+\]
+To bound the new thermal purity, widen first and then cool. To bound the new spatial purity, cool first and then widen. The two paths end at the same point $(W,zW)$ and give
+\begin{equation}\label{eq:raupdate}
+ \begin{aligned}
+ X&=p^j C_j(s), &p'&=A_j(X),\\
+ Y&=s^j C_j(p), &s'&=A_j(Y).
+ \end{aligned}
+\end{equation}
+In $C_j(p)$ the thermal cap is $e^{-z}$. In $A_j(X)$ the ring has already grown but its temperature is unchanged, so the cap becomes $e^{-z/j}$. For instance, the first branch goes from $312$ to $452$ at $B=1210$, then from $452$ to $456$ with $j=114/113$. Both powers and caps must use this actual ratio.
+
+\section{Covering every even length and closing the infinite tail}\label{sec:tail}
+
+\subsection{What a single comparison certifies}
+
+At width $w$ let $t=zw$ be the current time. The largest Gibbs probability on the physical ring of length $L$ equals $1/R_L(t)$. If its thermal purity is at least $p>1/4$, equation~\eqref{eq:rainv} gives $R_L(t)-1\le Q(p)$. The first excited energy occurs at least three times, so
+\begin{equation}\label{eq:ragap}
+ 3e^{-t\delta_L}\le R_L(t)-1\le Q(p),
+ \qquad \delta_L\ge \frac{\log(3/Q(p))}{t}.
+\end{equation}
+A useful gap bound at large $t$ therefore requires a very small relative tail. A fixed purity threshold would give a bound decaying as $1/t$.
+
+Consider the whole interval $2w\le L\le2W$ between successive widths. The first inequality of \eqref{eq:rawide} applies with $j=L/(2w)$. Both $p^j$ and $C_j(s)$ are nonincreasing in $j$. To see the second claim, for the fixed inverse pair $u,g$ write
+\[
+ C_j(s)=\left(\frac{1}{1+ug}\right)^j+
+ \frac{u}{g}\left(\frac{g^2}{1+ug}\right)^j .
+\]
+Thus $X$ computed at the right endpoint in \eqref{eq:raupdate} bounds the thermal purity from below throughout the interval at the old time $t$. Only $L$ has to be even. In particular, for $L=4k+2$ no partition function at the odd length $L/2$ is used.
+
+Put $C=6200$. Since $w_1<C$, the bound $2/L$ already exceeds $1/C$ for $L\le2w_1$. The same holds on every interval with $W<C$. On each interval with $W\ge C$ the finite calculation tests
+\begin{equation}\label{eq:raprefix}
+ X>P(3/U),\qquad U\ge e^{t/C}.
+\end{equation}
+Since $P$ decreases on $[0,3]$, an upper bound on the exponential makes the test more demanding. Passing it implies $Q(X)<3/U$ and hence $\delta_L>1/C$ by \eqref{eq:ragap}.
+
+\subsection{Finite arithmetic and the point where it stops}
+
+The calculation stops at the first even $w_*\ge2000$ where both lower bounds reach $P(10^{-3})$. Table~\ref{tab:rafinal} reports the integer calculation of \cite{audit} using \texttt{independent\_rate.py} and its record \texttt{logs/rate.log}. The listed widths are parameters in inequalities on traces. No diagonalization of a ring of length $2w_*$ is involved.
+
+\begin{table}[htbp]
+ \centering\small
+ \caption{Coverage for each possible start. The finite part includes every even $4\le L\le 2w_*$. Steps count simultaneous updates after the first widening. Tests count intervals requiring \eqref{eq:raprefix}. The last column is a conservative lower bound on the smallest $X-P(3/U)$ in those tests.}\label{tab:rafinal}
+ \setlength{\tabcolsep}{4.5pt}
+ \begin{tabular}{rrrrrrr}
+ \toprule
+ $n$ & Steps & $w_*$ & $2w_*$ & $B_*=zw_*$ & Tests & Min.\ margin\\
+ \midrule
+ 312 &353&15016&30032&$4542340/113$&89&0.0086758\\
+ 624 &295&15764&31528&$17214288/419$&94&0.0074172\\
+ 1248&229&15940&31880&$482185/12$&95&0.0077777\\
+ \bottomrule
+ \end{tabular}
+\end{table}
+
+The following details specify how to reproduce the comparisons without assuming that floating-point library functions round correctly. Use exact rational inputs and a grid of spacing $10^{-22}$. Round a numerator down and a positive denominator up when forming a lower bound. For each inversion, bisect on the grid and verify $p(1+u)^2\ge1+gu$ after clearing denominators. Use $0\le u\le3$ for $g=u/3$ and bracket the fixed-$g$ solution by $0$ and $16$, checking the upper endpoint. For the three rows of Table~\ref{tab:rastart}, the margins in $V-M e^{\tau/n}$ and the two strict comparisons in \eqref{eq:rastart}, in units of $10^{-6}$ and rounded down, are respectively
+\[
+ (5976,238,253),\qquad(11702,836,588),\qquad(11152,1183,1182).
+\]
+For example, with grid denominator $D_{\rm g}=10^{22}$ and $p=a/b$, the multiplicity test at $u=i/D_{\rm g}$ becomes an integer comparison,
+\[
+ 3a(D_{\rm g}+i)^2\ge b(3D_{\rm g}^2+i^2).
+\]
+A point passing this test gives a valid upper inverse even if the true root lies between adjacent grid points.
+
+To bound an exponential from above, halve the absolute argument until $0\le a\le1$. Sum the positive series through degree 27 and add twice term 28 for a positive argument. For a negative argument take the reciprocal of the partial sum alone. Square back with upward rounding.
+
+To enclose a rational power $x^{k+b}$, handle the integer part $k$ exactly. For $0<b<1$ and $0<x\le1$ take five square roots with outward integer rounding. Write $x^{1/32}=1-h$ and check $0\le h\le1/2$. We use the expansion
+\begin{equation}\label{eq:rapower}
+ (1-h)^b=1-\sum_{i\ge1}u_i,\qquad
+ u_1=bh,\qquad u_{i+1}=u_i\frac{(i-b)h}{i+1}.
+\end{equation}
+The terms $u_i$ are nonnegative with $u_{i+1}\le u_i/2$. Thus after 64 terms the omitted sum is bounded by one more copy of $u_{64}$. Reverse the endpoints on subtraction and square outwards five times. For $x>1$ apply the method to $1/x$ and reverse the endpoints on inversion. An alternative implementation verifies candidate bounds for $x^{a/b}$ by enclosing integer powers and testing $\ell^b\le x^a\le u^b$ \cite{proof}. The separate Rust calculation in \cite{replica} also recovers all three terminal widths. These scalar checks take the four finite estimates as inputs.
+
+\subsection{Why the remaining infinitely many lengths follow analytically}
+
+The numerical iteration has brought both purities close enough to one that a simple estimate suffices from here on. We use the shorter continuation of \cite{audit}. We will bound the loss in $\log(3/q)$ when the width increases, then show that cooling compensates for it.
+
+\begin{proposition}\label{prop:ratail}
+Suppose $w_*\ge2000$ is even and both purities at $(w_*,B_*)$ are at least $P(q_*)$, with $0<q_*\le10^{-3}$. Then every even $L\ge2w_*$ obeys
+\begin{equation}\label{eq:ratail}
+ \delta_L>\frac{\log(3/q_*)-1.1}{B_*}>\frac{6.9}{B_*}.
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+At a current pair $(w,B)$ write $P(q)$ for a common lower bound with $0<q\le10^{-3}$. Use just the threefold multiplicity in each direction. For $1\le j\le1.001$ the two intermediate bounds in \eqref{eq:raupdate} are both
+\begin{equation}\label{eq:ram}
+ m(j)=P(q)^j C_j(q,q/3)
+     =\frac{1+3(q/3)^{2j}}{(1+q)^{2j}},
+ \qquad v=Q(m(j)).
+\end{equation}
+Indeed the factors $(1+q^2/3)^j$ cancel. At a simultaneous step with $jw$ even, $A_j(v,v/3)=P(q')$ with $q'=3(v/3)^j$. Our task is to show that $q'$ is small enough to repeat this argument indefinitely.
+
+Since $m(1)=P(q)$ and $m$ decreases, $v\ge q$. Also $m(j)\ge(1.001)^{-4}>P(0.01)$, so $v<0.01$. Put $r=\log(3/q)$. Differentiating before inverting gives
+\begin{equation}\label{eq:raloss}
+ \begin{aligned}
+ -m'(j)&=2m(j)\left[\log(1+q)+r\frac{3(q/3)^{2j}}{1+3(q/3)^{2j}}\right]\\
+       &\le2q(1+qr/3)\le 2.006q .
+ \end{aligned}
+\end{equation}
+Here $q\log(3/q)$ increases for $0<q\le10^{-3}$ and $8<\log 3000<9$. On $0\le b\le0.01$ we have $-P'(b)=2(1-b/3)/(1+b)^3>1.93$. The mean value theorem now gives
+\[
+ \log(v/q)\le\frac{v-q}{q}
+ \le\frac{m(1)-m(j)}{1.93q}\le 1.05(j-1).
+\]
+Thus $r'=\log(3/q')=j[r-\log(v/q)]$ satisfies
+\begin{equation}\label{eq:rainvariant}
+ r'-1.1\ge j(r-1.1)+(j-1)(1.1-1.05j)\ge j(r-1.1).
+\end{equation}
+In particular $q'\le q$. Increasing $w$ by two and $B$ by the factor $j=1+2/w\le1.001$ preserves the lower bound on $(r-1.1)/B$. This is the quantity we needed to keep from decreasing.
+
+For any prescribed even $L\ge2w_*$, finitely many such steps reach an even $w$ with $L=2w$ or $2w+2$. Keep $B$ fixed for this last comparison and use only the first bound of \eqref{eq:rawide} with $j=L/(2w)$. Equations~\eqref{eq:ragap} and \eqref{eq:ram} yield
+\[
+ B\delta_L\ge\log(3/v)\ge r-1.05(j-1)>r-1.1 .
+\]
+Divide by $B$ and apply \eqref{eq:rainvariant} back to the starting pair.
+\end{proof}
+
+\paragraph{Conclusion of the periodic argument.}
+In Table~\ref{tab:rafinal} every $B_*<41085$, and $6.9/41085>1/6200$. Thus the entire infinite tail in each case has a common lower bound strictly above $1/6200$. The preceding part consists of finitely many even lengths, each with a strict bound from $2/L$ or \eqref{eq:raprefix}. Taking the minimum over those finite sets and the three tail bounds retains a positive margin. Restoring $J$ gives the periodic claim of Theorem~\ref{thm:main},
+\[
+ \boxed{\displaystyle\inf_{\substack{n\ge4\\2\mid n}}\Delta_n>\frac{J}{6200}} .
+\]
+
+One further estimate will be useful for the infinite chain. At every reached even $w\ge w_*$, $B/B_*=w/w_*$. Equation~\eqref{eq:rainvariant} therefore bounds the total relative weight outside the leading term in \emph{each} direction by
+\begin{equation}\label{eq:raboth}
+ q(w)\le 3e^{-1.1}\exp(-6.9w/w_*).
+\end{equation}
+
+\section{The infinite chain}\label{sec:bulk}
+
+On the full spin algebra over $\mathbb Z$, let $h_i^{\rm b}=\mathbf S_i\cdot\mathbf S_{i+1}$ and $\partial A=\sum_i[h_i^{\rm b},A]$ for local $A$. Only bonds meeting the support of $A$ contribute. A state $\theta$ is a ground state if $\theta(A^*\partial A)\ge0$ for every such $A$. This asks whether any local operation can lower its energy.
+
+\begin{theorem}\label{thm:bulk}
+Under the finite verifications of Theorem~\ref{thm:main}, there is exactly one ground state on the infinite chain. It is pure. Its ground-state Hamiltonian has a simple zero eigenvalue and a gap of at least $J/6200$. The reduced states of periodic ground states converge in trace norm on intervals up to half the ring.
+\end{theorem}
+
+Two issues are distinct. The gap passes to a limit on fixed local observables. Uniqueness requires comparing this limit with other states, possibly in inequivalent representations. To do that we use the concentration \eqref{eq:raboth} in both directions. We give the argument since it also explains why a spatial spectral estimate can control the state of a growing block~\cite{tasaki,proof,audit}.
+
+\subsection{First take a local limit}
+Take a subsequence of even periodic ground states converging on every finite interval. Such a subsequence exists by diagonal compactness. Its limit $\omega$ is translation invariant. In a large ring apply the gap to $(A-\omega_n(A))\Omega_n$ with the closing bond far from $A$. The commutator stabilizes on its support. Thus
+\begin{equation}\label{eq:localgap}
+ \omega(A^*\partial A)\ge\frac{1}{6200}
+ \bigl(\omega(A^*A)-|\omega(A)|^2\bigr),\qquad \omega(\partial A)=0.
+\end{equation}
+In the Gelfand--Naimark--Segal (GNS) representation $(\pi,\mathcal H,\Omega)$ set $D\pi(A)\Omega=\pi(\partial A)\Omega$. Stationarity applied to $B^*A$ makes $D$ symmetric and well defined on equivalence classes. A bond has norm six. After $j$ commutators an initial interval of length $m$ meets at most $m+2j+1$ bonds, so
+\[
+ \norm{\partial^k A}\le 12^k\prod_{j=0}^{k-1}(m+2j+1)\norm A .
+\]
+Local vectors are analytic for $|t|<1/24$. The exponential series is isometric there by symmetry. Pairing with a deficiency vector of $D^*$ of eigenvalue $\pm i$ would multiply its functional by $e^{\pm t}$, impossible by density for a suitable sign of $t$. Hence the closure $G$ is self-adjoint. By \eqref{eq:localgap}, $G\ge (I-|\Omega\rangle\langle\Omega|)/6200$. The same uniform series for local observables implements the infinite dynamics as the limit of finite dynamics, first for small times and then by composition.
+
+To see purity, let $C$ commute with $\pi$ of every local observable. Covariance gives
+\[
+ \langle\pi(A)\Omega,e^{itG}C\Omega\rangle
+ =\langle\Omega,C e^{-itG}\pi(A)^*\Omega\rangle .
+\]
+The two spectral measures have opposite Fourier support. Uniqueness of Fourier transforms leaves only frequency zero. Thus $C\Omega$ lies in the one-dimensional kernel of $G$, and cyclicity forces $C$ to be scalar. This proves irreducibility and hence purity.
+
+\subsection{A uniform comparison on growing intervals}
+Here we remove the energy shift. Write $Z_n(t)=\Tr e^{-th_n}$, $K_\beta=e^{\beta K}\mathcal K_\beta$, $\lambda=\norm{K_\beta}$, $C_\beta=K_\beta/\lambda$, and let $P_\beta$ project onto the leading modulus. Choose one of the attained pairs of Section~\ref{sec:tail} and put
+\[
+ z=B_*/w_*,\qquad B=zw,\qquad \beta=2B,\qquad
+ \eta=e^{-6.9w/w_*},\quad q=q(w)\le 2\eta,\qquad w\ge w_*,\ 2\mid w.
+\]
+On the spatial side, raising all relative weights to the power $\ell/w$ gives, for even $\ell\ge w$,
+\begin{equation}\label{eq:spbulk}
+ \norm{C_\beta^\ell-P_\beta}_1\le q^{\ell/w},\qquad
+ 1\le Z_\ell(\beta)/\lambda^\ell\le 1+q^{\ell/w}.
+\end{equation}
+On the thermal side, squaring the relative weights gives $R_{2w}(\beta)\le1+q^2$. For even $2w\le N\le3w$ the width comparison at $j=N/(2w)$ gives purity at time $B$ at least $(1+q)^{-3}$. The largest probability dominates the purity, so $R_N(B)-1\le(1+q)^3-1\le4q$ and $R_N(\beta)-1\le16q^2$.
+
+Let $e_\infty=\lim E_0(n)/(Jn)$ and $p(t)=\log\norm{K_t}$. Counting $5^n$ states gives $0\le p(t)+te_\infty\le\log5$. Compare the two temperatures at the same length $2w$ using \eqref{eq:spbulk} at $w$ and $2w$. The extensive ground energies cancel, leaving
+\[
+ 0\le2p(\beta)-p(2\beta)
+ \le\frac{2\log R_{2w}(\beta)-\log R_{2w}(2\beta)+\log(1+q(2w))}{2w}
+ \le\frac{5\eta^2}{w}.
+\]
+The left inequality follows by squaring the thermal sum. Repeating at widths $2^iw$ and summing with weights $2^{-i-1}$ telescopes to
+\begin{equation}\label{eq:bulkpress}
+ 0\le p(\beta)+\beta e_\infty\le\frac{10\eta^2}{3w}.
+\end{equation}
+For an operator $A$ on an even interval of length $w\le m\le2w$, let $B_A$ be the history kernel of that interval with $A$ inside the physical trace. Explicitly, if $W(x,y)$ is the real one-site word before taking its trace in Section~\ref{sec:space}, integrate
+$\Tr[A\bigotimes_{j=1}^m W(x_{j-1},x_j)]$ over the $m-1$ internal histories. Reversing the sites by $\mathcal R$ preserves the time order in each word. Hence $B_A^*=B_{\mathcal R\bar A\mathcal R^*}$. Joining two such blocks gives the dimension-independent estimate
+\begin{align}
+ \norm{B_A}_{\rm HS}^2&=\Tr\big[e^{-\beta h_{2m}}
+     (A\otimes\mathcal R\bar A\mathcal R^*)\big]\le\norm A^2Z_{2m}(\beta),\nonumber\\
+ D_A&=B_A/\lambda^m,\qquad \norm{D_A}_{\rm HS}\le\sqrt{1+q^2}\norm A .
+ \label{eq:insertbulk}
+\end{align}
+In particular $\nu_\beta(A)=\Tr(P_\beta D_A)$ is the fixed-temperature limit of periodic Gibbs expectations. When $N-m\ge w$ is even, replacing $C_\beta^{N-m}$ by $P_\beta$ and using the denominator in \eqref{eq:spbulk} costs at most $(2q+q^2)\norm A$.
+
+\subsection{Uniqueness among translation-invariant states}
+For any translation-invariant ground state $\theta$ the mean bond energy is $e_\infty$. Indeed, replace the state on an interval by an open-chain minimizer $\psi$ using $A_j=|\psi\rangle\langle j|$ in an interval basis. Summing the ground inequalities over $j$ compares the internal energy with the minimum up to 24, since two cut bonds of norm six are changed. Closing the interval changes the minimum by at most six. Division by its length proves the assertion.
+
+Take $A=A^*$, $\norm A\le1$, and place $r$ copies a distance $s=m+4w$ apart, with sum $A^{(r)}$. For $|u|\le1$, Jensen's inequality and the Golden--Thompson inequality give
+\begin{align*}
+ e^{ur\theta(A)-\beta\theta(h_{rs})}
+ &\le \Tr e^{uA^{(r)}-\beta h_{rs}}
+ \le \Tr(e^{uA^{(r)}}e^{-\beta h_{rs}})
+ =\lambda^{rs}\Tr M^r,\\
+ M&=C_\beta^{2w}D_{e^{uA}}C_\beta^{2w}.
+\end{align*}
+Replace each outer power in turn by $P_\beta$. Equations~\eqref{eq:spbulk} and \eqref{eq:insertbulk} give $\norm{M-\nu_\beta(e^{uA})P_\beta}\le 8q^2$. Since $|\Tr M^r|\le\norm M^{r-2}\norm M_{\rm HS}^2$ for $r\ge2$, taking logs and letting $r\to\infty$ first at fixed $w,m,\beta$ gives
+\[
+ u\theta(A)\le s[p(\beta)+\beta e_\infty]+\log(\nu_\beta(e^{uA})+8q^2)
+ \le u\nu_\beta(A)+eu^2/2+52\eta^2 .
+\]
+Here $s\le6w$ and \eqref{eq:bulkpress} costs at most $20\eta^2$. Taking $u=\pm\eta$ gives $|\theta(A)-\nu_\beta(A)|\le54\eta$. Padding a fixed observable with identities and letting $w$ grow proves translation-invariant uniqueness.
+
+For even $m$ and $N$ with $w\le m\le2w$ and $m+w\le N\le3w$, the trace distance in full trace norm between the Gibbs and ground states is at most $32q^2$. Adding the two preceding comparison errors, using $q\le10^{-3}$, gives
+\begin{equation}\label{eq:reduced}
+ \norm{\rho^{\rm per}_{N,m}-\rho^\omega_m}_1\le70\eta .
+\end{equation}
+Choose $w=2\lfloor N/4\rfloor$ and $m=N-w$ for all shorter intervals by partial trace. On the \emph{same} ring $N=2w+2$ the two complementary intervals of sizes $w,w+2$ have identical nonzero Schmidt spectra. By the trace-norm perturbation bound for ordered eigenvalues, the two ordered spectra of $\rho^\omega_w$ and $\rho^\omega_{w+2}$, padded with zeros, differ in $\ell^1$ by at most $140\eta$. These bounds are summable. The even spectra therefore have a probability limit in $\ell^1$. In particular $p_{2k}=\Tr[(\rho^\omega_{2k})^2]\to p>0$.
+
+\subsection{Removing translation invariance by exchanging two copies}
+The remaining possibility is a ground state with a localized defect. Compare it to $\omega$ by swapping the two states inside a large interval. Only the two cut bonds change. We now construct local corrections that make the cost at both cuts tend to zero~\cite{audit}.
+
+In the reference product $\omega\otimes\omega$ with vector $\xi$, let $S_j$ swap the copies on $[1,2j]$ and $Y_n=n^{-1}\sum_{j=1}^n S_j$. These swaps commute. Since $\langle S_i\xi,S_j\xi\rangle=p_{2|i-j|}$ with $p_0=1$, the inner products of any two long averages tend to $p$ by discarding a fixed diagonal band. Hence $Y_n\xi$ is Cauchy. For fixed local $D$, eventually $S_jD=\sigma(D)S_j$ with $\sigma$ the half-line swap. Boundedness and cyclicity then give a strong self-adjoint limit $V$ with $VD=\sigma(D)V$. Thus $V^2$ commutes with the irreducible product representation, and $V^2=pI$. Put $A_n=Y_n/\sqrt p$. We have $\norm{A_n}\le p^{-1/2}$ and $\norm{(A_n^2-I)\xi}\to0$.
+
+Write $H_i$ for the sum of the two bonds at $i$, $d_i$ for the change in $H_i$ on swapping one endpoint, and $\partial_2$ for the doubled commutator. Then $\norm{d_i}\le24$. Each $S_j$ changes just bonds $0,2j$, so $\partial_2 S_j=-d_0 S_j-d_{2j}S_j$. In the real part of the following product, cross terms vanish because $d_{2j}S_j$ is skew-adjoint and commutes with every $S_i$ for $i\ne j$. The diagonal terms use $S_j d_{2j} S_j=-d_{2j}$. Thus
+\begin{equation}\label{eq:cuts}
+ \operatorname{Re}\big[A_n(\partial_2 A_n+d_0 A_n)\big]
+ =\frac{1}{pn^2}\sum_{j=1}^n d_{2j},
+ \qquad \norm{\operatorname{Re}[\cdots]}\le\frac{24}{pn}.
+\end{equation}
+Let $\theta$ now be any ground state and $\chi$ the vector of $\theta\otimes\omega$. The left and right translation averages of $\theta$ converge locally to $\omega$ because each accumulation point is a translation-invariant ground state. For each $n$, apply this fact to the local squared error $(A_n^2-I)^2$. Choose far separated translates $A_l,A_r$ on opposite sides of a fixed observable $X$, disjoint from it, with $\norm{(A_j^2-I)\chi}\to0$ for $j=l,r$ as $n$ grows. The reference error tends to zero, so such cuts can be chosen arbitrarily far away.
+
+Set $W=S_{[l+1,r]}A_l A_r$. Then $W^*W=A_l^2 A_r^2$ tends to the identity on $\chi$. The product rule and \eqref{eq:cuts}, multiplied at each end by the opposite squared correction, give
+\[
+ \frac{\norm{(I-P_2)W\chi}^2}{6200}
+ \le (\theta\otimes\omega)(W^*\partial_2 W)
+ \le\frac{48}{p^2n},\qquad P_2=I\otimes|\Omega\rangle\langle\Omega|.
+\]
+For the first inequality expand $W=\sum_i B_i\otimes C_i$. The matrix $\theta(B_i^*\partial B_j)$ is positive by the ground condition, and its entrywise product with the Gram matrix of the $C_i$ has nonnegative sum. Apply the same reasoning to \eqref{eq:localgap} on the second copy. Thus the second copy in $W\chi$ approaches its ground space. The expectation of $I\otimes X$ tends to $\omega(X)$, whereas $W^*(I\otimes X)W=(X\otimes I)W^*W$ gives $\theta(X)$. This proves equality on all local observables and completes the proof of Theorem~\ref{thm:bulk}. The gap in physical units is at least $J/6200$.
+
+\appendix
+
+\section{Certified moments of the long periodic trial}\label{app:poles}
+
+The linear filter in Section~\ref{sec:energy} raises the degree of the energy test from two to four. At $n=312$ even the transfer for the unfiltered state acts on $1573^2=2\,474\,329$ virtual matrix coordinates. How can one sum all ordered products of four bond terms and still bound the error in their differences? We first encode the products in a polynomial matrix. We then follow only 38 roots individually and bound everything else in a single contour integral per block. All these roots belong to a trial transfer matrix. The physical gap enters later, in the quadratic energy test.
+
+\subsection{Counting the products once on a labelled ring}
+
+Write $Y_i=\mathbf S_i\cdot\mathbf S_{i+1}+\kappa I$ and $X=\sum_iY_i=h_n+n\kappa I$. We seek the unnormalized moments $m_k=\langle\psi_n,X^k\psi_n\rangle$. The shift here is $\kappa=4.76124819623059$. For $\ell$ consecutive bonds, define $Q_{\ell k}=\Phi_{O_{\ell k}}$ on their $\ell+1$ sites, with
+\begin{equation}\label{eq:po-run}
+ O_{\ell k}=\frac{1}{k!}
+ \sum_{D\subseteq\{1,\ldots,\ell\}}(-1)^{\ell-|D|}
+ \left(\sum_{i\in D}Y_i\right)^k,\qquad
+ 1\le\ell\le k\le4 .
+\end{equation}
+
+Inclusion--exclusion retains exactly the ordered products visiting every bond. For example, $2O_{22}=Y_1Y_2+Y_2Y_1$. Operators on overlapping bonds must keep their order. Separate maximal runs of occupied bonds act on disjoint sites and hence commute. If their internal orders have lengths $k_i$, their $k!/\prod_i k_i!$ interleavings, divided by the global $k!$, give the local factorials in \eqref{eq:po-run}.
+
+Put $L_\ell(v)=\sum_{k=\ell}^4v^k Q_{\ell k}$, where $v$ is a formal variable, and let $T$ be the one-site transfer. In each spin and parity block $(s,\sigma)$ form the companion matrix
+\begin{equation}\label{eq:po-comp}
+ \begin{gathered}
+ \mathcal C(v)=
+ \begin{pmatrix}
+ T&L_1(v)&L_2(v)&L_3(v)&L_4(v)\\
+ I&0&0&0&0\\0&I&0&0&0\\0&0&I&0&0\\0&0&0&I&0
+ \end{pmatrix},\\
+ m_k=k![v^k]\sum_{s,\sigma}(2s+1)
+        \Tr\mathcal C_{s,\sigma}(v)^n .
+ \end{gathered}
+\end{equation}
+
+To see the trace identity, read a closed path through the five block indices, starting at a fixed labelled site. A step $0\to\ell$ forces $\ell$ decrements, so that a run occupies exactly $\ell+1$ sites. With $k\le4$ and $n>8$ at least one site is free. A run crossing the periodic seam fixes the initial index uniquely, so there is no extra factor of $n$. Reversal of each product in \eqref{eq:po-run} leaves the sum invariant. This symmetry and rotation covariance give the same blocks as for $T$. There are 42 labels ($0\le s\le20$, $\sigma=\pm1$), including the empty $(20,-1)$ block. The weight $2s+1$ restores the magnetic multiplicity.
+
+\subsection{Norm bounds from local operators}
+
+We use the map norm induced by the Hilbert--Schmidt norm on virtual matrices. The local checks in \cite{proof,audit} give
+\begin{equation}\label{eq:po-local}
+ \|T\|\le1.011,\qquad
+ \|\Phi_{|Y|}\|\le1.041,\qquad \|\Phi_{Y^2}\|\le4.201 .
+\end{equation}
+
+For $O\ge0$, factoring $O$ shows that $\Phi_O$ and its adjoint preserve positive order. An integer congruence and strict diagonal dominance certify $W>0$ and $\Phi_O^*\Phi_O(W)\le b^2W$ for the rounded data. Indeed, a maximal eigenmatrix of $\Phi_O^*\Phi_O$ can be taken Hermitian. Bounding it between $\pm cW$ and iterating proves $\|\Phi_O\|\le b$ on the full space. Equation~\eqref{eq:po-local} includes the allowance for restoring the exact tensor.
+
+For Hermitian $P,Q$ one has
+$\|\Phi_{PMQ}\|\le\|M\|\sqrt{\|\Phi_{P^2}\|\|\Phi_{Q^2}\|}$.
+In the pairing with unit Frobenius-norm matrices $Z=V|Z|$, $B=U|B|$, absorb $Q$ and $P$ into the respective arrays $|Z|^{1/2}V^*A_aU|B|^{1/2}$ and $|Z|^{1/2}A_c|B|^{1/2}$ indexed by physical words. Their squared norms are bounded by the two squared-insertion norms, so Cauchy--Schwarz proves the claim. For one factor take $P=Q=|Y|^{1/2}$, $M=\operatorname{sgn}Y$. For longer products absorb the first and last factors. The remaining factors have norm below $9$ by the two-spin spectrum. With $N(\ell,k)$ the number of length-$k$ words using all $\ell$ symbols, this gives $\|Q_{\ell k}\|\le C_{\ell k}$ with
+\begin{equation}\label{eq:po-C}
+ C_{11}=1.041,\qquad
+ C_{\ell k}=4.201(1.011)^{\ell-1}9^{k-2}\frac{N(\ell,k)}{k!}\quad(k\ge2).
+\end{equation}
+
+Taking $P=Q=I$ on at most five sites converts the local table error $2^{-81}$ into a transfer error below $\tau_{\rm tab}=10^{-23}$, since $(1.011)^5\,2^{-81}<\tau_{\rm tab}$.
+
+The arithmetic uses separate error estimates for the table and for its contraction. For example, in the magnetic matrix products write $B=2^{20}$. A product of two digit expansions retains bands zero through six. For a dot product of at most $1000$ entries, the omitted digit pairs $(3,4),(4,3),(4,4)$ and the two carry remainders cost at most
+\[
+ 1000(2B^{-5}+B^{-6})+\tfrac12(B^{-5}+B^{-4})<B^{-4}
+\]
+per entry. The corresponding error in the Frobenius norm of a $1573$ by $1573$ product is below $1.31\cdot10^{-21}$. The signed-integer checks bound the absolute sum of the products in each digit accumulator before converting back to the physical scale. Further errors from the tensor entries and their propagation through the successive sites are included in the recorded residuals~\cite{audit}.
+
+\subsection{Isolating the exterior roots}
+
+In a block of dimension $d$ eliminate the four delay rows at $z\ne0$ to obtain
+\begin{equation}\label{eq:po-det}
+ \det(zI-\mathcal C(v))=z^{4d}\det(zI-T-E(z,v)),\quad
+ E(z,v)=\sum_{1\le\ell\le k\le4}z^{-\ell}v^k Q_{\ell k}.
+\end{equation}
+
+At $v=0$ the only additional roots are zeros. Since $T$ can be nonnormal, a small eigenvector residual by itself gives insufficient information on root locations. Let $U$ collect proposed columns, $\Lambda=\diag(a_i)$ their real centers, $P=UU^+$ the orthogonal projection onto their span and $Q=I-P$. The two matrix records \texttt{integer\_blocks.json} and \texttt{integer4.json} in \cite{proof} supply bounds for the ordinary transfer and for its response to insertions, respectively. The first gives
+\begin{equation}\label{eq:po-caps}
+\begin{aligned}
+ \|QTQ\|&<q=0.845,&
+ \|PTQ\|&<c=0.0093,\\
+ \|U\|\|U^+\|&<\rho=1.052,&
+ \|(TU-U\Lambda)U^+\|&<\epsilon=1.03\cdot10^{-8}.
+\end{aligned}
+\end{equation}
+
+For example, let $M$ approximate $T-UV^*$ within $e_M$, and let $L$ satisfy $\|M^*M+LL^*-\gamma I\|_F\le e_G$, with $\gamma=2^{-52}\lceil2^{52}(0.844)^2\rceil$. Dropping $LL^*\ge0$ and using $QU=0$ gives $\|QTQ\|\le e_M+\sqrt{\gamma+e_G}$. The largest recorded bound is below $0.844163$. Specifically, for $d$ rows and $k$ columns of $U$ the rounding allowance in \cite{audit} is
+\[
+ e_M=d(2^{-27}+120\cdot2^{-48})+2^{-26}\sqrt{dk}\,\|V\|_F .
+\]
+
+The other estimates use the measured Gram defect $\|U^*U-I\|_F<0.05$ and the two residuals for $T$ and $T^*$. In the 34 labels with no columns, the complement is the entire block.
+
+Follow $T_\theta=T-(1-\theta)(TU-U\Lambda)U^+$ from $\theta=0$ to $1$. Initially the matrix is block triangular, with the centers on the first subspace and $QTQ$ on the second. On a contour with $|z|\ge r>q$ let $b=(r-q)^{-1}$ and $d_0=\min_i|z-a_i|$. The Schur complement on $P$ changes by at most $\epsilon(1+cb)$, while the initial inverse has norm at most $\rho/d_0$. Thus no root crosses if
+\begin{equation}\label{eq:po-schur}
+ d_0>e=\rho\epsilon(1+cb).
+\end{equation}
+
+For $s=0,1,2,3$ and parity $-,+$ in that order the eight separating circles are $|z|=r$ with
+\[
+ 10^5\begin{pmatrix}r_{0,-}&r_{1,-}&r_{2,-}&r_{3,-}\\
+ r_{0,+}&r_{1,+}&r_{2,+}&r_{3,+}\end{pmatrix}
+ =\begin{pmatrix}85596&84992&85850&85449\\
+ 85064&85137&84961&85750\end{pmatrix}.
+\]
+
+For each exterior center use a further circle about $a_i$ of radius
+$s_i=\tfrac7{16}\min\{|a_i|-q,\min_{j\ne i}|a_i-a_j|\}$,
+using $|a_i|-s_i$ as the radial lower bound in \eqref{eq:po-schur}. Distances between centers are taken within the same block. Both tests hold throughout the same deformation. Each individual disk keeps its unique root outside the separating circle, even when the circles intersect. Conjugation makes that root real. Of 50 proposed centers, exactly 38 yield simple exterior roots, each analytic in $v$ near zero by \eqref{eq:po-det}.
+
+\subsection{Bounding the entire interior}
+
+Let $R=(zI-T)^{-1}$ and $R_0=Q(zI-QTQ)^{-1}Q$. The logarithmic derivative of \eqref{eq:po-det} counts roots with algebraic multiplicity, including any Jordan blocks. For small $v$, expand $\log\det(I-RE)$ on the separating circle and integrate by parts in $z$. The coefficient of positive order $k$ in the interior power sum is
+\begin{equation}\label{eq:po-inner}
+ \frac{n}{2\pi i}\oint z^{n-1}\sum_{j=1}^k
+ \frac1j[v^k]\Tr\big((RE)^j\big)\,dz .
+\end{equation}
+
+Consider an ordered list of $j$ insertions with $\sum_i k_i=k$, $L=\sum_i\ell_i$. Replacing every $R$ by $R_0$ selects $u=n-j-L$ powers of $QTQ$ in the geometric series, distributed in $\binom{u+j-1}{j-1}$ ways. Here $u\ge2$. Bound two factors by the Frobenius norm and the rest by $q$ to avoid a factor equal to the block dimension. In the difference, telescope the $j$ replacements and use the trace norm on the changed factor. With angular mean $\langle\cdot\rangle$, let $Z_j$ bound
+$\langle\|R-R_0\|_1\sum_{a=0}^{j-1}\|R\|^a b^{j-1-a}\rangle$.
+The resulting error in $m_k$ per list and block, before multiplying by $2s+1$, is at most
+\begin{equation}\label{eq:po-radius}
+ \frac{nk!}{j}\left(\prod_i C_{\ell_i k_i}\right)
+ \left[\binom{n-L-1}{j-1}\|T\|_F^2 q^{u-2}
+           +r^{n-L}Z_j\right].
+\end{equation}
+
+At order zero the corresponding radius is $\|T\|_F^2q^{n-2}+r^{n+1}Z_0$, where $Z_0$ bounds $\langle\|R-R_0\|_1\rangle$. All $Z_j$ vanish in blocks without centers. The sum of $\|T\|_F^2$ with magnetic weights is below $17734.806$.
+
+The angular means require no quadrature. Write $u_i=|z-a_i|^{-1}$, $\eta=\min_i|r-|a_i||$ and $\nu=\rho\eta\sqrt{(1+\epsilon^2b^2)(1+c^2 b^2)}/(\eta-e)$. The block inverse factors $R-R_0$ into a column, the inverse Schur complement and a row. Their norm bounds give $\|R-R_0\|_1\le\nu\sum_i u_i$ and $\|R\|\le b+\nu\max_i u_i$. For $A=r^2$, $B=a_i^2$, $D=|A-B|$, Parseval's identity for the reciprocal binomial series gives
+\[
+ \langle u_i^2\rangle=D^{-1},\qquad
+ \langle u_i^4\rangle=(A+B)D^{-3},\qquad
+ \langle u_i^6\rangle=(A^2+4AB+B^2)D^{-5}.
+\]
+
+For $1\le h\le j-1\le3$ we use Cauchy--Schwarz,
+\[
+ \left\langle\left(\sum_i u_i\right)(\max_i u_i)^h\right\rangle \le
+ \left(\sum_i\sqrt{\langle u_i^2\rangle}\right)\sqrt{\sum_i\langle u_i^{2h}\rangle}.
+\]
+For $h=0$ use the first factor alone. Expanding the preceding bounds for $Z_j$ therefore suffices through order four.
+
+\subsection{Four derivatives at a simple root}
+
+For an individual circle of radius $s$ let $M$ bound $\|R\|$ there. Denote the enclosed root at $v=0$ by $\lambda_0$ and its Riesz projection by $\Pi$. Take a nominal root $a$ at distance $h<s$ from the center, with trial right and left vectors $x,y$ and residual norms $r_x,r_y$ for $T-aI$ and $T^{\mathsf T}-aI$. Integrating $R(z)(T-aI)/(z-a)$ gives $\Pi-I$ after division by $2\pi i$. Hence
+\[
+ \|(I-\Pi)x\|\le d_x=\frac{sMr_x}{s-h},\qquad
+ \|(I-\Pi^{\mathsf T})y\|\le d_y=\frac{sMr_y}{s-h}.
+\]
+
+We use $(I-\Pi)^2=I-\Pi$ to obtain $|y^{\mathsf T}x-d_*|\le d_xd_y$ for $d_*=y^{\mathsf T}\Pi x$. This works for an oblique projection. The recorded lower bound on $d_*$ exceeds $0.94$. Since $\Pi$ commutes with $T$, the error in the projected residual is bounded from either side, giving
+\[
+ |\lambda_0-a|\le
+ \frac{|y^{\mathsf T}(T-aI)x|+\min(d_yr_x,d_xr_y)}{d_*}.
+\]
+
+Take the minimum $b_0$ of this bound and the two one-sided estimates $sMr_x/(y^{\mathsf T}x/\|y\|-d_x)$ and its transpose. The latter follow by projecting each residual. The denominators are positive and $h+b_0<s$ is checked separately.
+
+Write $D=T+E(z,v)-zI$ and $G=D+\Pi$. At $(\lambda_0,0)$ the inverse of $G$ equals $\Pi$ minus the reduced resolvent. Integrating $R(z)/(z-\lambda_0)$ removes the double pole, so $\|G^{-1}\|\le k_0=sM(1+1/(s-h-b_0))$ there. For arbitrary quadratic vector polynomials $u(v),w(v)$ with constant terms $x,y$, set
+\begin{equation}\label{eq:po-f}
+ f(z,v)=w(v)^{\mathsf T}(D-DG^{-1}D)u(v)
+       =w(v)^{\mathsf T}(\Pi-\Pi G^{-1}\Pi)u(v).
+\end{equation}
+
+At a true nearby root $\lambda(v)$, the rank-one determinant identity gives $0=\det(I-G^{-1}\Pi)=1-\Tr(G^{-1}\Pi)$, whence $f(\lambda(v),v)=0$. Also $f_z(\lambda_0,0)=-d_*$. If $p(v)$ agrees with $\lambda(v)$ below degree $m$ and has any trial coefficient $p_m$, Taylor expansion in $z$ now yields
+\begin{equation}\label{eq:po-taylor}
+ [v^m]\lambda(v)=p_m+\frac{[v^m]f(p(v),v)}{d_*},\qquad 1\le m\le4.
+\end{equation}
+
+The first expression in \eqref{eq:po-f} is useful because its correction contains \emph{both} residuals. Evaluate $w^{\mathsf T}Du$ from the measured pairings. All required pairings are available for the 13 roots with $|a_i|>0.915$. For the other 25, bound any missing $w_i^{\mathsf T}Q_{\ell k}u_j$ by $C_{\ell k}\|w_i\|\|u_j\|$. Widen measured insertion intervals by $\tau_{\rm tab}\|w_i\|\|u_j\|$. In the residuals, when a coefficient $\widehat c$ of a nominal inverse power changes to $c'$, add $C_{\ell k}|c'-\widehat c|+\tau_{\rm tab}|\widehat c|$ to the operator error, as well as the change in the diagonal term when applicable.
+
+Let $l_i,r_j,A_h$ bound the coefficient norms of $w^{\mathsf T}D,Du,D$ at orders $i,j,h$, respectively. Measured residuals are used through degree two, then direct convolution with \eqref{eq:po-C}. Expanding $G^{-1}$ about its constant term bounds the correction at degree $m$ by
+\[
+ \sum_{i+j\le m}l_i r_j
+ \sum_{\substack{a_1+\cdots+a_b=m-i-j\\a_h\ge1}}
+ k_0^{b+1}\prod_{h=1}^{b}A_{a_h}.
+\]
+
+The empty composition contributes $k_0$. Finally, for $B=z^N$ use $zB'=Nz'B$ to compute either sign of the integer power $N$ with outward rounding on a $2^{-212}$ grid. Multiplying each $[v^k]\lambda(v)^n$ by $k!(2s+1)$ and adding the symmetric interior error gives, for example, the following outward-rounded intervals from the primary calculation at $n=312$~\cite{proof,audit}.
+\[
+ \begin{aligned}
+ 10^6 m_2&\in[8.1101170981,\ 8.1101175440],\\
+ 10^6 m_4&\in[1864.8102703,\ 1872.6070357].
+ \end{aligned}
+\]
+
+In the filtered second moment the latter interval carries the factor $(0.0612)^2$. Thus its width alone costs about $2.92\cdot10^{-8}$, larger than the final sign margin at $312$ sites. This explains why the endpoint calculation in Section~\ref{sec:energy} must use the unfavorable end of every interval.
+
+\section{Reproducing the finite checks}\label{app:checks}
+
+The computational supplement \texttt{spin2-verification.zip} contains the three sets of records dated 12 December 2026 in \cite{proof,replica,audit}. The files are identified by their SHA-256 hashes. All bounds in the proof use outward rounding. A decimal printed as a cutoff denotes an exact rational. The arithmetic for a trial vector and the arithmetic that accepts a bound serve different purposes. A floating-point eigenvector can be useful even if its last digits vary between machines. Acceptance depends on the subsequent checks of its norm, its residual and the omitted subspace.
+
+\subsection{A test whose sign depended on the enclosure}
+An independent run of the shared matrix programs completed the generation tasks but initially failed at 146 sites. The requested outgoing threshold was $U=-0.006300$. The test requires a negative \emph{upper} endpoint for $P_{146}(U)$. The first interval still allowed positive values. Table~\ref{tab:repro} shows how much the conclusion changed when the error estimates or the proposed columns were improved~\cite{replica}.
+
+\begin{table}[htbp]
+\centering
+\caption{Upper bounds on $10^6 P_n(U)$ in the separate reproduction. The incoming lower bound for 164 sites is used only after both 146-site signs pass. The first entry is approximate.}\label{tab:repro}
+\begin{tabular}{lrr}
+\toprule
+Calculation & $n=146$ & $n=164$\\
+\midrule
+Initial proposals & $+0.388$ & not reached\\
+A. Tighter insertion norms & $-1.410848$ & $-0.866486$\\
+B. Two sets of refined columns & $-0.873765$ & $-0.331432$\\
+\bottomrule
+\end{tabular}
+\end{table}
+Method A kept all 37 blocks. Independent order and angular checks allowed the insertion bounds $(9,81,162)$ to be tightened to $(1.041,4.201,8.495)$. Method B kept the original norm bounds, corrected the trial columns in $(0,+)$ and $(1,-)$, and repeated the integer measurements for those blocks. Each method passed 31 pairs of signs, with the same endpoints and the same 35 other blocks. The accepted sequence uses $146\to164$ directly. Neither route uses the unsuccessful coarse estimate at 158 sites.
+
+The 312-site check has a similar sensitivity. With only one additional response, a compact alternative calculation could not verify the outgoing sign. Including both extra responses yielded an upper bound below $-6.2274\cdot10^{-9}$~\cite{audit}. The main computation in Table~\ref{tab:enends} uses the full set of 38 exterior roots. The two sets of bounds were evaluated separately.
+
+\subsection{Three short tests and a matrix reconstruction}
+From the extracted archive, set the paths as in \texttt{README.txt}. Use Python 3.11 or later with assertions enabled. Only the standard library is needed.
+\begin{verbatim}
+python -B "$ROUND/replay/verify.py"
+python -B "$AUDIT/independent_rate.py"
+python -B "$REPLICA/scripts/moments.py"
+\end{verbatim}
+The first checks the records, the signs, the thermal estimate and both propagation bounds ($J/6890$ and $J/6200$). The smallest of the first 62 margins is $296980\cdot10^{-12}$. The second starts directly from \eqref{eq:inputs} and implements the rational calculation of Section~\ref{sec:tail} independently. Its three terminal widths must agree with Table~\ref{tab:rafinal}. The third uses the saved moment intervals at resolution $10^{-24}$. It reproduces the inconclusive endpoint as well as both successful runs. All three tests passed on the extracted supplement.
+
+For a fresh computation, \texttt{replay/rebuild.py --list} enumerates 71 inputs, including the auxiliary and long trials and the spin-tensor decoder. The Linux driver copies the inputs, records their hashes and checks the matrices for the earlier bound. The supplement describes both follow-ups at 146 sites. Verify the four inequalities before applying the sharper iteration.
+
+\paragraph{Scope of verification.}
+The archive records integer remeasurement of 42 block labels and 38 exterior responses, a second run with shared matrix routines and separate scalar implementations. We exclude partial results from an interrupted reconstruction. The short tests reuse the matrix enclosures. External review and regeneration of all large matrices by an independent implementation remain open.
+
+\par
+\begingroup
+\small
+\phantomsection
+\addcontentsline{toc}{section}{\refname}
+\begin{thebibliography}{10}
+\setlength{\itemsep}{2.2pt}\setlength{\parskip}{0pt}
+
+\bibitem{haldane}
+F.~D.~M. Haldane.
+\href{https://doi.org/10.1016/0375-9601(83)90631-X}{Continuum dynamics of the 1-D Heisenberg antiferromagnet: Identification with the O(3) nonlinear sigma model}.
+\emph{Phys. Lett. A} \textbf{93}, 464--468 (1983).
+
+\bibitem{todo}
+S.~Todo and K.~Kato.
+\href{https://doi.org/10.1103/PhysRevLett.87.047203}{Cluster algorithms for general-$S$ quantum spin systems}.
+\emph{Phys. Rev. Lett.} \textbf{87}, 047203 (2001).
+
+\bibitem{openai}
+OpenAI.
+\href{https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/preprints/The-periodic-spin-one-Haldane-gap-September-24-2026/paper.pdf}{The periodic spin-one Haldane gap}.
+Preprint, 24 September 2026, Sections 3--6 and Appendices A--C.
+
+\bibitem{lu}
+S.~Lu.
+Bridging gaps with tensor networks: From the Haldane gap and beyond.
+\href{https://arxiv.org/abs/2611.11049v1}{arXiv:2611.11049v1} (2026).
+
+\bibitem{grover}
+T.~Grover.
+Extensions of the Haldane gap proof: higher dimensions, near degeneracy, fermions and tensor-network states.
+\href{https://arxiv.org/abs/2611.07400v1}{arXiv:2611.07400v1} (2026).
+
+\bibitem{tasaki}
+H.~Tasaki.
+On the uniqueness of translation-invariant ground states of the $S=1$ Heisenberg and $J$--$D$ antiferromagnetic chains.
+\href{https://arxiv.org/abs/2610.34330v2}{arXiv:2610.34330v2} (2026), Lemmas 5.1--5.3 and Proposition 5.4.
+
+\bibitem{proof}
+\emph{Spin two on even periodic rings}. Primary computation, 12 December 2026.
+Computational supplement, directory \texttt{ROUND}, including
+\texttt{replay/verify.py}, \texttt{replay/long\_signs.py} and \texttt{results/}.
+
+\bibitem{replica}
+\emph{Reproducing the spin-two gap calculation}. Reproduction records, 12 December 2026.
+Computational supplement, directory \texttt{REPLICA},
+\texttt{moments.tsv}, \texttt{scripts/moments.py} and \texttt{check\_rate.rs}.
+
+\bibitem{audit}
+\emph{Spin-two gap: independent audit of the December 12 proof}.
+Internal mathematical review and alternative arithmetic, 12 December 2026.
+Computational supplement, directory \texttt{AUDIT},
+\texttt{independent\_rate.py} and \texttt{logs/rate.log}.
+
+\end{thebibliography}
+\endgroup
+\end{document}

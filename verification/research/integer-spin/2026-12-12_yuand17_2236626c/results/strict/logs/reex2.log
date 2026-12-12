@@ -1,0 +1,97 @@
+start 2026-12-12T12:50:06Z pid 3665054 cwd ROUND host 185 limit 10500
+python -B -u replay/strict.py response 0:1:1 1:-1:0 1:1:1 2:1:0 1:-1:3 1:-1:8 2:1:2 --seconds 10200
+intdot.py 2073f5dcbbd89593121199f02cb5f268757f901ea21952efe276dcc608a04db9
+intdot.cpp f24ddb3083eb63414b58c192d95c387270d7a6d077d1076c1229e3c8d9574260
+intdot.so 4eeb71e7de478465e98a8c9d5cc4b9fe4367a2623a4ef32befdb4ad657d2c9d7
+strict.py 1b3869e41fce226454e1b1871a09814f631057dc364a3da54037b74770c2eccc
+pid 3665079 cpu 14.6 free 778485071872
+0:1:1 left 1 res 5.43e-17 seconds 8.777 peak 279232512
+0:1:1 left 2 res 7.22e-17 seconds 36.35 peak 382504960
+0:1:1 right 1 res 5.43e-17 seconds 43.621 peak 382504960
+0:1:1 right 2 res 7.22e-17 seconds 70.954 peak 484397056
+0:1:1 base 2a1e85c648af51e7b2ce7255c8b43a231979852d2966126a61eeee1884cdf8a8 columns 5a80e2dbb2e6c58bb348b643253deca438089ad59a8370aee2bca9de892ddd3f replay True seconds 71.321 peak 484397056
+0:1:1 tile 12 pairs 1 seconds 77.454 peak 484397056
+0:1:1 tile 22 pairs 1 seconds 88.646 peak 484397056
+0:1:1 tile 13 pairs 3 seconds 105.263 peak 484397056
+0:1:1 tile 23 pairs 3 seconds 159.481 peak 541302784
+0:1:1 tile 33 pairs 3 seconds 197.128 peak 541302784
+0:1:1 tile 14 pairs 1 seconds 206.492 peak 541302784
+0:1:1 tile 24 pairs 1 seconds 254.8 peak 541302784
+0:1:1 tile 34 pairs 1 seconds 307.555 peak 651341824
+0:1:1 tile 44 pairs 1 seconds 338.732 peak 651341824
+0:1:1 MATCH seconds 338.746 peak 651341824
+1:-1:0 left 1 res 3.11e-17 seconds 8.121 peak 651341824
+1:-1:0 left 2 res 7.62e-17 seconds 33.769 peak 651341824
+1:-1:0 right 1 res 3.11e-17 seconds 40.49 peak 651341824
+1:-1:0 right 2 res 7.62e-17 seconds 65.951 peak 651341824
+1:-1:0 base e37637eb52ae187fa75a1e756003f9c8894966c3dfd262d86e4d17628b21bd8a columns 140684605bca5bd2ab1e5849273855bcf040a717044242f3139797de49d633bd replay True seconds 66.388 peak 651341824
+1:-1:0 tile 12 pairs 1 seconds 72.385 peak 651341824
+1:-1:0 tile 22 pairs 1 seconds 83.267 peak 651341824
+1:-1:0 tile 13 pairs 3 seconds 99.265 peak 651341824
+1:-1:0 tile 23 pairs 3 seconds 151.409 peak 651341824
+1:-1:0 tile 33 pairs 3 seconds 187.321 peak 651341824
+1:-1:0 tile 14 pairs 1 seconds 196.18 peak 651341824
+1:-1:0 tile 24 pairs 1 seconds 241.671 peak 651341824
+1:-1:0 tile 34 pairs 1 seconds 290.265 peak 651341824
+1:-1:0 tile 44 pairs 1 seconds 318.817 peak 651341824
+1:-1:0 MATCH seconds 318.834 peak 651341824
+1:1:1 left 1 res 5.9e-17 seconds 7.752 peak 651341824
+1:1:1 left 2 res 8.86e-17 seconds 32.098 peak 651341824
+1:1:1 right 1 res 5.9e-17 seconds 38.474 peak 651341824
+1:1:1 right 2 res 8.86e-17 seconds 62.099 peak 651341824
+1:1:1 base e9107e88992486822af6598378a08645d729b0d879948632b901ebeee05e2201 columns aab134576b933c0d5bd06854c10eb262e2202a5b5b4d2acf43d66f74f6871e23 replay True seconds 62.508 peak 651341824
+1:1:1 tile 12 pairs 1 seconds 68.119 peak 651341824
+1:1:1 tile 22 pairs 1 seconds 78.215 peak 651341824
+1:1:1 tile 13 pairs 3 seconds 93.189 peak 651341824
+1:1:1 tile 23 pairs 3 seconds 141.324 peak 651341824
+1:1:1 tile 33 pairs 3 seconds 174.925 peak 651341824
+1:1:1 tile 14 pairs 1 seconds 183.397 peak 651341824
+1:1:1 tile 24 pairs 1 seconds 227.006 peak 651341824
+1:1:1 tile 34 pairs 1 seconds 274.46 peak 651341824
+1:1:1 tile 44 pairs 1 seconds 302.362 peak 651341824
+1:1:1 MATCH seconds 302.377 peak 651341824
+2:1:0 left 1 res 2.3e-17 seconds 6.992 peak 651341824
+2:1:0 left 2 res 6.63e-17 seconds 28.355 peak 651341824
+2:1:0 right 1 res 2.3e-17 seconds 34.06 peak 651341824
+2:1:0 right 2 res 6.63e-17 seconds 55.327 peak 651341824
+2:1:0 base 879c9b24e27430138c039271c41b8858df3ae1e3a2418ba579723e3cc45d851a columns 5901baedb1ddd3300c22045356d83f0af942cdcdff58a35f4261588cdf1a87a7 replay True seconds 55.767 peak 651341824
+2:1:0 tile 12 pairs 1 seconds 60.83 peak 651341824
+2:1:0 tile 22 pairs 1 seconds 69.879 peak 651341824
+2:1:0 tile 13 pairs 3 seconds 83.558 peak 651341824
+2:1:0 tile 23 pairs 3 seconds 125.228 peak 651341824
+2:1:0 tile 33 pairs 3 seconds 153.637 peak 651341824
+2:1:0 tile 14 pairs 1 seconds 160.991 peak 651341824
+2:1:0 tile 24 pairs 1 seconds 198.062 peak 651341824
+2:1:0 tile 34 pairs 1 seconds 238.574 peak 651341824
+2:1:0 tile 44 pairs 1 seconds 262.173 peak 651341824
+2:1:0 MATCH seconds 262.185 peak 651341824
+1:-1:3 left 1 res 7e-17 seconds 7.084 peak 651341824
+1:-1:3 left 2 res 8.32e-17 seconds 28.984 peak 651341824
+1:-1:3 right 1 res 7e-17 seconds 34.843 peak 651341824
+1:-1:3 right 2 res 8.32e-17 seconds 56.729 peak 651341824
+1:-1:3 base 4e2dd0f61473044ab1e9f814d2ab0e007a411b489bdf4ec4a76b96a8400c9e9b columns 7141f5981232d1e0b439f5402d3adf5f35215bbdb33e5424b9e73f71a6dd2d2f replay True seconds 57.095 peak 651341824
+1:-1:3 tile 12 pairs 1 seconds 62.266 peak 651341824
+1:-1:3 tile 22 pairs 1 seconds 71.547 peak 651341824
+1:-1:3 tile 13 pairs 3 seconds 85.521 peak 651341824
+1:-1:3 tile 23 pairs 3 seconds 130.248 peak 651341824
+1:-1:3 tile 33 pairs 3 seconds 161.43 peak 651341824
+1:-1:3 tile 14 pairs 1 seconds 169.297 peak 651341824
+1:-1:3 tile 24 pairs 1 seconds 208.09 peak 651341824
+1:-1:3 tile 34 pairs 1 seconds 250.928 peak 651341824
+1:-1:3 tile 44 pairs 1 seconds 276.146 peak 651341824
+1:-1:3 MATCH seconds 276.16 peak 651341824
+1:-1:8 left 1 res 1.51e-16 seconds 7.634 peak 651341824
+1:-1:8 left 2 res 9.56e-17 seconds 32.168 peak 651341824
+1:-1:8 right 1 res 1.51e-16 seconds 38.793 peak 651341824
+1:-1:8 right 2 res 9.56e-17 seconds 63.566 peak 651341824
+1:-1:8 base 5b470465a3b621f515fe8ef8ecb8268746f3b385e8e6c1dcd51c6d8c4e625aa5 columns c8c718ee08e984e5266fb586449bba9b9ea8a4daaa5d0d2d10c591a2c322e0aa replay True seconds 63.965 peak 651341824
+1:-1:8 MATCH seconds 63.965 peak 651341824
+2:1:2 left 1 res 8.93e-18 seconds 7.422 peak 651341824
+2:1:2 left 2 res 7.32e-17 seconds 30.081 peak 651341824
+2:1:2 right 1 res 8.93e-18 seconds 36.157 peak 651341824
+2:1:2 right 2 res 7.32e-17 seconds 58.704 peak 651341824
+2:1:2 base f9798f053f24ad28114258b114402a7c14397716faa6431df12bb9618750a20e columns 73566d44610d659c81f666593c605439fceb0aaf51e87592ec8caf6789a1ebb8 replay True seconds 59.137 peak 651341824
+2:1:2 MATCH seconds 59.138 peak 651341824
+strict integer comparison passed response
+elapsed_s 1628.70 cpuuser 1624.71 cpusys 4.67 peak_kib 636076
+end 2026-12-12T13:17:15Z rc 0

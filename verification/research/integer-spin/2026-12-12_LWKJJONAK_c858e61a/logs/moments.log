@@ -1,0 +1,8 @@
+default 146 incoming 17705109 outgoing -387931
+Default failure reproduced. No bound propagated past this test.
+A 146 incoming 19503922 outgoing 1410848
+A 164 incoming 4776802 outgoing 866486
+A PASS 62 signs, conditional on the moment intervals and seed.
+B 146 incoming 18966840 outgoing 873765
+B 164 incoming 4241749 outgoing 331432
+B PASS 62 signs, conditional on the moment intervals and seed.

@@ -1,0 +1,26 @@
+start 2026-12-12T12:37:46Z pid 3427185 cwd ROUND host 194 limit 180
+python -B -u workers/review/ten_independent.py
+pid 3427227 available 971827335168
+rotation orbits 85735 largest row 300
+step, maximum ratio in 1e-8 units 150 17589849940
+step, maximum ratio in 1e-8 units 175 17589730183
+step, maximum ratio in 1e-8 units 200 17589714303
+step, maximum ratio in 1e-8 units 225 17589705943
+step, maximum ratio in 1e-8 units 250 17589700415
+step, maximum ratio in 1e-8 units 275 17589696744
+step, maximum ratio in 1e-8 units 300 17589694285
+step, maximum ratio in 1e-8 units 325 17589692627
+step, maximum ratio in 1e-8 units 350 17589691506
+step, maximum ratio in 1e-8 units 375 17589690747
+step, maximum ratio in 1e-8 units 400 17589690233
+step, maximum ratio in 1e-8 units 425 17589689884
+step, maximum ratio in 1e-8 units 450 17589689647
+step, maximum ratio in 1e-8 units 475 17589689487
+step, maximum ratio in 1e-8 units 500 17589689378
+step, maximum ratio in 1e-8 units 525 17589689506
+step, maximum ratio in 1e-8 units 550 17589689615
+step, maximum ratio in 1e-8 units 575 17589689300
+step, maximum ratio in 1e-8 units 600 17589689197
+E10 > -47.948446. seconds,peak 7.684877712279558 None
+elapsed_s 8.54 cpuuser 8.42 cpusys 0.11 peak_kib 107016
+end 2026-12-12T12:37:55Z rc 0

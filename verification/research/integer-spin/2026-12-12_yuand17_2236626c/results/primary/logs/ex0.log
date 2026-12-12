@@ -1,0 +1,68 @@
+start 2026-12-12T12:02:56Z pid 3652006 cwd ROUND/workers/energy host 185 limit 8000
+python -B -u measure4b.py 0:1:0 0:1:1 0:-1:0 3:-1:0 3:-1:1 3:1:0 --output ex0.json --record --archive --resume --seconds 7200
+pid 3652041 cpu 2.2 free 788871352320
+0:1:0 left 1 res 9.58e-18 seconds 7.141 peak 255434752
+0:1:0 left 2 res 6.68e-17 seconds 23.583 peak 370466816
+0:1:0 right 1 res 9.58e-18 seconds 28.07 peak 379539456
+0:1:0 right 2 res 6.68e-17 seconds 44.046 peak 471031808
+0:1:0 base e62c3ae80d2191e0a6898194a565181cb44fbab6319e4703c00a829fc3612f55 columns 65bd226b17c9b120a2e55ae164dd216b3ddd057b78099d84c1bafb011070182d replay False seconds 44.469 peak 471031808
+0:1:0 tile 12 pairs 1 seconds 48.093 peak 471031808
+0:1:0 tile 22 pairs 1 seconds 54.696 peak 471031808
+0:1:0 tile 13 pairs 3 seconds 64.144 peak 471031808
+0:1:0 tile 23 pairs 3 seconds 95.577 peak 545230848
+0:1:0 tile 33 pairs 3 seconds 117.773 peak 545230848
+0:1:0 tile 14 pairs 1 seconds 122.848 peak 545230848
+0:1:0 tile 24 pairs 1 seconds 150.764 peak 545230848
+0:1:0 tile 34 pairs 1 seconds 180.84 peak 642801664
+0:1:0 tile 44 pairs 1 seconds 199.195 peak 642801664
+0:1:0 COMPLETE seconds 199.213 peak 642801664
+0:1:1 left 1 res 5.43e-17 seconds 6.413 peak 642801664
+0:1:1 left 2 res 7.22e-17 seconds 22.673 peak 642801664
+0:1:1 right 1 res 5.43e-17 seconds 27.101 peak 642801664
+0:1:1 right 2 res 7.22e-17 seconds 42.728 peak 642801664
+0:1:1 base 2a1e85c648af51e7b2ce7255c8b43a231979852d2966126a61eeee1884cdf8a8 columns 5a80e2dbb2e6c58bb348b643253deca438089ad59a8370aee2bca9de892ddd3f replay False seconds 43.084 peak 642801664
+0:1:1 tile 12 pairs 1 seconds 46.565 peak 642801664
+0:1:1 tile 22 pairs 1 seconds 52.847 peak 642801664
+0:1:1 tile 13 pairs 3 seconds 62.018 peak 642801664
+0:1:1 tile 23 pairs 3 seconds 92.166 peak 642801664
+0:1:1 tile 33 pairs 3 seconds 113.447 peak 642801664
+0:1:1 tile 14 pairs 1 seconds 118.36 peak 642801664
+0:1:1 tile 24 pairs 1 seconds 145.409 peak 642801664
+0:1:1 tile 34 pairs 1 seconds 174.063 peak 644255744
+0:1:1 tile 44 pairs 1 seconds 191.31 peak 644255744
+0:1:1 COMPLETE seconds 191.322 peak 644255744
+0:-1:0 left 1 res 2.49e-17 seconds 6.213 peak 644255744
+0:-1:0 left 2 res 6.87e-17 seconds 21.225 peak 644255744
+0:-1:0 right 1 res 2.49e-17 seconds 25.332 peak 644255744
+0:-1:0 right 2 res 6.87e-17 seconds 40.514 peak 644255744
+0:-1:0 base b9e772fa3a50d44fac047933ea259b2be7f9211538f7d16cd0c3c1c37f59393a columns d1d9de3473c9cd3f248f61347fff0dd77d600438f0fb3eb3031b34d843a2d234 replay False seconds 40.876 peak 644255744
+0:-1:0 tile 12 pairs 1 seconds 44.221 peak 644255744
+0:-1:0 tile 22 pairs 1 seconds 50.361 peak 644255744
+0:-1:0 tile 13 pairs 3 seconds 59.352 peak 644255744
+0:-1:0 tile 23 pairs 3 seconds 88.028 peak 644255744
+0:-1:0 tile 33 pairs 3 seconds 108.062 peak 644255744
+0:-1:0 tile 14 pairs 1 seconds 112.711 peak 644255744
+0:-1:0 tile 24 pairs 1 seconds 138.049 peak 644255744
+0:-1:0 tile 34 pairs 1 seconds 165.283 peak 646475776
+0:-1:0 tile 44 pairs 1 seconds 181.464 peak 646475776
+0:-1:0 COMPLETE seconds 181.476 peak 646475776
+3:-1:0 left 1 res 2.72e-17 seconds 9.486 peak 646475776
+3:-1:0 left 2 res 7.94e-17 seconds 21.101 peak 646475776
+3:-1:0 right 1 res 2.72e-17 seconds 24.96 peak 646475776
+3:-1:0 right 2 res 7.94e-17 seconds 36.543 peak 646475776
+3:-1:0 base 3cc0760e6ce58a18af9d93590233b87a62aa88f74cca95b29a6ac615e6e0ea3c columns 8c13d1dfcdbce0451e2aa593b31875ae69204afbb3ef7dae143f07f9a514e146 replay False seconds 37.18 peak 646475776
+3:-1:0 COMPLETE seconds 37.184 peak 646475776
+3:-1:1 left 1 res 2.45e-17 seconds 6.549 peak 646475776
+3:-1:1 left 2 res 7.39e-17 seconds 18.487 peak 646475776
+3:-1:1 right 1 res 2.45e-17 seconds 22.523 peak 646475776
+3:-1:1 right 2 res 7.39e-17 seconds 33.771 peak 646475776
+3:-1:1 base cb29503cf463db355b1ea2d3d2e1e8910462ec8325b7e48b88033a64ab0197c4 columns 324a28fc570fa0f20da7ec02e27c3e9e0b407822882b879118dc3625157be69a replay False seconds 34.397 peak 646475776
+3:-1:1 COMPLETE seconds 34.401 peak 646475776
+3:1:0 left 1 res 1.91e-17 seconds 9.521 peak 646475776
+3:1:0 left 2 res 7.76e-17 seconds 20.58 peak 646475776
+3:1:0 right 1 res 1.91e-17 seconds 24.369 peak 646475776
+3:1:0 right 2 res 7.76e-17 seconds 35.306 peak 646475776
+3:1:0 base 10b69b624320939294b9cc997f8688658162b213400603a9e165bedd176ead01 columns 409c98030e14c547e0a0e31c73481f81aab5a0be3e4d94efebc2ae79da9c2612 replay False seconds 35.907 peak 646475776
+3:1:0 COMPLETE seconds 35.915 peak 646475776
+elapsed_s 686.71 cpuuser 681.76 cpusys 4.59 peak_kib 631324
+end 2026-12-12T12:14:23Z rc 0

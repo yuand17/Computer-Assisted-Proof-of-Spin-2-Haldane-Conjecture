@@ -1,0 +1,28 @@
+start 2026-12-12T12:47:23Z pid 3663251 cwd ROUND host 185 limit 5700
+python -B -u replay/strict.py response 1:-1:9 1:1:5 2:1:6 --seconds 5400
+intdot.py 2073f5dcbbd89593121199f02cb5f268757f901ea21952efe276dcc608a04db9
+intdot.cpp f24ddb3083eb63414b58c192d95c387270d7a6d077d1076c1229e3c8d9574260
+intdot.so 4eeb71e7de478465e98a8c9d5cc4b9fe4367a2623a4ef32befdb4ad657d2c9d7
+strict.py 1b3869e41fce226454e1b1871a09814f631057dc364a3da54037b74770c2eccc
+pid 3663273 cpu 5.1 free 784607748096
+1:-1:9 left 1 res 8.68e-18 seconds 8.124 peak 283361280
+1:-1:9 left 2 res 8.46e-17 seconds 32.313 peak 380538880
+1:-1:9 right 1 res 8.68e-18 seconds 38.559 peak 380538880
+1:-1:9 right 2 res 8.46e-17 seconds 63.328 peak 474595328
+1:-1:9 base da3c2c42e6abb2fe3cc3f12ba542549e51f172bda35ddc2129cf9e56f30215d6 columns 0e0fad857771f72a1c30b0ebc25c3767dc8434fa965b524d59109ea1fa0058e9 replay True seconds 63.761 peak 474595328
+1:-1:9 MATCH seconds 63.766 peak 474595328
+1:1:5 left 1 res 4.22e-17 seconds 8.081 peak 474595328
+1:1:5 left 2 res 8.01e-17 seconds 32.985 peak 474595328
+1:1:5 right 1 res 4.22e-17 seconds 39.605 peak 474595328
+1:1:5 right 2 res 8.01e-17 seconds 64.778 peak 480915456
+1:1:5 base 173b90722a92f93cee3066742c0f483b4fe2b3c73e3cc79c9f9135d8d81d8963 columns 3cbbf84b534f1437c2558b6b176c5dcc0004db8b46491f64e0631de05f5b5ab6 replay True seconds 65.19 peak 480915456
+1:1:5 MATCH seconds 65.194 peak 480915456
+2:1:6 left 1 res 4.52e-17 seconds 7.638 peak 480915456
+2:1:6 left 2 res 7.61e-17 seconds 30.915 peak 480915456
+2:1:6 right 1 res 4.52e-17 seconds 37.486 peak 480915456
+2:1:6 right 2 res 7.61e-17 seconds 62.022 peak 480915456
+2:1:6 base 52d76768ab6e86a2c935f0ae0dd50a3585267eca6f64b4e31ac51456f0d802a9 columns 92d07886549a9e63bac7a8811e924dd7b6e6e222370d89d092651944839d6536 replay True seconds 62.478 peak 480915456
+2:1:6 MATCH seconds 62.482 peak 480915456
+strict integer comparison passed response
+elapsed_s 198.68 cpuuser 197.24 cpusys 1.26 peak_kib 469644
+end 2026-12-12T12:50:42Z rc 0

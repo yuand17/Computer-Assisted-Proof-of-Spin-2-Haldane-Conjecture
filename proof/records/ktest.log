@@ -1,0 +1,9 @@
+start 2026-12-12T12:45:19Z pid 3428530 cwd ROUND host 194 limit 300
+python -B -u replay/intdot.py test
+intdot.py 2073f5dcbbd89593121199f02cb5f268757f901ea21952efe276dcc608a04db9
+intdot.cpp f24ddb3083eb63414b58c192d95c387270d7a6d077d1076c1229e3c8d9574260
+intdot.so adb4c5e33ea6c08e9b724c27094a5783847f1910de5124df058fcd8b3723f2da
+panel (256, 7500, 256) seconds 0.0354345440864563
+all signed matrix tests passed
+elapsed_s 1.67 cpuuser 1.60 cpusys 0.05 peak_kib 77436
+end 2026-12-12T12:45:21Z rc 0

@@ -1,0 +1,77 @@
+t=0.06 orbits 4783
+t=0.16 pivot certificate 4783 96 margin 613508452054032
+t=1.00 proposed solve 4687 96 fill 5636546 seconds 0.812
+t=1.08 accepted 0 0 [(-38521873266, -38521865010), (-36887775903, -36887762392)] {'LMI_margin_down_1e8': 49999799, 'solve_cost_up_1e8': 482383}
+{"mag": 0, "pivot_margin": 613508452054032, "k": 0, "angle": 0, "dim": 4783, "pivots": 96, "low": [[-38521873266, -38521865010], [-36887775903, -36887762392]], "LMI_margin_down_1e8": 49999799, "solve_cost_up_1e8": 482383}
+t=2.59 proposed solve 4668 92 fill 5738152 seconds 1.484
+t=2.66 accepted 1 0 [] {'LMI_margin_down_1e8': 49999655, 'solve_cost_up_1e8': 194555}
+{"mag": 0, "pivot_margin": 613508452054032, "k": 1, "angle": 0, "dim": 4760, "pivots": 92, "low": [], "LMI_margin_down_1e8": 49999655, "solve_cost_up_1e8": 194555}
+t=4.20 proposed solve 4686 94 fill 5636544 seconds 1.5
+t=4.28 accepted 2 0 [] {'LMI_margin_down_1e8': 49999645, 'solve_cost_up_1e8': 183980}
+{"mag": 0, "pivot_margin": 613508452054032, "k": 2, "angle": 0, "dim": 4780, "pivots": 94, "low": [], "LMI_margin_down_1e8": 49999645, "solve_cost_up_1e8": 183980}
+t=5.78 proposed solve 4668 92 fill 5738152 seconds 1.468
+t=5.86 accepted 3 0 [] {'LMI_margin_down_1e8': 49999637, 'solve_cost_up_1e8': 185736}
+{"mag": 0, "pivot_margin": 613508452054032, "k": 3, "angle": 0, "dim": 4760, "pivots": 92, "low": [], "LMI_margin_down_1e8": 49999637, "solve_cost_up_1e8": 185736}
+t=6.69 proposed solve 4686 96 fill 5586686 seconds 0.797
+t=6.75 accepted 4 0 [(-37976305940, -37976293765)] {'LMI_margin_down_1e8': 19594619, 'solve_cost_up_1e8': 128057}
+{"mag": 0, "pivot_margin": 613508452054032, "k": 4, "angle": 0, "dim": 4782, "pivots": 96, "low": [[-37976305940, -37976293765]], "LMI_margin_down_1e8": 19594619, "solve_cost_up_1e8": 128057}
+t=8.31 proposed solve 4687 96 fill 5636546 seconds 1.532
+t=8.41 accepted 0 6 [(-38290546771, -38290534158), (-36759567747, -36759550667)] {'LMI_margin_down_1e8': 49999629, 'solve_cost_up_1e8': 394983}
+{"mag": 0, "pivot_margin": 613508452054032, "k": 0, "angle": 6, "dim": 4783, "pivots": 96, "low": [[-38290546771, -38290534158], [-36759567747, -36759550667]], "LMI_margin_down_1e8": 49999629, "solve_cost_up_1e8": 394983}
+t=9.97 proposed solve 4668 92 fill 5738152 seconds 1.516
+t=10.05 accepted 1 6 [] {'LMI_margin_down_1e8': 49999642, 'solve_cost_up_1e8': 186683}
+{"mag": 0, "pivot_margin": 613508452054032, "k": 1, "angle": 6, "dim": 4760, "pivots": 92, "low": [], "LMI_margin_down_1e8": 49999642, "solve_cost_up_1e8": 186683}
+t=11.59 proposed solve 4686 94 fill 5636544 seconds 1.5
+t=11.67 accepted 2 6 [] {'LMI_margin_down_1e8': 49999643, 'solve_cost_up_1e8': 182315}
+{"mag": 0, "pivot_margin": 613508452054032, "k": 2, "angle": 6, "dim": 4780, "pivots": 94, "low": [], "LMI_margin_down_1e8": 49999643, "solve_cost_up_1e8": 182315}
+t=13.19 proposed solve 4668 92 fill 5738152 seconds 1.469
+t=13.27 accepted 3 6 [] {'LMI_margin_down_1e8': 49999639, 'solve_cost_up_1e8': 182703}
+{"mag": 0, "pivot_margin": 613508452054032, "k": 3, "angle": 6, "dim": 4760, "pivots": 92, "low": [], "LMI_margin_down_1e8": 49999639, "solve_cost_up_1e8": 182703}
+t=14.75 proposed solve 4686 96 fill 5586686 seconds 1.453
+t=14.83 accepted 4 6 [(-37904029181, -37904012168)] {'LMI_margin_down_1e8': 28686628, 'solve_cost_up_1e8': 179549}
+{"mag": 0, "pivot_margin": 613508452054032, "k": 4, "angle": 6, "dim": 4782, "pivots": 96, "low": [[-37904029181, -37904012168]], "LMI_margin_down_1e8": 28686628, "solve_cost_up_1e8": 179549}
+t=16.41 proposed solve 4687 96 fill 5636546 seconds 1.531
+t=16.52 accepted 0 10 [(-38002637580, -38002622143), (-36444485317, -36444470813)] {'LMI_margin_down_1e8': 49999631, 'solve_cost_up_1e8': 262106}
+{"mag": 0, "pivot_margin": 613508452054032, "k": 0, "angle": 10, "dim": 4783, "pivots": 96, "low": [[-38002637580, -38002622143], [-36444485317, -36444470813]], "LMI_margin_down_1e8": 49999631, "solve_cost_up_1e8": 262106}
+t=18.08 proposed solve 4668 92 fill 5738152 seconds 1.515
+t=18.16 accepted 1 10 [] {'LMI_margin_down_1e8': 49999638, 'solve_cost_up_1e8': 179008}
+{"mag": 0, "pivot_margin": 613508452054032, "k": 1, "angle": 10, "dim": 4760, "pivots": 92, "low": [], "LMI_margin_down_1e8": 49999638, "solve_cost_up_1e8": 179008}
+t=19.75 proposed solve 4686 94 fill 5636544 seconds 1.562
+t=19.83 accepted 2 10 [] {'LMI_margin_down_1e8': 49999639, 'solve_cost_up_1e8': 179493}
+{"mag": 0, "pivot_margin": 613508452054032, "k": 2, "angle": 10, "dim": 4780, "pivots": 94, "low": [], "LMI_margin_down_1e8": 49999639, "solve_cost_up_1e8": 179493}
+t=21.36 proposed solve 4668 92 fill 5738152 seconds 1.5
+t=21.44 accepted 3 10 [] {'LMI_margin_down_1e8': 49999645, 'solve_cost_up_1e8': 178052}
+{"mag": 0, "pivot_margin": 613508452054032, "k": 3, "angle": 10, "dim": 4760, "pivots": 92, "low": [], "LMI_margin_down_1e8": 49999645, "solve_cost_up_1e8": 178052}
+t=22.92 proposed solve 4686 96 fill 5586686 seconds 1.453
+t=23.02 accepted 4 10 [(-37815294162, -37815276623)] {'LMI_margin_down_1e8': 46783477, 'solve_cost_up_1e8': 177957}
+{"mag": 0, "pivot_margin": 613508452054032, "k": 4, "angle": 10, "dim": 4782, "pivots": 96, "low": [[-37815294162, -37815276623]], "LMI_margin_down_1e8": 46783477, "solve_cost_up_1e8": 177957}
+t=24.59 proposed solve 4687 96 fill 5636546 seconds 1.547
+t=24.69 accepted 0 12 [(-37893299240, -37893282529), (-36170536749, -36170524381)] {'LMI_margin_down_1e8': 49999634, 'solve_cost_up_1e8': 233168}
+{"mag": 0, "pivot_margin": 613508452054032, "k": 0, "angle": 12, "dim": 4783, "pivots": 96, "low": [[-37893299240, -37893282529], [-36170536749, -36170524381]], "LMI_margin_down_1e8": 49999634, "solve_cost_up_1e8": 233168}
+t=26.24 proposed solve 4668 92 fill 5738152 seconds 1.5
+t=26.31 accepted 1 12 [] {'LMI_margin_down_1e8': 49999652, 'solve_cost_up_1e8': 176776}
+{"mag": 0, "pivot_margin": 613508452054032, "k": 1, "angle": 12, "dim": 4760, "pivots": 92, "low": [], "LMI_margin_down_1e8": 49999652, "solve_cost_up_1e8": 176776}
+t=27.86 proposed solve 4686 94 fill 5636544 seconds 1.5
+t=27.94 accepted 2 12 [] {'LMI_margin_down_1e8': 49999632, 'solve_cost_up_1e8': 178315}
+{"mag": 0, "pivot_margin": 613508452054032, "k": 2, "angle": 12, "dim": 4780, "pivots": 94, "low": [], "LMI_margin_down_1e8": 49999632, "solve_cost_up_1e8": 178315}
+t=29.50 proposed solve 4668 92 fill 5738152 seconds 1.515
+t=29.58 accepted 3 12 [] {'LMI_margin_down_1e8': 49999655, 'solve_cost_up_1e8': 176570}
+{"mag": 0, "pivot_margin": 613508452054032, "k": 3, "angle": 12, "dim": 4760, "pivots": 92, "low": [], "LMI_margin_down_1e8": 49999655, "solve_cost_up_1e8": 176570}
+t=31.08 proposed solve 4686 96 fill 5586686 seconds 1.453
+t=31.16 accepted 4 12 [(-37780153229, -37780135335)] {'LMI_margin_down_1e8': 49999626, 'solve_cost_up_1e8': 176965}
+{"mag": 0, "pivot_margin": 613508452054032, "k": 4, "angle": 12, "dim": 4782, "pivots": 96, "low": [[-37780153229, -37780135335]], "LMI_margin_down_1e8": 49999626, "solve_cost_up_1e8": 176965}
+t=32.72 proposed solve 4687 96 fill 5636546 seconds 1.516
+t=32.81 accepted 0 15 [(-37827884239, -37827867019), (-35718249897, -35718244662)] {'LMI_margin_down_1e8': 9195563, 'solve_cost_up_1e8': 204844}
+{"mag": 0, "pivot_margin": 613508452054032, "k": 0, "angle": 15, "dim": 4783, "pivots": 96, "low": [[-37827884239, -37827867019], [-35718249897, -35718244662]], "LMI_margin_down_1e8": 9195563, "solve_cost_up_1e8": 204844}
+t=34.39 proposed solve 4668 92 fill 5738152 seconds 1.531
+t=34.45 accepted 1 15 [] {'LMI_margin_down_1e8': 49999642, 'solve_cost_up_1e8': 174673}
+{"mag": 0, "pivot_margin": 613508452054032, "k": 1, "angle": 15, "dim": 4760, "pivots": 92, "low": [], "LMI_margin_down_1e8": 49999642, "solve_cost_up_1e8": 174673}
+t=36.02 proposed solve 4686 94 fill 5636544 seconds 1.516
+t=36.09 accepted 2 15 [] {'LMI_margin_down_1e8': 49999651, 'solve_cost_up_1e8': 177363}
+{"mag": 0, "pivot_margin": 613508452054032, "k": 2, "angle": 15, "dim": 4780, "pivots": 94, "low": [], "LMI_margin_down_1e8": 49999651, "solve_cost_up_1e8": 177363}
+t=37.62 proposed solve 4668 92 fill 5738152 seconds 1.484
+t=37.70 accepted 3 15 [] {'LMI_margin_down_1e8': 49999649, 'solve_cost_up_1e8': 175016}
+{"mag": 0, "pivot_margin": 613508452054032, "k": 3, "angle": 15, "dim": 4760, "pivots": 92, "low": [], "LMI_margin_down_1e8": 49999649, "solve_cost_up_1e8": 175016}
+t=39.17 proposed solve 4686 96 fill 5586686 seconds 1.437
+t=39.25 accepted 4 15 [(-37758074787, -37758056614)] {'LMI_margin_down_1e8': 49999632, 'solve_cost_up_1e8': 165404}
+{"mag": 0, "pivot_margin": 613508452054032, "k": 4, "angle": 15, "dim": 4782, "pivots": 96, "low": [[-37758074787, -37758056614]], "LMI_margin_down_1e8": 49999632, "solve_cost_up_1e8": 165404}

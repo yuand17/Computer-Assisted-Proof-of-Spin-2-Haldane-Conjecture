@@ -1,0 +1,95 @@
+{
+  "block_comparisons": 2331,
+  "total_comparisons": 63,
+  "blocks_with_no_columns_in_either": 22,
+  "norm_caps": [
+    "9",
+    "81",
+    "162"
+  ],
+  "inputs": [
+    {
+      "digest": "da7c1ec5a725c391bf4ffa2809b9a70c878f03ca2be171c923780b1d45f13529",
+      "retained_columns": 1211,
+      "dual_columns": 850,
+      "source_hashes": {
+        "matrix.py": "257cb54001383794b8312ec7ff9b734ef0224df36cecaecaa72a9dd9ba3526cd",
+        "angular.py": "dd185a326b86795aa62c1ec7c7c02327999e3b0a3a50f929e0beb7bb22dc2263",
+        "balls.py": "e1f9ba5fb90e4d3470f73ebc14856dcb93190613ca4750280f4f8f526ce4a368",
+        "magnetic.py": "25bb752736db1229e019cb1b6d083a8c90358db8d1282f770a0fdf5ed7b68a22"
+      }
+    },
+    {
+      "digest": "8832dcbef807d3e85f2ab70ddaaaa2d43dca3e0f3f7eaed0ab8768e3472c9bd9",
+      "retained_columns": 1211,
+      "dual_columns": 850,
+      "source_hashes": {
+        "matrix.py": "257cb54001383794b8312ec7ff9b734ef0224df36cecaecaa72a9dd9ba3526cd",
+        "angular.py": "dd185a326b86795aa62c1ec7c7c02327999e3b0a3a50f929e0beb7bb22dc2263",
+        "balls.py": "e1f9ba5fb90e4d3470f73ebc14856dcb93190613ca4750280f4f8f526ce4a368",
+        "magnetic.py": "25bb752736db1229e019cb1b6d083a8c90358db8d1282f770a0fdf5ed7b68a22"
+      }
+    }
+  ],
+  "worst_blocks": {
+    "norm": {
+      "separation_fraction_ceil_in_1e_12": 29586204307,
+      "label": [
+        0,
+        1,
+        40
+      ]
+    },
+    "first": {
+      "separation_fraction_ceil_in_1e_12": 40585864,
+      "label": [
+        0,
+        1,
+        40
+      ]
+    },
+    "second": {
+      "separation_fraction_ceil_in_1e_12": 444318,
+      "label": [
+        0,
+        1,
+        46
+      ]
+    }
+  },
+  "worst_totals": {
+    "norm": {
+      "separation_fraction_ceil_in_1e_12": 23356328860,
+      "label": [
+        164
+      ]
+    },
+    "first": {
+      "separation_fraction_ceil_in_1e_12": 8862909,
+      "label": [
+        164
+      ]
+    },
+    "second": {
+      "separation_fraction_ceil_in_1e_12": 30815,
+      "label": [
+        100
+      ]
+    }
+  },
+  "independent_signs": [
+    {
+      "worst_n": 164,
+      "side": "outgoing",
+      "worst_upper_in_1e_12": -331432,
+      "density_strictly_above": "-37/1000000"
+    },
+    {
+      "worst_n": 164,
+      "side": "outgoing",
+      "worst_upper_in_1e_12": -296980,
+      "density_strictly_above": "-37/1000000"
+    }
+  ],
+  "all_intervals_overlap": true
+}

@@ -1,0 +1,17 @@
+start 2026-12-12T12:45:20Z pid 3662353 cwd ROUND host 185 limit 1200
+python -B -u workers/pressure2/one_width.py --physical
+224 at -259/31250 B upper in 1e-12 -3460902
+224 at -33/25000 B upper in 1e-12 -57832
+0 checked blocks 25 positive minor 613498934006816 minimum Schur margin times 1e8 > 17819062
+1 checked blocks 32 positive minor 282496240351216 minimum Schur margin times 1e8 > 22446257
+angle 0 F8 upper in 1e-10 328704412981
+angle 6 F8 upper in 1e-10 52620300237
+angle 10 F8 upper in 1e-10 6096315546
+angle 12 F8 upper in 1e-10 2917616116
+angle 15 F8 upper in 1e-10 1936534238
+A8 upper in 1e-10 19102228895
+F224(8) upper in 1e-8 6712110055
+F224(462) upper in 1e-8 393552411
+PASS one width: v336 < 93 at 462
+elapsed_s 207.46 cpuuser 201.99 cpusys 5.38 peak_kib 319608
+end 2026-12-12T12:48:47Z rc 0

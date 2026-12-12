@@ -1,0 +1,41 @@
+start 2026-12-12T12:32:23Z pid 3657853 cwd ROUND/workers/sources host 185 limit 900
+python -B -u physical_low.py
+physical 1 1 entries 57
+left11 HS discrepancy below 245 times 1e-34
+pair11 HS discrepancy below 46 times 1e-34
+right11 HS discrepancy below 245 times 1e-34
+physical 1 2 entries 75
+left12 HS discrepancy below 1379 times 1e-34
+pair12 HS discrepancy below 232 times 1e-34
+right12 HS discrepancy below 1379 times 1e-34
+physical 1 3 entries 83
+left13 HS discrepancy below 4861 times 1e-34
+pair13 HS discrepancy below 822 times 1e-34
+right13 HS discrepancy below 4861 times 1e-34
+physical 1 4 entries 85
+pair14 HS discrepancy below 46 times 1e-34
+checked length 2 seconds 0.015
+physical 2 2 entries 701
+left22 HS discrepancy below 5929 times 1e-34
+pair22 HS discrepancy below 4688 times 1e-34
+right22 HS discrepancy below 5929 times 1e-34
+physical 2 3 entries 1169
+left23 HS discrepancy below 94389 times 1e-34
+pair23 HS discrepancy below 57735 times 1e-34
+right23 HS discrepancy below 94389 times 1e-34
+physical 2 4 entries 1485
+pair24 HS discrepancy below 345198 times 1e-34
+checked length 3 seconds 0.076
+physical 3 3 entries 8657
+left33 HS discrepancy below 126311 times 1e-34
+pair33 HS discrepancy below 66480 times 1e-34
+right33 HS discrepancy below 126311 times 1e-34
+physical 3 4 entries 17495
+pair34 HS discrepancy below 1282288 times 1e-34
+checked length 4 seconds 0.432
+physical 4 4 entries 106933
+pair44 HS discrepancy below 1653083 times 1e-34
+checked length 5 seconds 2.659
+All 22 maps accepted
+elapsed_s 2.79 cpuuser 2.77 cpusys 0.01 peak_kib 49856
+end 2026-12-12T12:32:26Z rc 0

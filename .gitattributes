@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.pdf binary
+*.zip binary
+# The supplement includes files with mixed line endings. Preserve all recorded hashes.
+/verification/** -text
+/paper/*.tex -text
+/lean/code/** -text
+/lean/results/** -text
+/proof/records/** -text

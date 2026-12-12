@@ -1,0 +1,7 @@
+start 2026-12-12T12:50:06Z pid 3665080 cwd ROUND host 185 limit 100
+python -B -u workers/pressure2/one_sign.py
+signed form <= -12984843/25000000000000
+F224(8) upper in 1e-9 67119056810
+F224(462)<3.93553 and v336<93, given the two energy caps
+elapsed_s 0.11 cpuuser 0.10 cpusys 0.00 peak_kib 13876
+end 2026-12-12T12:50:06Z rc 0

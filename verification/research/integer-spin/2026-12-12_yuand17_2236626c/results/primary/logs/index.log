@@ -1,0 +1,5 @@
+start 2026-12-12T12:32:23Z pid 3657827 cwd ROUND/workers/energy host 185 limit 300
+python -B -u proposal_index.py --record
+thin ordinary 8 response proposals 38 compressed bytes 46155684
+elapsed_s 3.41 cpuuser 3.06 cpusys 0.35 peak_kib 108932
+end 2026-12-12T12:32:27Z rc 0

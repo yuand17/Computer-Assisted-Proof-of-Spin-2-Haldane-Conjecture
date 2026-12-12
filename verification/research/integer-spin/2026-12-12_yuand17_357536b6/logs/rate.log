@@ -1,0 +1,9 @@
+PID 3688540 Python 3.11.5 grid 10000000000000000000000
+parent 312 initial slack units 1e-6 5976 238 253
+steps 353 terminal 15016 time 4542340/113 prefix comparisons 89 min purity slack units 1e-9 8675827
+parent 624 initial slack units 1e-6 11702 836 588
+steps 295 terminal 15764 time 17214288/419 prefix comparisons 94 min purity slack units 1e-9 7417266
+parent 1248 initial slack units 1e-6 11152 1183 1182
+steps 229 terminal 15940 time 482185/12 prefix comparisons 95 min purity slack units 1e-9 7777764
+PASS conditional rate > J/6200 with final a_2496 >= 0
+elapsed_s 1.14 peak_kib 11172 rc 0

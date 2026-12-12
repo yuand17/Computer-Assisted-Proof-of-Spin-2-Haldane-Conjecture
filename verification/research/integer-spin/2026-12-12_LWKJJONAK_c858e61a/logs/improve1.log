@@ -1,0 +1,11 @@
+sector (1, -1) retained 163 proposal correction norm 5.995479831846585e-13
+intdot.py 2073f5dcbbd89593121199f02cb5f268757f901ea21952efe276dcc608a04db9
+intdot.cpp f24ddb3083eb63414b58c192d95c387270d7a6d077d1076c1229e3c8d9574260
+intdot.so 5e9f8b7539af4d73ca71e1c25f1145752ec80e7dc37b815edff12bd6a918113d
+Five-point exact kernel, signed floors, norm and ball tests passed.
+0.27 args ['replay/intdot.py', '--low', '1', '--high', '1', '--parity', '-1', '--tag', 'refined', '--seconds', '3600']
+0.86 building (1, -1) n r h 4479 163 122
+16.41 compression (1, -1) [27842395010, 27875699730] gram 6816 res 8495
+104.35 insertions (1, -1) V W H errors / S 983321792 1961975027 5098251
+104.36 saved (1, -1) ddd9a453055148e4d85ece1c2e5d5734cbbf85ef92d50aa210c575e36604f525
+104.36 sectors 1 output CLEAN/refine/integer-spin/2026-12-12_yuand17_2236626c/workers/relay2/refined

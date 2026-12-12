@@ -1,0 +1,4 @@
+start=312 terminal w=15016 steps=353 T<40198 min crossing slack >= 86758276174889/10000000000000000
+start=624 terminal w=15764 steps=295 T<41085 min crossing slack >= 74172669218560/10000000000000000
+start=1248 terminal w=15940 steps=229 T<40183 min crossing slack >= 77777645669990/10000000000000000
+PASS scalar implication for all even rings, conditional on the four physical inputs and analytic lemmas.

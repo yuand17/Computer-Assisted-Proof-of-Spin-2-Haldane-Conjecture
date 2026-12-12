@@ -1,0 +1,9 @@
+start 2026-12-12T12:32:23Z pid 3657849 cwd ROUND/workers/review host 185 limit 900
+python -B -u positive_abs.py
+5.8 estimated Hilbert-Schmidt norm 1.0285776838438536
+10.567 strict cone witness 1 26/25
+11.315 estimated Hilbert-Schmidt norm 4.107595085711811
+16.231 strict cone witness 2 21/5
+16.235 peak None
+elapsed_s 17.03 cpuuser 16.86 cpusys 0.11 peak_kib 102508
+end 2026-12-12T12:32:41Z rc 0

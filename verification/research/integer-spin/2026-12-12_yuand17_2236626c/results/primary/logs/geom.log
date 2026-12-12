@@ -1,0 +1,9 @@
+start 2026-12-12T12:32:23Z pid 3657874 cwd ROUND/workers/review host 185 limit 900
+python -B -u geometry_recheck.py
+angular entries 14730 output multiplet rows 90297
+at most 43 copies, sum of squared dimensions 2846366281
+at most 2 copies, sum of squared dimensions 343441
+all 42 sector dimensions cover 2474329
+physical ladder and full insertion identities verified
+elapsed_s 3.59 cpuuser 3.30 cpusys 0.13 peak_kib 99844
+end 2026-12-12T12:32:27Z rc 0

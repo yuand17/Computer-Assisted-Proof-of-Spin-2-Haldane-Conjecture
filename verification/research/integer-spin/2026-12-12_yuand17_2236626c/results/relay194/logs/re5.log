@@ -1,0 +1,26 @@
+start 2026-12-12T12:47:23Z pid 3428964 cwd ROUND host 194 limit 21000
+python -B -u replay/intdot.py relay --low 5 --high 6 --resume --tag records --seconds 20400
+intdot.py 2073f5dcbbd89593121199f02cb5f268757f901ea21952efe276dcc608a04db9
+intdot.cpp f24ddb3083eb63414b58c192d95c387270d7a6d077d1076c1229e3c8d9574260
+intdot.so adb4c5e33ea6c08e9b724c27094a5783847f1910de5124df058fcd8b3723f2da
+Five-point exact kernel, signed floors, norm and ball tests passed.
+0.35 pid 3429008 args ['replay/intdot.py', '--low', '5', '--high', '6', '--resume', '--tag', 'records', '--seconds', '20400'] free 968644575232 peak_KiB 85932
+1.07 building (5, -1) n r h 6467 22 14 peak_KiB 103556
+40.79 compression (5, -1) [38326929807, 38357238847] gram 20013 res 22720 peak_KiB 1675960
+185.56 insertions (5, -1) V W H errors / S 216209786 367130204 3002796 peak_KiB 2788968
+185.56 saved (5, -1) f2a237013b23f24cf3c6b7a2be1f0bbd7cc8d11bab1c4c344e5649f58939fdba peak_KiB 2788968
+185.57 building (5, 1) n r h 6390 20 11 peak_KiB 2788968
+207.68 compression (5, 1) [37869804460, 37888219440] gram 24052 res 24107 peak_KiB 3872212
+280.34 insertions (5, 1) V W H errors / S 176773561 297671253 2623523 peak_KiB 3872212
+280.35 saved (5, 1) 73975f59f3636d0777bf4826787133c64dfb69ebfb935ee7009cbe104773e7e4 peak_KiB 3872212
+280.4 building (6, -1) n r h 5158 4 2 peak_KiB 3872212
+292.65 compression (6, -1) [30431745386, 30410363973] gram 8877 res 11223 peak_KiB 3872212
+326.94 insertions (6, -1) V W H errors / S 31664916 53711805 1079902 peak_KiB 3872212
+326.94 saved (6, -1) a5bfdb6881f9ffd3b9ca8738adb72106ba25ccc740bb3346d6c64a388f3d15a6 peak_KiB 3872212
+326.94 building (6, 1) n r h 5235 5 2 peak_KiB 3872212
+338.63 compression (6, 1) [30918896955, 30858203370] gram 12560 res 13186 peak_KiB 3872212
+372.18 insertions (6, 1) V W H errors / S 45303903 79574249 1331043 peak_KiB 3872212
+372.18 saved (6, 1) 40a86e8f2b81bc0530167802afe9c93e42fa48dd60b0008390d6f77724a4e6ef peak_KiB 3872212
+372.18 sectors 4 output ROUND/workers/relay2/records peak_KiB 3872212
+elapsed_s 373.25 cpuuser 360.50 cpusys 11.35 peak_kib 3872212
+end 2026-12-12T12:53:37Z rc 0

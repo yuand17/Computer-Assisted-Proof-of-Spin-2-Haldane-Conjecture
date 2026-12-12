@@ -1,0 +1,80 @@
+start 2026-12-12T12:47:23Z pid 3428970 cwd ROUND host 194 limit 21000
+python -B -u replay/intdot.py relay --low 7 --high 18 --resume --tag records --seconds 20400
+intdot.py 2073f5dcbbd89593121199f02cb5f268757f901ea21952efe276dcc608a04db9
+intdot.cpp f24ddb3083eb63414b58c192d95c387270d7a6d077d1076c1229e3c8d9574260
+intdot.so adb4c5e33ea6c08e9b724c27094a5783847f1910de5124df058fcd8b3723f2da
+Five-point exact kernel, signed floors, norm and ball tests passed.
+0.37 pid 3429006 args ['replay/intdot.py', '--low', '7', '--high', '18', '--resume', '--tag', 'records', '--seconds', '20400'] free 968639930368 peak_KiB 85264
+1.11 building (7, -1) n r h 3901 1 1 peak_KiB 99008
+14.04 compression (7, -1) [22783227822, 22750251792] gram 4238 res 5711 peak_KiB 725028
+77.94 insertions (7, -1) V W H errors / S 8253062 15078978 559375 peak_KiB 1379120
+77.94 saved (7, -1) 44949e780f62062304d841aec67a11a842782f541d0ec1d25343c6630cf88e97 peak_KiB 1379120
+77.94 building (7, 1) n r h 3851 0 0 peak_KiB 1379120
+82.89 compression (7, 1) [21295025958, 21318768351] gram 0 res 0 peak_KiB 1756320
+82.89 saved (7, 1) fcf6fa6dfbdcf03313744b6568b1b727a2b183398e3d4a600e8d9aaa94afcf5f peak_KiB 1756320
+82.92 building (8, -1) n r h 2661 0 0 peak_KiB 1756320
+84.84 compression (8, -1) [14925749640, 14928557942] gram 0 res 0 peak_KiB 1756320
+84.84 saved (8, -1) 91cf07c2585bfd0dcd2671fcfb1a053f084cbe4c543e2c8e2f8baf9197dd9963 peak_KiB 1756320
+84.84 building (8, 1) n r h 2711 0 0 peak_KiB 1756320
+86.85 compression (8, 1) [15166425251, 15141031182] gram 0 res 0 peak_KiB 1756320
+86.85 saved (8, 1) c5edf724d6dd10a6d2c913b72b34ea25750e4e5626a3eb9aff824a152e40f3f4 peak_KiB 1756320
+86.88 building (9, -1) n r h 1748 0 0 peak_KiB 1756320
+87.49 compression (9, -1) [10033093405, 10038139331] gram 0 res 0 peak_KiB 1756320
+87.49 saved (9, -1) 85567c1f8b47ed96407b2922b9eebaaf227e3603461daa8688c3069db783b61a peak_KiB 1756320
+87.49 building (9, 1) n r h 1719 0 0 peak_KiB 1756320
+89.13 compression (9, 1) [9911480944, 9918374277] gram 0 res 0 peak_KiB 1756320
+89.13 saved (9, 1) 55ae164451ffd042a65060b51a81efb90145eb149aa1784ad18b8120892841cb peak_KiB 1756320
+89.15 building (10, -1) n r h 1025 0 0 peak_KiB 1756320
+89.82 compression (10, -1) [6254293376, 6257307053] gram 0 res 0 peak_KiB 1756320
+89.83 saved (10, -1) f3248a5517415d3a8f8cbf4a91279db94943618fa510c056231efe690fe22647 peak_KiB 1756320
+89.83 building (10, 1) n r h 1054 0 0 peak_KiB 1756320
+90.36 compression (10, 1) [6368289397, 6368818316] gram 0 res 0 peak_KiB 1756320
+90.36 saved (10, 1) 73025edeb51b6d298ee088e192056039a7cd42398b75661c31ee6af1fc1936f2 peak_KiB 1756320
+90.37 building (11, -1) n r h 588 0 0 peak_KiB 1756320
+90.65 compression (11, -1) [3846711964, 3851425252] gram 0 res 0 peak_KiB 1756320
+90.65 saved (11, -1) fc9db4fd157aec8a4dd91d3ab73204a9cdcd7e578e4ed3b9f73f29d38f2a335a peak_KiB 1756320
+90.65 building (11, 1) n r h 573 0 0 peak_KiB 1756320
+90.8 compression (11, 1) [3792754726, 3783245525] gram 0 res 0 peak_KiB 1756320
+90.8 saved (11, 1) 62ed25f764961db8d4ff84ec76b10ec7b390dd3394839dc8ffd77a24a8e08a59 peak_KiB 1756320
+90.8 building (12, -1) n r h 293 0 0 peak_KiB 1756320
+90.91 compression (12, -1) [2193327373, 2200226472] gram 0 res 0 peak_KiB 1756320
+90.91 saved (12, -1) d46f4eea94512cb9c85c0c707d43362d15370eced3032750469992150741ea18 peak_KiB 1756320
+90.91 building (12, 1) n r h 308 0 0 peak_KiB 1756320
+90.97 compression (12, 1) [2259268742, 2253009646] gram 0 res 0 peak_KiB 1756320
+90.97 saved (12, 1) c473175a58fa3d6c295a73d7abccd812bbbabd91b401a77502992c3c6076f8eb peak_KiB 1756320
+90.97 building (13, -1) n r h 147 0 0 peak_KiB 1756320
+91.03 compression (13, -1) [1167176926, 1172725651] gram 0 res 0 peak_KiB 1756320
+91.03 saved (13, -1) 95d90a640aca01d8cdf40f50da8d2b7ce72e9ba161cd3bf9c14a9641779d25e1 peak_KiB 1756320
+91.03 building (13, 1) n r h 140 0 0 peak_KiB 1756320
+91.05 compression (13, 1) [1142043200, 1130300710] gram 0 res 0 peak_KiB 1756320
+91.05 saved (13, 1) 604619a60901170a8581f826587032b945b72fa03a06d1dff1454d7544a06f05 peak_KiB 1756320
+91.05 building (14, -1) n r h 59 0 0 peak_KiB 1756320
+91.08 compression (14, -1) [494734525, 492954545] gram 0 res 0 peak_KiB 1756320
+91.08 saved (14, -1) 801c0c9e0f800741393555d7f30401ffffe3c630eeaa75261392545ee6b6d392 peak_KiB 1756320
+91.08 building (14, 1) n r h 66 0 0 peak_KiB 1756320
+91.09 compression (14, 1) [556347897, 540487355] gram 0 res 0 peak_KiB 1756320
+91.09 saved (14, 1) e60fde10dd66df71f8ee6d316e63799a883b6efe5f19647ba5d7f786d1ecef19 peak_KiB 1756320
+91.09 building (15, -1) n r h 26 0 0 peak_KiB 1756320
+91.1 compression (15, -1) [222497369, 227233075] gram 0 res 0 peak_KiB 1756320
+91.1 saved (15, -1) 5c0ef89a2f17b0cfb9980aa036480c61c27fbb7efd9d871323af3d87a2dbd838 peak_KiB 1756320
+91.11 building (15, 1) n r h 23 0 0 peak_KiB 1756320
+91.11 compression (15, 1) [199598710, 202210111] gram 0 res 0 peak_KiB 1756320
+91.11 saved (15, 1) 67c749815b7438cb2193dd2be812280e7f7d329ef8d92a067a5cfa7c92bf8b4b peak_KiB 1756320
+91.11 building (16, -1) n r h 7 0 0 peak_KiB 1756320
+91.11 compression (16, -1) [61697973, 72868658] gram 0 res 0 peak_KiB 1756320
+91.11 saved (16, -1) 95f90d93cb9deef73ff08eefeff04dd39939c627d0e621e6153e40dd1a4f02c8 peak_KiB 1756320
+91.11 building (16, 1) n r h 10 0 0 peak_KiB 1756320
+91.12 compression (16, 1) [86966479, 95728631] gram 0 res 0 peak_KiB 1756320
+91.12 saved (16, 1) 7b7c4a0580dc020e1723d2f86b3eb460c77db7153e4e0b9b3baafa953a688ffd peak_KiB 1756320
+91.12 building (17, -1) n r h 3 0 0 peak_KiB 1756320
+91.12 compression (17, -1) [40162148, 29183784] gram 0 res 0 peak_KiB 1756320
+91.12 saved (17, -1) 50a97b8d79b0343f4c9bfe82bde1a03ae670a1f854103f5194003bfd98958c5a peak_KiB 1756320
+91.12 building (17, 1) n r h 2 0 0 peak_KiB 1756320
+91.12 compression (17, 1) [18535364, 16781637] gram 0 res 0 peak_KiB 1756320
+91.12 saved (17, 1) 80e012851efff6e969189bb190ac97aef70c564036061377106424125ec6bb1d peak_KiB 1756320
+91.12 building (18, 1) n r h 1 0 0 peak_KiB 1756320
+91.12 compression (18, 1) [26171301, 20328698] gram 0 res 0 peak_KiB 1756320
+91.12 saved (18, 1) d1dd226d8a255aa0bd57aae7710dfe33efa6bb822d4f24884d920d4770f95a35 peak_KiB 1756320
+91.12 sectors 23 output ROUND/workers/relay2/records peak_KiB 1756320
+elapsed_s 92.04 cpuuser 87.53 cpusys 3.16 peak_kib 1756320
+end 2026-12-12T12:48:55Z rc 0
