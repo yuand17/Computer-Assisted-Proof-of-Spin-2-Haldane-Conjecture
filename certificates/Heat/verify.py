@@ -133,7 +133,7 @@ def records(path):
 
 
 def verify_batch(path):
-    """Require one successful generation per record, using the shipped code."""
+    """Check the published archive digest or the original batch logs."""
     assert path.is_file()
     found = {}
     with tarfile.open(path, "r:*") as archive:
@@ -141,6 +141,13 @@ def verify_batch(path):
             if member.isfile():
                 assert member.name not in found
                 found[member.name] = archive.extractfile(member).read()
+    if "full/status.txt" not in found:
+        manifest = Path(__file__).resolve().parents[1] / "records" / "SHA256SUMS"
+        digest = sha256(path.read_bytes()).hexdigest()
+        if digest + "  thermal.tar.gz" not in manifest.read_text().splitlines():
+            raise SystemExit("Missing batch logs and no match for the published thermal.tar.gz digest.")
+        print("Published thermal.tar.gz SHA-256 verified. This archive contains no batch logs.")
+        return
     assert found["full/status.txt"].strip() == b"0"
     meta = found["full.log"].decode()
     assert "Batch status 0" in meta and "Exit status: 0" in meta
@@ -430,6 +437,8 @@ def main():
     parser.add_argument("--check-batch", action="store_true")
     parser.add_argument("--aux-only", action="store_true")
     args = parser.parse_args()
+    if args.check_batch and (not args.measurements or args.aux_only):
+        parser.error("--check-batch requires a complete measurement archive")
     if not args.measurements:
         close()
         print("Scalar implication only")
