@@ -25,6 +25,10 @@ for flag in "$@"; do
     *) echo 'Usage: bash verify.sh [--cache] [--fresh]' >&2; exit 2 ;;
   esac
 done
+if ! theorems=$(awk '$1 == "#print" && $2 == "axioms" {print $3}' Check.lean) || [[ -z $theorems ]]; then
+  echo 'Failed to list axiom checks from Check.lean.' >&2
+  exit 1
+fi
 if [[ $cache == yes ]]; then
   modules=()
   while IFS= read -r module; do
@@ -47,7 +51,7 @@ while IFS= read -r theorem; do
     echo "Unexpected axiom report for $theorem" >&2
     exit 1
   fi
-done < <(awk '$1 == "#print" && $2 == "axioms" {print $3}' Check.lean)
+done <<< "$theorems"
 echo 'Build, concrete statements and axiom checks passed.'
 if [[ $fresh == yes ]]; then
   lake env leanchecker --fresh -v SpinTwoRing
