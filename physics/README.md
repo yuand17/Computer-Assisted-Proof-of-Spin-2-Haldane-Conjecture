@@ -22,7 +22,7 @@ The numerical proof uses a six-site thermal calculation, a positive vector on te
 Set $K=4.761248216$ exactly and define
 
 $$
-G_N=h_N+NK I,\qquad x_N=E_N+NK,\qquad a_N=-x_N,\qquad F_N(t)=\operatorname{Tr}\exp(-tG_N).
+G_N=h_N+NK I,\qquad x_N=E_N+NK,\qquad a_N=-x_N,\qquad F_N(t)=\mathrm{Tr}\exp(-tG_N).
 $$
 
 All terminating decimal thresholds in the mathematics are rational. Numerical cutoffs used in the transfer computation are the exact binary64 values passed to the tests. The logic of the computation is as follows.
@@ -77,27 +77,27 @@ $$
 
 Their Hessians have eigenvalues $(2+2c,-2c,-2,0)$ and $(2,0,-1,-1)$ respectively. A nonzero homogeneous quadratic with real nonnegative coefficients is stable exactly when its Hessian has just one positive direction. Indeed a zero with imaginary part $s>0$ requires a real part orthogonal to $s$ in this form with the same positive squared length. Repeated cycles of the three adjacent permutation averages converge to each site's symmetric projection, since on its orthogonal complement equality in the norm contraction would require a common fixed vector. The sum of sixteen strand exchanges restricts to the physical bond and commutes with site permutations. The finite product formula with the site projections at both ends therefore gives stable symbols and nonnegative entries for the embedded signed heat kernel and individual bond gates.
 
-The following comparison will be used twice. Let $T$ be real symmetric positive definite and block diagonal in occupation. Use a real embedding $W$. Suppose $D_r=WT^rW^*$ has nonnegative entries and stable symbol for every positive integer $r$, with $W$ injective and occupation preserving. In an interior block $k$, suppose the image of a top eigenvector is strictly positive on the $k$-sets. Write $\lambda_k,\lambda_{k,2}$ for the two largest eigenvalues counting multiplicity when the block has dimension at least two. Then
+The following comparison will be used twice. Let $T$ be real symmetric positive definite and block diagonal in occupation. Use a real embedding $W$. Suppose $D_r=WT^rW^{\ast}$ has nonnegative entries and stable symbol for every positive integer $r$, with $W$ injective and occupation preserving. In an interior block $k$, suppose the image of a top eigenvector is strictly positive on the $k$-sets. Write $\lambda_k,\lambda_{k,2}$ for the two largest eigenvalues counting multiplicity when the block has dimension at least two. Then
 
 $$
 \lambda_{k,2}\le\sqrt{\lambda_{k-1}\lambda_{k+1}}.
 $$
 
-For neighboring $k$-sets $S=I\cup\{i\},S'=I\cup\{j\}$ write $U=S\cup S'$, $d_X=D_r(X,X)$ and $c=D_r(S,S')$. Extract $x^I y^{U^c}$, setting unused variables other than $x_i,x_j,y_i,y_j$ to zero. The quadratic is
+For neighboring $k$-sets $S=I\cup\lbrace i\rbrace ,S'=I\cup\lbrace j\rbrace$ write $U=S\cup S'$, $d_X=D_r(X,X)$ and $c=D_r(S,S')$. Extract $x^I y^{U^c}$, setting unused variables other than $x_i,x_j,y_i,y_j$ to zero. The quadratic is
 
 $$
 d_U x_i x_j+d_I y_i y_j+d_S x_i y_j+d_{S'}x_j y_i+c(x_i y_i+x_j y_j).
 $$
 
 If the extracted quadratic vanishes then all of its coefficients vanish and the following bound is immediate. Otherwise, with $a=d_Id_U$, $b=d_Sd_{S'}$, $e=c^2$, its Hessian determinant is $(a-b-e)^2-4be\le0$. Thus $0\le b-e\le2\sqrt{ab}$ using Gram positivity. For orthonormal eigenvectors $\chi_1,\chi_2$ of the first two eigenvalues, take $u_i=W\chi_i$ with $u_1>0$. Injectivity implies that $u_2/u_1$ cannot be constant. Some neighboring pair sees different ratios since single exchanges connect all $k$-sets. Its minor is at least $\eta(\lambda_k\lambda_{k,2})^r$ for some fixed $\eta>0$ by Cauchy–Binet. Indeed one summand in the Gram minor is
-$\eta(\lambda_k\lambda_{k,2})^r$ with $\eta=|u_1(S)u_2(S')-u_2(S)u_1(S')|^2>0$, and the other summands are nonnegative. The upper estimate follows from $\sqrt b-\sqrt e\le\sqrt a$. Since $d_X\le\|W\|^2\lambda_{|X|}^r$, the comparison is
+$\eta(\lambda_k\lambda_{k,2})^r$ with $\eta=|u_1(S)u_2(S')-u_2(S)u_1(S')|^2>0$, and the other summands are nonnegative. The upper estimate follows from $\sqrt b-\sqrt e\le\sqrt a$. Since $d_X\le\Vert W\Vert ^2\lambda_{|X|}^r$, the comparison is
 
 $$
  \eta(\lambda_k\lambda_{k,2})^r
- \le 2\|W\|^4 \lambda_k^r(\lambda_{k-1}\lambda_{k+1})^{r/2}.
+ \le 2\Vert W\Vert ^4 \lambda_k^r(\lambda_{k-1}\lambda_{k+1})^{r/2}.
 $$
 
-Cancel $\lambda_k^r$ and take $r$th roots at fixed size.
+Cancel $\lambda_k^r$ and take $r$-th roots at fixed size.
 
 ### The physical gap
 
@@ -115,25 +115,25 @@ $$
 h_N+\sum_i[-b_i(S_i^z+S_{i+1}^z)+b_i^2 I/2].
 $$
 
-A minimum exists by coercivity. Choose one with the fewest nonzero fields. Cut through any nonzero field and the opposite bond, and choose the reflected time-reversed basis on the right. If $C$ is the coefficient matrix of a normalized ground vector, then $\|C\|_F=1$. A right spin is represented by $-\overline L$ in the chosen basis, so its action on coefficients is right multiplication by $-L$. Since each endpoint has Casimir 6, each cut energy plus 6 is half the sum of $\|LC-CL-bC\|_F^2$ over the three left endpoint spin components $L$, with $b$ zero except for $z$. Write $P=\sqrt{CC^*}$, $Q=\sqrt{C^*C}$. This square dominates the mean of $\|LP-PL\|_F^2$ and $\|LQ-QL\|_F^2$. For $C=U\operatorname{diag}(s_i)V^*$, $A=U^*LU$, $B=V^*LV$, the difference is
+A minimum exists by coercivity. Choose one with the fewest nonzero fields. Cut through any nonzero field and the opposite bond, and choose the reflected time-reversed basis on the right. If $C$ is the coefficient matrix of a normalized ground vector, then $\Vert C\Vert_F=1$. A right spin is represented by $-\overline L$ in the chosen basis, so its action on coefficients is right multiplication by $-L$. Since each endpoint has Casimir 6, each cut energy plus 6 is half the sum of $\Vert LC-CL-bC\Vert_F^2$ over the three left endpoint spin components $L$, with $b$ zero except for $z$. Write $P=\sqrt{CC^{\ast}}$, $Q=\sqrt{C^{\ast}C}$. This square dominates the mean of $\Vert LP-PL\Vert_F^2$ and $\Vert LQ-QL\Vert_F^2$. For $C=U\mathrm{diag}(s_i)V^{\ast}$, $A=U^{\ast}LU$, $B=V^{\ast}LV$, the difference is
 
 $$
 \sum_i s_i^2|A_{ii}-B_{ii}-b|^2+
- 2\sum_{i<j}s_i s_j|A_{ij}-B_{ij}|^2\ge0.
+ 2\sum_{i\lt j}s_i s_j|A_{ij}-B_{ij}|^2\ge0.
 $$
 
 Reflecting each half separately, negating copied interior fields and zeroing both cut fields, the trials $P,Q$ preserve the mean sum of the interior energies by their marginals. Both reflected configurations must minimize the energy. If the interiors had $l,r$ nonzero fields, the new counts are $2l,2r$. Their mean $l+r$ is strictly less than the old count, a contradiction. Hence zero fields minimize. For constant $b_i=b$, the comparison on magnetization $m$ reads $\epsilon_0\le\epsilon_m-2bm+Nb^2/2$. Set $b=2m/N$ to get $\epsilon_m-\epsilon_0\ge 2m^2/N$. Together with the ordering this gives $\delta_N\ge2/N$.
 
 ### Spatial spectrum and multiplicities
 
-At fixed $t>0$ put $L_\alpha=iS^\alpha$. In a basis fixed by spin-two time reversal these are real. On each bond take histories of ordered times in $(0,t)$ and Cartesian labels, with simplex Lebesgue measure, counting measure on labels, and a unit atom at the empty history. The spatial kernel at histories $u,v$ is $e^{-tK}$ times the trace of the merged chronological word of $L_\alpha$. It is real symmetric and Hilbert–Schmidt, by the bound $5\cdot2^{|u|+|v|}$ before the shift and the factorial simplex volumes. In fact $\|L\|_{\rm HS}^2\le25e^{-2tK}(\sum_{k\ge0}(12t)^k/k!)^2<\infty$. The history rotation $U_\theta$ rotates all colors about $z$. Expanding the heat exponential and interleaving histories gives the partition function twisted on one seam,
+At fixed $t>0$ put $L_\alpha=iS^\alpha$. In a basis fixed by spin-two time reversal these are real. On each bond take histories of ordered times in $(0,t)$ and Cartesian labels, with simplex Lebesgue measure, counting measure on labels, and a unit atom at the empty history. The spatial kernel at histories $u,v$ is $e^{-tK}$ times the trace of the merged chronological word of $L_\alpha$. It is real symmetric and Hilbert–Schmidt, by the bound $5\cdot2^{|u|+|v|}$ before the shift and the factorial simplex volumes. In fact $\Vert L\Vert_{\rm HS}^2\le25e^{-2tK}(\sum_{k\ge0}(12t)^k/k!)^2<\infty$. The history rotation $U_\theta$ rotates all colors about $z$. Expanding the heat exponential and interleaving histories gives the partition function twisted on one seam,
 
 $$
- F_N(t,\theta)=\operatorname{Tr}(L^N U_\theta),\qquad
+ F_N(t,\theta)=\mathrm{Tr}(L^N U_\theta),\qquad
  F_N(t)=\sum_j\rho_j(t)^N ,
 $$
 
-with $L$ this kernel and $\rho_j$ its eigenvalue moduli. A matched pair of events gives the negative exchange. Rotating one end of a seam gives phases $e^{\pm i\theta}$ on its hops. Absolute summability follows from $5^N e^{12Nt}$ before shifting. The kernel commutes with the rotations, and its nonzero eigenspaces are finite-dimensional sums of integer-spin representations. Denote the ordered moduli in axial weight $w$ by $r_{w,j}$, appending zeros. The Fourier coefficient at $w$ is their $N$th power sum. This follows first for histories of bounded length by Fubini. One can then remove the cutoff using Hilbert–Schmidt convergence for the kernel and the absolute bound on the ordered series.
+with $L$ this kernel and $\rho_j$ its eigenvalue moduli. A matched pair of events gives the negative exchange. Rotating one end of a seam gives phases $e^{\pm i\theta}$ on its hops. Absolute summability follows from $5^N e^{12Nt}$ before shifting. The kernel commutes with the rotations, and its nonzero eigenspaces are finite-dimensional sums of integer-spin representations. Denote the ordered moduli in axial weight $w$ by $r_{w,j}$, appending zeros. The Fourier coefficient at $w$ is their $N$-th power sum. This follows first for histories of bounded length by Fubini. One can then remove the cutoff using Hilbert–Schmidt convergence for the kernel and the absolute bound on the ordered series.
 
 For the second modulus use the checkerboard product at depth $p$ with $2p$ alternating layers. For the signed two-site gate $G$ at time $t/p$ without shift, turn the indices as
 
@@ -146,18 +146,18 @@ It is strictly positive entrywise within each allowed charge block. Conjugating 
 Write $A,B$ for the two products of these turned gates on temporal pairs $(j,j-1)$ of even and odd $j$ modulo $2p$. At spatial position $i$ and time layer $j$ use the digit after the layer for even $i+j$ and its complement otherwise, activating bond $(i,i+1)$ for even $i+j$. This is exactly the regrouping above. On the seam each $a'-a$ is the sum of the two corresponding digits minus four, counting each time index once. If $M$ is the sum of all $2p$ turned digits minus $4p$, the checkerboard trace at length $2m$ is
 
 $$
-\operatorname{Tr}(T_p^m e^{i\theta M}),\qquad T_p=e^{-2tK} A^{1/2}BA^{1/2}.
+\mathrm{Tr}(T_p^m e^{i\theta M}),\qquad T_p=e^{-2tK} A^{1/2}BA^{1/2}.
 $$
 
-Within a sector $AB$ admits diagonal stays and unit transfers along every adjacent pair, hence is primitive. With $V$ the site embedding use $W=VA^{1/2}$. The top eigenvector has positive image by similarity to $AB$. The symbol for $WT_p^rW^*$ is stable since up to a scalar the matrix is $V(AB)^r A V^*$. Thus the minor bound applies without requiring a stability assertion for $A^{1/2}$. With $\lambda_{p,w,j}$ the eigenvalues of $T_p$ in sector $M=w$ in decreasing order, it gives
+Within a sector $AB$ admits diagonal stays and unit transfers along every adjacent pair, hence is primitive. With $V$ the site embedding use $W=VA^{1/2}$. The top eigenvector has positive image by similarity to $AB$. The symbol for $WT_p^rW^{\ast}$ is stable since up to a scalar the matrix is $V(AB)^r A V^{\ast}$. Thus the minor bound applies without requiring a stability assertion for $A^{1/2}$. With $\lambda_{p,w,j}$ the eigenvalues of $T_p$ in sector $M=w$ in decreasing order, it gives
 
 $$
  \lambda_{p,0,2}\le\sqrt{\lambda_{p,-1,1}\lambda_{p,1,1}}.
 $$
 
-For each fixed $m\ge2$ the finite product formula converges uniformly in real twist by unitary conjugation of the seam gate and the order-$p^{-2}$ one-step error. Thus in sector $w$ the $m$th power sums of the eigenvalues $\lambda_{p,w,j}$ converge to those of $r_{w,j}^2$. The measures $\sum_j\lambda_{p,w,j}^2\,\delta_{\lambda_{p,w,j}}$ have uniformly bounded mass and common compact support by the second power sums. Polynomial approximation gives weak convergence. Integrating $x^{-2}\mathbf1_{x>c}$ for $c>0$ outside the limiting list counts entries and preserves multiplicities in the limit. Taking thresholds on either side of each value, then down to zero, gives convergence of ranked entries. Consequently $r_{0,2}\le r_{1,1}=r_{-1,1}$.
+For each fixed $m\ge2$ the finite product formula converges uniformly in real twist by unitary conjugation of the seam gate and the one-step error of order $p^{-2}$. Thus in sector $w$ the $m$-th power sums of the eigenvalues $\lambda_{p,w,j}$ converge to those of $r_{w,j}^2$. The measures $\sum_j\lambda_{p,w,j}^2\ \delta_{\lambda_{p,w,j}}$ have uniformly bounded mass and common compact support by the second power sums. Polynomial approximation gives weak convergence. Integrating $x^{-2}\mathbf1_{x>c}$ for $c>0$ outside the limiting list counts entries and preserves multiplicities in the limit. Taking thresholds on either side of each value, then down to zero, gives convergence of ranked entries. Consequently $r_{0,2}\le r_{1,1}=r_{-1,1}$.
 
-The imaginary-twist estimate proved below at $23/4$ works at any fixed $t>0$ by taking $u>0$ small enough that $t\sqrt{22}(\cosh u-1)<u$. Taking even $N$th roots in the weight-one comparison gives $r_{1,1}<r_{0,1}$. Weight one occurs since a single occupation can hop once around the ring, contributing positively in the exponential series of the signed nonnegative Laurent matrix $4NI-h_N$. Hence the leading modulus is simple. The second occurs in a positive-spin multiplet, including weights $0,\pm1$. For every even $m\ge n$ the spatial sum implies $F_m(t)\le F_n(t)^{m/n}$ by comparing sequence norms. Taking $-t^{-1}\log$ and then $t\to\infty$ gives $E_m/m\ge E_n/n$.
+The imaginary-twist estimate proved below at $23/4$ works at any fixed $t>0$ by taking $u>0$ small enough that $t\sqrt{22}(\cosh u-1)<u$. Taking even $N$-th roots in the weight-one comparison gives $r_{1,1}<r_{0,1}$. Weight one occurs since a single occupation can hop once around the ring, contributing positively in the exponential series of the signed nonnegative Laurent matrix $4NI-h_N$. Hence the leading modulus is simple. The second occurs in a positive-spin multiplet, including weights $0,\pm1$. For every even $m\ge n$ the spatial sum implies $F_m(t)\le F_n(t)^{m/n}$ by comparing sequence norms. Taking $-t^{-1}\log$ and then $t\to\infty$ gives $E_m/m\ge E_n/n$.
 
 ## 2. Ground energies from periodic trial states
 
@@ -212,14 +212,14 @@ $$
 The letters $A_a$ ($0\le a\le4$) have multiplicity block from magnetic $q'$ of $V_j$ to $r=q'+a-2$ of $V_i$ equal to
 
 $$
- b_{ij}\, P_{ij}(a,j+q')
+ b_{ij}\  P_{ij}(a,j+q')
  \sqrt{\frac{\binom4a\binom{2j}{j+q'}}{(2i+1)c_{ij}\binom{2i}{i+r}}}.
 $$
 
-Other entries vanish. The squared normalization $c_{ij}$ comes from the lowest output row and applies to each row by rotation invariance. The adjoint identity $A_a^*=(-1)^a A_{4-a}$ follows from the transposed blocks and is also tested using signed squares. For a word $v$, write $A_v$ for the product in order. Set $\psi(v)=\operatorname{Tr}A_v$ with no physical normalization factor. For a local operator $O$ put
+Other entries vanish. The squared normalization $c_{ij}$ comes from the lowest output row and applies to each row by rotation invariance. The adjoint identity $A_a^{\ast}=(-1)^a A_{4-a}$ follows from the transposed blocks and is also tested using signed squares. For a word $v$, write $A_v$ for the product in order. Set $\psi(v)=\mathrm{Tr}A_v$ with no physical normalization factor. For a local operator $O$ put
 
 $$
- \Phi_O(X)=\sum_{u,v} O_{vu} A_u X A_v^*,\qquad T=\Phi_I
+ \Phi_O(X)=\sum_{u,v} O_{vu} A_u X A_v^{\ast},\qquad T=\Phi_I
 $$
 
 where $T$ uses one site. This $T$ acts on trial matrices and is separate from the physical or history transfers of Section 1. It is completely positive and self-adjoint. For $h=\mathbf S_1\cdot\mathbf S_2$ and $Y_{ij}=\mathbf S_i\cdot\mathbf S_j+K I$, define insertions
@@ -233,9 +233,9 @@ Vectorizing and closing both virtual lines gives the following exact trace formu
 
 $$
 \begin{aligned}
- Z&=\operatorname{Tr}T^N,\qquad Y=N\operatorname{Tr}(BT^{N-2}),\\
- U/N&=\operatorname{Tr}(VT^{N-2}+WT^{N-3})
-       +\sum_{j=0}^k\operatorname{Tr}(BT^jBT^{k-j}).
+ Z&=\mathrm{Tr}T^N,\qquad Y=N\mathrm{Tr}(BT^{N-2}),\\
+ U/N&=\mathrm{Tr}(VT^{N-2}+WT^{N-3})
+       +\sum_{j=0}^k\mathrm{Tr}(BT^jBT^{k-j}).
 \end{aligned}
 $$
 
@@ -273,17 +273,17 @@ $$
  \Phi_{h^2}=\tfrac12\sum_\alpha [D_\alpha,[D_\alpha,H]]-6H .
 $$
 
-For the latter use $\mathbf S_{\rm tot}^2=12+2h$ on two spins. Writing $J'_\alpha=\mathcal L_\alpha+\mathcal R_\alpha$, we have $D_\alpha=\mathcal L_\alpha-J'_\alpha/2$. For a scalar $X$, the identities $[J'_\alpha,X]=[J'_\alpha,\mathcal L_\alpha]=0$ also give $[J'_\alpha,[\mathcal L_\alpha,X]]=0$, so the replacement by $\mathcal L_\alpha$ is valid twice. Also $[D_\alpha,F_\gamma]$ is the average of the two orders of the corresponding $\mathcal L$ commutators, by the Jacobi identity and invariance of $T$. Hence the unshifted overlap insertion is $2\sum_{\alpha,\gamma} F_\alpha [D_\alpha,F_\gamma] F_\gamma$. For an arbitrary real column $x$ put $y_\alpha=D_\alpha x$, $z_\alpha=D_\alpha Tx-Ty_\alpha$, $d=\sum_\alpha D_\alpha z_\alpha$. Moving $F_\alpha^*=-F_\alpha$ to the other side gives the formulas in `insert`,
+For the latter use $\mathbf S_{\rm tot}^2=12+2h$ on two spins. Writing $J_\alpha'=\mathcal L_\alpha+\mathcal R_\alpha$, we have $D_\alpha=\mathcal L_\alpha-J_\alpha'/2$. For a scalar $X$, the identities $[J_\alpha',X]=[J_\alpha',\mathcal L_\alpha]=0$ also give $[J_\alpha',[\mathcal L_\alpha,X]]=0$, so the replacement by $\mathcal L_\alpha$ is valid twice. Also $[D_\alpha,F_\gamma]$ is the average of the two orders of the corresponding $\mathcal L$ commutators, by the Jacobi identity and invariance of $T$. Hence the unshifted overlap insertion is $2\sum_{\alpha,\gamma} F_\alpha [D_\alpha,F_\gamma] F_\gamma$. For an arbitrary real column $x$ put $y_\alpha=D_\alpha x$, $z_\alpha=D_\alpha Tx-Ty_\alpha$, $d=\sum_\alpha D_\alpha z_\alpha$. Moving $F_\alpha^{\ast}=-F_\alpha$ to the other side gives the formulas in `insert`,
 
 $$
 \begin{aligned}
  Hx&=\sum_\alpha D_\alpha Tz_\alpha-Td,\qquad Bx=Hx+KT^2x,\\
  \langle V\rangle_x
- &=\langle (C-6)x,Hx\rangle+\sum_{\alpha,\gamma}\|F_\gamma y_\alpha\|^2
-     +2K\langle x,Hx\rangle+K^2\|Tx\|^2,\\
+ &=\langle (C-6)x,Hx\rangle+\sum_{\alpha,\gamma}\Vert F_\gamma y_\alpha\Vert ^2
+     +2K\langle x,Hx\rangle+K^2\Vert Tx\Vert ^2,\\
  \langle W\rangle_x
  &=-2\langle d,Hx\rangle
-    -2\operatorname{Re}\sum_{\alpha,\gamma}\langle D_\gamma z_\alpha,F_\alpha z_\gamma\rangle
+    -2\mathrm{Re}\sum_{\alpha,\gamma}\langle D_\gamma z_\alpha,F_\alpha z_\gamma\rangle
     +4K\langle Tx,Hx\rangle+2K^2\langle Tx,T^2x\rangle .
 \end{aligned}
 $$
@@ -334,19 +334,19 @@ $$
 
 as self-adjoint operators on Hilbert–Schmidt space. Indeed $\mathcal D^{-1}T$ preserves positive order and sends $I$ to at most $I$, hence contracts Hermitian matrices in operator norm by testing $-I\le X\le I$. It is similar to the self-adjoint $\mathcal D^{-1/2}T\mathcal D^{-1/2}$. Its real eigenvalues have Hermitian eigenmatrices by taking a nonzero Hermitian or skew-Hermitian part. This proves the asserted bounds by conjugation. The diagonal of $\mathcal D$ on maps between copies $i,j$ is $\sqrt{g_i g_j}$, invariant under exchange. We can round it further upward.
 
-Fix a parity and angular block and a sign. Put all indices with diagonal bounds above $p$ first and write the signed transfer in blocks $A,B,B^*,C$ in row order, using local names in this paragraph. Negating the off-diagonal $B$ alone is an orthogonal conjugation. Let $D$ be the diagonal bound on the remaining coordinates, $H=qI-D>0$ and $E=D-C\succeq0$. By completing the square, the number of signed eigenvalues above $q$ is the number of negative eigenvalues of $S=qI-A-B(H+E)^{-1}B^*$. A first lower bound is $M=qI-A-BH^{-1}B^*$. For arbitrary rectangular matrices $V,L$ of compatible sizes, put
+Fix a parity and angular block and a sign. Put all indices with diagonal bounds above $p$ first and write the signed transfer in blocks $A,B,B^{\ast},C$ in row order, using local names in this paragraph. Negating the off-diagonal $B$ alone is an orthogonal conjugation. Let $D$ be the diagonal bound on the remaining coordinates, $H=qI-D>0$ and $E=D-C\succeq0$. By completing the square, the number of signed eigenvalues above $q$ is the number of negative eigenvalues of $S=qI-A-B(H+E)^{-1}B^{\ast}$. A first lower bound is $M=qI-A-BH^{-1}B^{\ast}$. For arbitrary rectangular matrices $V,L$ of compatible sizes, put
 
 $$
- U=EV,\qquad W=BH^{-1}U,\qquad P=V^*EV+U^*H^{-1}U .
+ U=EV,\qquad W=BH^{-1}U,\qquad P=V^{\ast}EV+U^{\ast}H^{-1}U .
 $$
 
 Then
 
 $$
- S\succeq M+WL+L^*W^*-L^*P L.
+ S\succeq M+WL+L^{\ast}W^{\ast}-L^{\ast}P L.
 $$
 
-In minimizing the block quadratic in the second variable $y$ at fixed first variable $x$, replace $y^*Ey$ by $2\operatorname{Re}(y^*EVLx)-(Lx)^*V^*EVLx$, a lower bound by positivity. Minimize the remaining square with $H$. More explicitly the linear term becomes $-2\operatorname{Re}y^*(B^*-UL)x$, so its minimized contribution is $-(B^*-UL)^*H^{-1}(B^*-UL)$, together with the constant $-L^*V^*EVL$. Expanding gives the stated formula. Neither an exact solve nor invertibility of the proposed small $P$ is required for the inequality. Useful columns of $V$ approximate $(qI-C)^{-1}B^*x$ where $M$ looks negative.
+In minimizing the block quadratic in the second variable $y$ at fixed first variable $x$, replace $y^{\ast}Ey$ by $2\mathrm{Re}(y^{\ast}EVLx)-(Lx)^{\ast}V^{\ast}EVLx$, a lower bound by positivity. Minimize the remaining square with $H$. More explicitly the linear term becomes $-2\mathrm{Re}y^{\ast}(B^{\ast}-UL)x$, so its minimized contribution is $-(B^{\ast}-UL)^{\ast}H^{-1}(B^{\ast}-UL)$, together with the constant $-L^{\ast}V^{\ast}EVL$. Expanding gives the stated formula. Neither an exact solve nor invertibility of the proposed small $P$ is required for the inequality. Useful columns of $V$ approximate $(qI-C)^{-1}B^{\ast}x$ where $M$ looks negative.
 
 In `count`, the checker may use either lower bound. Adding a positive matrix of rank at most $r$ and proving strict positivity by a checked Gram factor proves there are at most $r$ negative directions. If the small space is the full block, use $qI-A$ directly. If the full diagonal bound is already below $q$ there are no exterior modes. At no point does a candidate eigenbasis certify its own completeness.
 
@@ -354,26 +354,26 @@ In `count`, the checker may use either lower bound. Adding a positive matrix of 
 
 Here simplicity, separation and inversion are all **within a single reduced block** of fixed spin $s$ and exchange parity $e$, at one magnetic component. Each scalar insertion preserves this block. Magnetic copies are restored only in the trace. There is no inversion across degenerate copies.
 
-For each proposed column $x$ and real center $\theta$ use the measured norm and $\|Tx-\theta x\|$ to bound the distance to the spectrum by $\epsilon=\|Tx-\theta x\|/\|x\|$. The intervals are pairwise disjoint within a block and lie outside $[-q,q]$. Each certifies one eigenvalue, and the preceding two counts prove exhaustiveness and simplicity there. Let $\lambda$ be the corresponding exact eigenvalue. A lower bound $g$ on the distances both from $\theta$ and from $\lambda$ to all other eigenvalues is the minimum distance from the center to other centers and to $[-q,q]$, minus twice the maximal radius and a rounding allowance. The orthogonal component of $x/\|x\|$ has norm at most $\epsilon/g<10^{-4}$. Orient the exact unit eigenvector $y$ toward $x$. The code's bound `dx` on $\|x-y\|$ uses $1.02\epsilon/g$ plus the squared norm defect, since $\sqrt{2-2\sqrt{1-a^2}}\le1.02a$ in this range.
+For each proposed column $x$ and real center $\theta$ use the measured norm and $\Vert Tx-\theta x\Vert$ to bound the distance to the spectrum by $\epsilon=\Vert Tx-\theta x\Vert /\Vert x\Vert$. The intervals are pairwise disjoint within a block and lie outside $[-q,q]$. Each certifies one eigenvalue, and the preceding two counts prove exhaustiveness and simplicity there. Let $\lambda$ be the corresponding exact eigenvalue. A lower bound $g$ on the distances both from $\theta$ and from $\lambda$ to all other eigenvalues is the minimum distance from the center to other centers and to $[-q,q]$, minus twice the maximal radius and a rounding allowance. The orthogonal component of $x/\Vert x\Vert$ has norm at most $\epsilon/g<10^{-4}$. Orient the exact unit eigenvector $y$ toward $x$. The code's bound `dx` on $\Vert x-y\Vert$ uses $1.02\epsilon/g$ plus the squared norm defect, since $\sqrt{2-2\sqrt{1-a^2}}\le1.02a$ in this range.
 
-All residuals for this count use the proposed columns themselves with zero input error. The counts and intervals for **all** blocks give $\|T\|<1.005$. Only after establishing this fact do we use $1.01$ to propagate errors through further applications of $T$. The implementation interleaves these calculations to avoid storing all the blocks.
+All residuals for this count use the proposed columns themselves with zero input error. The counts and intervals for **all** blocks give $\Vert T\Vert <1.005$. Only after establishing this fact do we use $1.01$ to propagate errors through further applications of $T$. The implementation interleaves these calculations to avoid storing all the blocks.
 
-For an insertion on $l$ sites we use $\|\Phi_O\|\le\|O\|\|T\|^l$ in Hilbert–Schmidt operator norm. For unit test matrices with singular value decompositions $X=\sum x_i |u_i\rangle\langle v_i|$ and $Y=\sum y_j |s_j\rangle\langle t_j|$, pair the word arrays $\langle u_i,A_a s_j\rangle$ and $\langle v_i,A_b t_j\rangle$ with weights $x_i y_j$. Cauchy–Schwarz with the physical matrix $O$ leaves two sums of squares, each a pairing of $T^l$ between positive matrices of Hilbert–Schmidt norm one. The bond spectrum is $-6,-5,-3,0,4$. Thus $\|B\|,\|V\|,\|W\|$ are bounded respectively by $9,81,162$. In replacing a column by its true unit eigenvector, the three quadratic forms change by at most $19,163,325$ times `dx` respectively.
+For an insertion on $l$ sites we use $\Vert \Phi_O\Vert \le\Vert O\Vert \Vert T\Vert ^l$ in Hilbert–Schmidt operator norm. For unit test matrices with singular value decompositions $X=\sum x_i |u_i\rangle\langle v_i|$ and $Y=\sum y_j |s_j\rangle\langle t_j|$, pair the word arrays $\langle u_i,A_a s_j\rangle$ and $\langle v_i,A_b t_j\rangle$ with weights $x_i y_j$. Cauchy–Schwarz with the physical matrix $O$ leaves two sums of squares, each a pairing of $T^l$ between positive matrices of Hilbert–Schmidt norm one. The bond spectrum is $-6,-5,-3,0,4$. Thus $\Vert B\Vert ,\Vert V\Vert ,\Vert W\Vert$ are bounded respectively by $9,81,162$. In replacing a column by its true unit eigenvector, the three quadratic forms change by at most $19,163,325$ times `dx` respectively.
 
-Return to the insertion notation of Section 2. For a retained vector $y$ set $f=y^*By$, $A=\lambda I-T$ and $b=(B-fI)y$. The response is $C_y=b^*(A|_{y^\perp})^{-1}b$. For any proposed $z$, even for a negative eigenvalue,
-
-$$
- \left|C_y-(2\operatorname{Re} z^*By-z^*Az)\right|
- \le 2|f|\,|z^*y|+\|b-Az\|^2/g .
-$$
-
-Expand the quadratic at the exact solution on the complement. The inverse norm is at most $1/g$, and the component of $z$ parallel to $y$ accounts for the first correction. The proposals in `solve` are untrusted. In `block`, `az` encloses $(\theta I-T)z$. If $b_0$ is the center for $x^*Bx$ with radius $e_b$ and $\eta$ bounds $\|x-y\|$, the computed norm of $Bx-(\theta I-T)z-b_0x$ including its radius is enlarged by
+Return to the insertion notation of Section 2. For a retained vector $y$ set $f=y^{\ast}By$, $A=\lambda I-T$ and $b=(B-fI)y$. The response is $C_y=b^{\ast}(A|_{y^\perp})^{-1}b$. For any proposed $z$, even for a negative eigenvalue,
 
 $$
- 9\eta+\epsilon\|z\|+e_b+19\eta+|b_0|\eta .
+ \left|C_y-(2\mathrm{Re} z^{\ast}By-z^{\ast}Az)\right|
+ \le 2|f|\ |z^{\ast}y|+\Vert b-Az\Vert ^2/g .
 $$
 
-This bounds $\|b-Az\|$. Add $18\eta\|z\|+\epsilon\|z\|^2$ for representing the quadratic estimator on the trial column and energy, and bound $|z^*y|$ by the measured $|z^*x|$ plus $\eta\|z\|$. These are the terms in `dc`. For example, with $b=(B-fI)y$ and $z_\perp=z-y(y^*z)$, the residual on the complement is $b-Az_\perp=b-Az$. The difference between $C_y$ and $2\operatorname{Re} z_\perp^* b-z_\perp^*Az_\perp$ is exactly the quadratic form of the restricted inverse on that residual. This explains why the solver error enters quadratically even when the inverse is indefinite.
+Expand the quadratic at the exact solution on the complement. The inverse norm is at most $1/g$, and the component of $z$ parallel to $y$ accounts for the first correction. The proposals in `solve` are untrusted. In `block`, `az` encloses $(\theta I-T)z$. If $b_0$ is the center for $x^{\ast}Bx$ with radius $e_b$ and $\eta$ bounds $\Vert x-y\Vert$, the computed norm of $Bx-(\theta I-T)z-b_0x$ including its radius is enlarged by
+
+$$
+ 9\eta+\epsilon\Vert z\Vert +e_b+19\eta+|b_0|\eta .
+$$
+
+This bounds $\Vert b-Az\Vert$. Add $18\eta\Vert z\Vert +\epsilon\Vert z\Vert ^2$ for representing the quadratic estimator on the trial column and energy, and bound $|z^{\ast}y|$ by the measured $|z^{\ast}x|$ plus $\eta\Vert z\Vert$. These are the terms in `dc`. For example, with $b=(B-fI)y$ and $z_\perp=z-y(y^{\ast}z)$, the residual on the complement is $b-Az_\perp=b-Az$. The difference between $C_y$ and $2\mathrm{Re} z_\perp^{\ast} b-z_\perp^{\ast}Az_\perp$ is exactly the quadratic form of the restricted inverse on that residual. This explains why the solver error enters quadratically even when the inverse is indefinite.
 
 ### Summing without high powers of a large matrix
 
@@ -391,13 +391,13 @@ $$
 To see this, the disjoint term between two eigenvalues has coefficient
 $\sum_{j=0}^k\lambda^j\nu^{k-j}$. For equal arguments it is $(k+1)\lambda^k$, and otherwise it is $(\lambda^{k+1}-\nu^{k+1})/(\lambda-\nu)$. For two different retained vectors the two responses supply both ends, with the two possible orders included. For a retained vector paired with omitted ones only the second end is missing. Its absolute contribution before multiplying by $N(2s+1)$ is at most $162q^{k+1}/(|\lambda|-q)$ by the squared norm of $By$.
 
-Let $d$ be the number omitted, $m$ the number of diagonal bounds above $p$, $r=\min(d,2m)$. By the diagonal domination, at most $m$ eigenvalues of either sign can exceed $p$ in magnitude. Thus the omitted absolute $k$th power sum is at most $L=rq^k+(d-r)p^k$. For $Z$ and $Y$ add radii $q^2 L$ and $9NL$ respectively, before magnetic multiplicity. For two omitted modes bound the absolute geometric summand by the weighted mean of $|\lambda|^k$ and $|\nu|^k$ with weights $j/k$ and $1-j/k$. Each row and column of $B$ has squared norm at most 81. Including the coincident and adjacent bonds, the purely omitted part of $U/N$ is bounded by
+Let $d$ be the number omitted, $m$ the number of diagonal bounds above $p$, $r=\min(d,2m)$. By the diagonal domination, at most $m$ eigenvalues of either sign can exceed $p$ in magnitude. Thus the omitted absolute $k$-th power sum is at most $L=rq^k+(d-r)p^k$. For $Z$ and $Y$ add radii $q^2 L$ and $9NL$ respectively, before magnetic multiplicity. For two omitted modes bound the absolute geometric summand by the weighted mean of $|\lambda|^k$ and $|\nu|^k$ with weights $j/k$ and $1-j/k$. Each row and column of $B$ has squared norm at most 81. Including the coincident and adjacent bonds, the purely omitted part of $U/N$ is bounded by
 
 $$
  [81q^2+162q+81(N-3)]L\le81NL .
 $$
 
-The code applies this even to blocks with no retained vectors. It checks $Z>0$ for each length. The two endpoint tests at every length use outward intervals for all three moments and exact rational coefficients. The common extra margin $10^{-8}$ is a test on the unnormalized polynomial with these particular tensors. The last trial has one eigenvalue $\lambda>0.9999$ with multiplicity one. All other moduli are below $0.99$, and the upper endpoint for its $f$ is below $-10^{-10}$. Therefore $Y/(NZ)$ tends to $f/\lambda^2<0$ on even rings by the first two trace formulas, which apply at every length. The variational principle and monotonicity of $E_N/N$ imply $x_N/N\le0$ for each fixed even $N$ by comparison with arbitrarily large trials. The large length in the lower-bound theorem also admits a direct finite check. For $N=4736$ the head eigenvalue is positive, so $Z\geq\lambda^N>0$. Every other transfer eigenvalue has modulus less than $0.99$. The insertion estimate $\|B\|\leq 9$ above and the trace formula give
+The code applies this even to blocks with no retained vectors. It checks $Z>0$ for each length. The two endpoint tests at every length use outward intervals for all three moments and exact rational coefficients. The common extra margin $10^{-8}$ is a test on the unnormalized polynomial with these particular tensors. The last trial has one eigenvalue $\lambda>0.9999$ with multiplicity one. All other moduli are below $0.99$, and the upper endpoint for its $f$ is below $-10^{-10}$. Therefore $Y/(NZ)$ tends to $f/\lambda^2<0$ on even rings by the first two trace formulas, which apply at every length. The variational principle and monotonicity of $E_N/N$ imply $x_N/N\le0$ for each fixed even $N$ by comparison with arbitrarily large trials. The large length in the lower-bound theorem also admits a direct finite check. For $N=4736$ the head eigenvalue is positive, so $Z\geq\lambda^N>0$. Every other transfer eigenvalue has modulus less than $0.99$. The insertion estimate $\Vert B\Vert \leq 9$ above and the trace formula give
 
 $$
 \frac{Y}{N\lambda^{N-2}}
@@ -411,7 +411,7 @@ The last power comparison is checked with integers in `measure`. The variational
 
 The trial part uses Euclidean balls and then dyadic intervals. We specify the arithmetic since an unverified eigensolver tolerance would be inadequate. Use ordinary CPU IEEE binary64, round-to-nearest, standard matrix products formed from binary64 products and sums in any order, allowing fused multiply-add. Do not substitute reduced-precision or fast approximate kernels. The arithmetic assumption concerns basic operations on the specified NumPy CPU build. No error assumption is made on eigenvalue routines, convergence of iterations, linear solves or Cholesky factorizations used to produce candidates.
 
-Let $u=2^{-53}$ and $\gamma_k=ku/(1-ku)$. A sequence of $k$ relative roundings has product error at most $\gamma_k$ by expansion. Thus a conventional length-$k$ dot product has absolute error at most $\gamma_{2k}\sum|a_i b_i|$, including arbitrary association. For matrices, Cauchy–Schwarz gives Frobenius error $\gamma_{2k}\|A\|_F\|B\|_F$. The code rejects nonfinite norms or out-of-range candidates. Additive floors in the norm and radius formulas dominate underflow. For example even $2^{27}$ squared components each below $10^{-300}$ sum to a norm below $10^{-145}$. The final scalar radius padding is much larger than these floors.
+Let $u=2^{-53}$ and $\gamma_k=ku/(1-ku)$. A sequence of $k$ relative roundings has product error at most $\gamma_k$ by expansion. Thus a conventional dot product of length $k$ has absolute error at most $\gamma_{2k}\sum|a_i b_i|$, including arbitrary association. For matrices, Cauchy–Schwarz gives Frobenius error $\gamma_{2k}\Vert A\Vert_F\Vert B\Vert_F$. The code rejects nonfinite norms or out-of-range candidates. Additive floors in the norm and radius formulas dominate underflow. For example even $2^{27}$ squared components each below $10^{-300}$ sum to a norm below $10^{-145}$. The final scalar radius padding is much larger than these floors.
 
 For reproducibility, `run.py` checks the binary radix, significand length and default rounding mode, sets the numerical thread counts before importing NumPy, and enables exceptions on invalid operations, division by zero and overflow. These checks complement the arithmetic assumptions above. All final acceptance comparisons involving the small numerical lower bound are made after enclosing the floating results. There is no equality test against a reference numerical eigenspectrum.
 
@@ -431,7 +431,7 @@ Here $k\le40000$ and $3\cdot10^{-16}k>\gamma_{2k}$. Every $q-D_i$ used in the la
 
 ### Matrix-free action and insertions
 
-For a given sector define $\beta$ as an upper bound on the Frobenius norm of the small scalar matrix with entries $|\alpha_{ij,kl}|\|b_{ik}\|\|b_{jl}\|$, using operator norms of legs. The squared angular coefficient and the leg bounds above suffice. The program proposes a norm bound and then checks $\beta^2\ge\sum_{ij,kl}|\alpha_{ij,kl}|^2\mu_{ik}\mu_{jl}$ using exact rational arithmetic, where $\mu$ denotes the dyadic squared-leg bounds. It requires $0<\beta<4$. If every path in the product has error bounded by $\epsilon$ times its scalar majorant times $\|X_{kl}\|_F$, the assembled result has error at most $\sqrt2\beta\epsilon\|X\|_F$. This follows by the triangle inequality and the scalar matrix norm bound, allowing $\sqrt2$ for keeping one output representative. Unpacking is an isometry before rounding.
+For a given sector define $\beta$ as an upper bound on the Frobenius norm of the small scalar matrix with entries $|\alpha_{ij,kl}|\Vert b_{ik}\Vert \Vert b_{jl}\Vert$, using operator norms of legs. The squared angular coefficient and the leg bounds above suffice. The program proposes a norm bound and then checks $\beta^2\ge\sum_{ij,kl}|\alpha_{ij,kl}|^2\mu_{ik}\mu_{jl}$ using exact rational arithmetic, where $\mu$ denotes the dyadic squared-leg bounds. It requires $0<\beta<4$. If every path in the product has error bounded by $\epsilon$ times its scalar majorant times $\Vert X_{kl}\Vert_F$, the assembled result has error at most $\sqrt2\beta\epsilon\Vert X\Vert_F$. This follows by the triangle inequality and the scalar matrix norm bound, allowing $\sqrt2$ for keeping one output representative. Unpacking is an isometry before rounding.
 
 Each of the two leg multiplications in `mat` has inner dimension at most 65. For the ordinary path a leg error is bounded by $\sqrt{65}\gamma_{130}<1.17\cdot10^{-13}$ times its operator norm times the input Frobenius norm. For the finer path split each input block into a high part and remainder. Its maximum entry is rescaled to $[2^{24},2^{25})$ in modulus when nonzero, then rounded to integers. The high matrix product is exact since $65\cdot 2^{45}<2^{53}$. Subtracting the nearest high part is exact by the factor-of-two subtraction rule, including zero separately. The remaining Frobenius norm is at most $65\cdot2^{-25}$ times the input norm. The low product error plus the final addition therefore costs less than $1.2\cdot10^{-16}$ on the same scale. In either case there are two leg products, at most four additions in each of the two angular sums, an angular factor with its rounding, and two orbit conversions. Allowing an additional $16u$ including the conversions and coefficient, then the $\sqrt2$ output factor, is covered respectively by $4\cdot10^{-13}\beta$ and $3.2\cdot10^{-15}\beta$ times the column norm. For a column already in a ball, add $1.01$ times its input radius.
 
@@ -449,11 +449,11 @@ $$
  \qquad r=e^{-0.01849N},\qquad s=e^{-0.037N}.
 $$
 
-Here $F_N(b;K)=\operatorname{Tr}\exp(-b(h_N+NK))$, with $h_N$ the periodic spin-two Heisenberg Hamiltonian at unit exchange. Increasing $K$ decreases this expression, so take $K=K_0$ throughout the calculation. We use the self-adjoint history operator $L$ of [Yuan, Li, Jiang and Ye, Section 3](https://github.com/yuand17/Computer-Assisted-Proof-of-Spin-2-Haldane-Conjecture/blob/eb3ee0af750c2bb7a7f4143f72f7f17c910e3949/paper/spin2-en.tex#L452-L590) at time $b$, including the per-site shift $K_0$. The following describes the required trace identities and the smaller calculation.
+Here $F_N(b;K)=\mathrm{Tr}\exp(-b(h_N+NK))$, with $h_N$ the periodic spin-two Heisenberg Hamiltonian at unit exchange. Increasing $K$ decreases this expression, so take $K=K_0$ throughout the calculation. We use the self-adjoint history operator $L$ of [Yuan, Li, Jiang and Ye, Section 3](https://github.com/yuand17/Computer-Assisted-Proof-of-Spin-2-Haldane-Conjecture/blob/eb3ee0af750c2bb7a7f4143f72f7f17c910e3949/paper/spin2-en.tex#L452-L590) at time $b$, including the per-site shift $K_0$. The following describes the required trace identities and the smaller calculation.
 
 ### Spin-zero estimate
 
-For a real twist $\theta$ on the raising and lowering terms of the closing bond, the shifted partition function is $\operatorname{Tr}(L^N U_\theta)$. A spin-$j$ copy of eigenvalue $\lambda$ contributes $\lambda^N\sum_{m=-j}^j e^{im\theta}$. In dimension $5^6$, take the weighted mean $A_6$ at angles $2\pi h/30$ with $(h,w)=(0,1),(6,12),(10,20),(12,12),(15,15)$ and denominator $60$. Each character has mean
+For a real twist $\theta$ on the raising and lowering terms of the closing bond, the shifted partition function is $\mathrm{Tr}(L^N U_\theta)$. A spin $j$ copy of eigenvalue $\lambda$ contributes $\lambda^N\sum_{m=-j}^j e^{im\theta}$. In dimension $5^6$, take the weighted mean $A_6$ at angles $2\pi h/30$ with $(h,w)=(0,1),(6,12),(10,20),(12,12),(15,15)$ and denominator $60$. Each character has mean
 
 $$
  1-j+\lfloor j/2\rfloor+\lfloor j/3\rfloor+\lfloor j/5\rfloor.
@@ -472,11 +472,11 @@ $$
  \end{cases}
 $$
 
-Take $C^+=[C^z,J^+]$, $C^-=(C^+)^*$. The ladder relations give $[J^+,C^+]=0$ and $[C^+,J^-]=2C^z$ on each allowed block. Thus $f$ is rotation invariant. In the conventional time reversal $|j,m\rangle\mapsto(-1)^{j-m}|j,-m\rangle$ followed by conjugation, $Q$ and $iC^\alpha$ are fixed. Hence $f$ is real. Interleaving the two boundaries with $c=0,1,2$ physical sites gives
+Take $C^+=[C^z,J^+]$, $C^-=(C^+)^{\ast}$. The ladder relations give $[J^+,C^+]=0$ and $[C^+,J^-]=2C^z$ on each allowed block. Thus $f$ is rotation invariant. In the conventional time reversal $|j,m\rangle\mapsto(-1)^{j-m}|j,-m\rangle$ followed by conjugation, $Q$ and $iC^\alpha$ are fixed. Hence $f$ is real. Interleaving the two boundaries with $c=0,1,2$ physical sites gives
 
 $$
  M_c=e^{-b(3+K_0)}\langle f,L^c f\rangle
- =\operatorname{Tr}e^{-b(Q_L+Q_R+V_c+3+(1+c)K_0)},
+ =\mathrm{Tr}e^{-b(Q_L+Q_R+V_c+3+(1+c)K_0)},
 $$
 $$
  V_0=\mathbf C_L\cdot\mathbf C_R,\quad
@@ -484,17 +484,17 @@ $$
  V_2=\mathbf C_L\cdot\mathbf S_1+\mathbf S_1\cdot\mathbf S_2+\mathbf S_2\cdot\mathbf C_R.
 $$
 
-The code bounds $M_0,M_2$ from above and $M_1$ from below. It verifies that the upper endpoint of $M_2-(H+y)M_1+HyM_0$ is below $-10^{-5}$. The exact combination is a positive multiple of the quadratic form of $(L-HI)(L-yI)$ on the rotation-invariant vector $f$. By the spectral theorem, the comparison $M_2-(H+y)M_1+HyM_0<0$ forces a spin-zero eigenvalue in $(y,H)$. Put $z=\lambda^6$ for this eigenvalue. Since $N/6\ge1$, the sum of spin-zero $N$th powers is at most $z^{N/6}+(1.87-z)^{N/6}$. This function is convex and symmetric about $1.87/2$. A maximum on $[y^6,H^6]$ occurs at $H^6$, since $H^6+y^6>H^6+q^6>1.87$. For $N=6$ the endpoints tie. Using $1.87-H^6<q^6$ gives $H^N+q^N$. Neither the identity of the selected eigenvalue nor its position in the ordered list has to be guessed.
+The code bounds $M_0,M_2$ from above and $M_1$ from below. It verifies that the upper endpoint of $M_2-(H+y)M_1+HyM_0$ is below $-10^{-5}$. The exact combination is a positive multiple of the quadratic form of $(L-HI)(L-yI)$ on the rotation-invariant vector $f$. By the spectral theorem, the comparison $M_2-(H+y)M_1+HyM_0<0$ forces a spin-zero eigenvalue in $(y,H)$. Put $z=\lambda^6$ for this eigenvalue. Since $N/6\ge1$, the sum of spin-zero $N$-th powers is at most $z^{N/6}+(1.87-z)^{N/6}$. This function is convex and symmetric about $1.87/2$. A maximum on $[y^6,H^6]$ occurs at $H^6$, since $H^6+y^6>H^6+q^6>1.87$. For $N=6$ the endpoints tie. Using $1.87-H^6<q^6$ gives $H^N+q^N$. Neither the identity of the selected eigenvalue nor its position in the ordered list has to be guessed.
 
 ### Recovering nonzero spins
 
 Set
 
 $$
- W_j=\frac{1}{2\pi}\int_0^{2\pi} F_N(b,\theta;K_0)e^{-ij\theta}\,d\theta.
+ W_j=\frac{1}{2\pi}\int_0^{2\pi} F_N(b,\theta;K_0)e^{-ij\theta}\ d\theta.
 $$
 
-The power-sum formula in Section 1 expresses these coefficients as sums of even powers. They are nonnegative, $W_{-j}=W_j$, and $W_0-W_1$ is the spin-zero sum. Distribute the complex twist $\theta-iNu$ equally among the bonds by a diagonal similarity. The Hermitian part of the twisted Hamiltonian differs from the real-twist one by the transverse sum times $\cosh u-1$. A real bond phase is removed by a unitary rotation when computing the single-bond norm. The transverse operator in magnetization zero has off-diagonal entries $2,3,3,2$ and spectrum $0,\pm2,\pm\sqrt{22}$. For $|m|=1,2,3,4$, the sums of squared superdiagonal entries are $21,12,4,0$. Each bounds the squared norm because nonzero eigenvalues occur in opposite pairs. The inequality $|\operatorname{Tr}e^A|\le \operatorname{Tr}e^{(A+A^*)/2}$ follows by the Lie product formula and Schatten Hölder, since the anti-Hermitian factor is unitary. The finite matrix exponential trace is entire and $2\pi$-periodic in the angle. Translate the contour to $\theta-iNu$ for $j\ge1$. The side integrals cancel, and the Fourier factor supplies $e^{-Nuj}$. The preceding trace inequality and Weyl's eigenvalue bound give
+The power-sum formula in Section 1 expresses these coefficients as sums of even powers. They are nonnegative, $W_{-j}=W_j$, and $W_0-W_1$ is the spin-zero sum. Distribute the complex twist $\theta-iNu$ equally among the bonds by a diagonal similarity. The Hermitian part of the twisted Hamiltonian differs from the real-twist one by the transverse sum times $\cosh u-1$. A real bond phase is removed by a unitary rotation when computing the single-bond norm. The transverse operator in magnetization zero has off-diagonal entries $2,3,3,2$ and spectrum $0,\pm2,\pm\sqrt{22}$. For $|m|=1,2,3,4$, the sums of squared superdiagonal entries are $21,12,4,0$. Each bounds the squared norm because nonzero eigenvalues occur in opposite pairs. The inequality $|\mathrm{Tr}e^A|\le \mathrm{Tr}e^{(A+A^{\ast})/2}$ follows by the Lie product formula and Schatten Hölder, since the anti-Hermitian factor is unitary. The finite matrix exponential trace is entire and $2\pi$-periodic in the angle. Translate the contour to $\theta-iNu$ for $j\ge1$. The side integrals cancel, and the Fourier factor supplies $e^{-Nuj}$. The preceding trace inequality and Weyl's eigenvalue bound give
 
 $$
  |F_N(b,\theta-iNu;K_0)|\le
@@ -515,12 +515,12 @@ The six-site calculation uses digits $a_i=m_i+2$ and a sublattice sign so the re
 
 $$
  -\sqrt{\frac{(4-p)(p+1)q'(5-q')d}{4d'}}
- \exp\left(2\pi i\,\frac{\sigma h+30k\ell}{180}\right).
+ \exp\left(2\pi i\ \frac{\sigma h+30k\ell}{180}\right).
 $$
 
 The factor $\sqrt{d/d'}$ comes from orbit normalization. The diagonal sums $(a_i-2)(a_{i+1}-2)$. Spin reversal with complex conjugation pairs $(m,k)$ with $(-m,-k)$ at the same angle. For $h=0$, conjugation alone also pairs $k$ with $-k$. The weighted dimensions sum to $5^6$ at each twist.
 
-For the auxiliary Hamiltonians, append a physical spin two to the right side if $c\ge1$ and to the left side if $c=2$. Couple each enlarged side first, then couple the two sides to total spin $J$. The scalar side energy is $Q$ plus the boundary exchange when enlarged. Its exposed vector is $C$ on a bare side and the physical end spin on an enlarged side. The function `dot` evaluates their scalar product at total magnetic weight $J$ using $Z\otimes Z+(P\otimes P^*+P^*\otimes P)/2$, where $P=[Z,J^+]$. The reduced coefficient of the exposed spin on an enlarged side is its $z$ matrix entry at $m=j$ for equal output and input spins $j=k>0$, at $m=0$ for $|j-k|=1$, divided by $Z_{jk}(m)$. The vector transformation law fixes the remaining entries. For $c=0,2$ interchange of the two sides contributes the coupling phase $(-1)^{i+j-J}$ for side spins $i,j$. Use normalized exchange eigenstates. Keeping only one orientation on the row of orbit size $d$ and both on the column of size $l$ gives the factor $\sqrt{d/l}$ with the indicated sign. Each reduced trace has multiplicity $2J+1$, totaling dimensions $49^2\,5^c$.
+For the auxiliary Hamiltonians, append a physical spin two to the right side if $c\ge1$ and to the left side if $c=2$. Couple each enlarged side first, then couple the two sides to total spin $J$. The scalar side energy is $Q$ plus the boundary exchange when enlarged. Its exposed vector is $C$ on a bare side and the physical end spin on an enlarged side. The function `dot` evaluates their scalar product at total magnetic weight $J$ using $Z\otimes Z+(P\otimes P^{\ast}+P^{\ast}\otimes P)/2$, where $P=[Z,J^+]$. The reduced coefficient of the exposed spin on an enlarged side is its $z$ matrix entry at $m=j$ for equal output and input spins $j=k>0$, at $m=0$ for $|j-k|=1$, divided by $Z_{jk}(m)$. The vector transformation law fixes the remaining entries. For $c=0,2$ interchange of the two sides contributes the coupling phase $(-1)^{i+j-J}$ for side spins $i,j$. Use normalized exchange eigenstates. Keeping only one orientation on the row of orbit size $d$ and both on the column of size $l$ gives the factor $\sqrt{d/l}$ with the indicated sign. Each reduced trace has multiplicity $2J+1$, totaling dimensions $49^2\ 5^c$.
 
 In `cg`, for spins $i,j$ use the basis $|i,r-i\rangle/\sqrt{\binom{2i}r}$ on the first factor, and likewise on the second. For $u=i+j-J$ the highest-weight array has coefficient $(-1)^b\binom ub$ at $r=2i-b$, second digit $2j-u+b$. The raising terms cancel in pairs. Each lowering multiplies by the old digit and subtracts one from it. Convert to the orthonormal basis and normalize by taking signed square roots of the exact rational proportions of squared norms.
 
@@ -532,13 +532,13 @@ The eigensolver only proposes dyadic centers and a basis. The residual and Gram 
 
 Each integer is split as $2^{21}h+l$ with $|l|\le2^{20}$. In `heat.trace` these statements apply to the integers before division by $B$. The matrix high part has absolute row sums at most $256\cdot2^{18}+1024$ and its high diagonal-energy counterpart has modulus at most $128\cdot2^{18}$. The basis high part is bounded entrywise by $2^{19}$. With dimension at most $1024$ these bounds give absolute sums at most $2^{50}$ in each unscaled product. The residual combines the high, mixed and low products by two successive shifts of 21 bits, each with magnitude below $2^{29}$ before shifting. These operations stay exact, including the energy subtraction. The full high-part Gram defect after dividing by $2^{36}$ has entries below $2^{-13}$, hence norm below $1/8$. Restoring the low part changes the basis by at most $1024/2^{19}$ in Frobenius norm, so its least singular value exceeds $0.9$.
 
-Let $V$ now denote the complete rounded basis after rescaling, $D$ its energy diagonal, $A$ the assembled rescaled Hermitian matrix. The test gives $\|AV-VD\|_F\le1024\cdot 2^{46}/B^2=2^{-22}$. In $V=UP$ with $U$ orthogonal and $P$ positive, put $E=U^*AU-D$. Then $EP+PE=U^*(AV-VD)+(AV-VD)^*U$. Diagonalizing $P$ gives $\|E\|_F\le 2^{-22}/0.9$. Including assembly error is covered by the radius $2^{-21}$ in every sorted eigenvalue, by Weyl. This includes all multiplicities.
+Let $V$ now denote the complete rounded basis after rescaling, $D$ its energy diagonal, $A$ the assembled rescaled Hermitian matrix. The test gives $\Vert AV-VD\Vert_F\le1024\cdot 2^{46}/B^2=2^{-22}$. In $V=UP$ with $U$ orthogonal and $P$ positive, put $E=U^{\ast}AU-D$. Then $EP+PE=U^{\ast}(AV-VD)+(AV-VD)^{\ast}U$. Diagonalizing $P$ gives $\Vert E\Vert_F\le 2^{-22}/0.9$. Including assembly error is covered by the radius $2^{-21}$ in every sorted eigenvalue, by Weyl. This includes all multiplicities.
 
 Finally, for $T=2^{45}$ and $|x|\le64$, bound $e^x$ between $(1+x/T)^T$ and $(1-x/T)^{-T}$ by integer division and 45 outward squarings at denominator $2^{80}$. For $x<-64$, the interval $[0,2^{-80}]$ suffices since $e^4>32$. The endpoint tests then compare exact integers or rationals.
 
 ## 6. From a finite trace to a positive gap
 
-Keep the same $K$ throughout. With $J=1$ we have $a_n=-E_n-nK$ and $F_n(t)=\operatorname{Tr}\,e^{-t(h_n+nKI)}$. For even $n\ge4$ use the two power sums from Sections 2 and 3 of [The periodic spin-two Haldane gap](https://github.com/yuand17/Computer-Assisted-Proof-of-Spin-2-Haldane-Conjecture/blob/eb3ee0af750c2bb7a7f4143f72f7f17c910e3949/paper/spin2-en.tex). The physical ground is simple, the next energy has at least three copies and its gap is at least $2/n$. At fixed $t>0$, $F_n(t)=\sum_i\rho_i(t)^n$ with nonnegative moduli and at least three copies of the second modulus. The shift changes neither gap nor normalized weights.
+Keep the same $K$ throughout. With $J=1$ we have $a_n=-E_n-nK$ and $F_n(t)=\mathrm{Tr}\ e^{-t(h_n+nKI)}$. For even $n\ge4$ use the two power sums from Sections 2 and 3 of [The periodic spin-two Haldane gap](https://github.com/yuand17/Computer-Assisted-Proof-of-Spin-2-Haldane-Conjecture/blob/eb3ee0af750c2bb7a7f4143f72f7f17c910e3949/paper/spin2-en.tex). The physical ground is simple, the next energy has at least three copies and its gap is at least $2/n$. At fixed $t>0$, $F_n(t)=\sum_i\rho_i(t)^n$ with nonnegative moduli and at least three copies of the second modulus. The shift changes neither gap nor normalized weights.
 
 Fix $n_0=296$. We show that the following conditions, together with the finite comparisons in `tail`, imply the uniform result.
 
@@ -664,7 +664,7 @@ $$
 
 This remains true if the trial vanishes. A single site gives $\delta_N\le t_N/3\le2$. Pass to a subsequence achieving the limsup $D$ and take a diagonal subsequence on which all fixed-distance correlations converge to $g_j$, with $g_0=6$ and $t=g_1$.
 
-Across two opposite bonds the ground coefficient matrix $C$ in reflected time-reversed bases can be chosen positive. The Hamiltonian acts on matrices as $AC+CA-\sum_{i,\alpha} S_i^\alpha C S_i^\alpha$ with the two end sites in the sum. It preserves adjoints, so take a Hermitian ground matrix. Replacing it by its absolute value preserves the interior energy and cannot increase either boundary contribution, by expanding the signed products of eigenvalues in its eigenbasis. For sites indexed inward from a cut the matrix $g_{i+j+1}^{(N)}$ is the Gram matrix of the triples $((-1)^i C^{1/2}S_i^\alpha C^{1/2})_\alpha$. It follows that $\mathcal L(x^j)=g_{j+1}$ is nonnegative on squares of real polynomials.
+Across two opposite bonds the ground coefficient matrix $C$ in reflected time-reversed bases can be chosen positive. The Hamiltonian acts on matrices as $AC+CA-\sum_{i,\alpha} S_i^\alpha C S_i^\alpha$ with the two end sites in the sum. It preserves adjoints, so take a Hermitian ground matrix. Replacing it by its absolute value preserves the interior energy and cannot increase either boundary contribution, by expanding the signed products of eigenvalues in its eigenbasis. For sites indexed inward from a cut the matrix $g_{i+j+1}^{(N)}$ is the Gram matrix of the triples with components $v_{i,\alpha}=(-1)^i C^{1/2}S_i^\alpha C^{1/2}$. It follows that $\mathcal L(x^j)=g_{j+1}$ is nonnegative on squares of real polynomials.
 
 For a polynomial $P$, the nonnegative sequence $\mathcal L(x^{2k}P^2)$ is bounded since $|g_j|\le6$. Cauchy–Schwarz makes it log-convex, so its second term cannot exceed the first. A strict increase would force geometric growth, and a zero first term forces a zero second. Therefore $|\mathcal L(xP^2)|\le\mathcal L(P^2)$. For $0<r<1$, $A_r=\sum_{k\ge0}r^k g_{k+1}$ and any real $u$, summing the absolutely converging geometric series gives
 
@@ -673,7 +673,7 @@ $$
  =\sum_{k\ge0}r^{2k}\mathcal L\big((1+rx)[x^k(1-u(1-rx))]^2\big)\ge0.
 $$
 
-In the excitation take $f_j=(-r)^j$ for $0\le j\le m$ and zero elsewhere. First send $N$ along the subsequence at fixed $m$, then let $m\to\infty$. The lag-$k$ autocorrelation divided by $\sum f_j^2$ tends to $(-r)^k$ and is bounded by $r^k$ in modulus. By dominated convergence we can sum over lags. Including both ends of the support, the ratio $\sum_j(f_j-f_{j+1})^2/\sum_j f_j^2$ tends to $2(1+r)$ by expanding the square. This gives $D(6+2rA_r)\le 2(1+r)t$.
+In the excitation take $f_j=(-r)^j$ for $0\le j\le m$ and zero elsewhere. First send $N$ along the subsequence at fixed $m$, then let $m\to\infty$. The autocorrelation at lag $k$ divided by $\sum f_j^2$ tends to $(-r)^k$ and is bounded by $r^k$ in modulus. By dominated convergence we can sum over lags. Including both ends of the support, the ratio $\sum_j(f_j-f_{j+1})^2/\sum_j f_j^2$ tends to $2(1+r)$ by expanding the square. This gives $D(6+2rA_r)\le 2(1+r)t$.
 
 For three spins let $j=0,\ldots,4$ be the total spin of the outer two. Their exchange is $[j(j+1)-12]/2$ and the minimum of twice the sum of the two other exchanges is $|j-2|(|j-2|+1)-j(j+1)-6$. Adding gives at least $-16$ in each case, so $g_2\ge4t-16$. Insert the lower bound for $A_r$ above and take $r\uparrow1$ without assuming convergence of the correlations' unweighted sum. For $u=K/(16-3K)$ this gives
 

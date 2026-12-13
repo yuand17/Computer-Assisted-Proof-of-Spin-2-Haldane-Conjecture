@@ -26,3 +26,5 @@ The first command recovers the three bounds under the stated floating-point mode
 [File index](submission/manifest.json) · [Local output](check_output.txt) · [Work log](log.md) · [Redacted verification trace](trace/verification.jsonl)
 
 This package is submitted for community review. It includes work after the benchmark freeze and does not claim a registered L4 checker verdict. The [public task card](https://huggingface.co/datasets/OpenPhysics-Bench/frontier-haldane-s2) describes the separate benchmark.
+
+The [original tested archives](https://github.com/yuand17/Computer-Assisted-Proof-of-Spin-2-Haldane-Conjecture/tree/b5a4e14cd33e3a37a999146d783f65101b70e994/dist) have a separate immutable revision. This revision fixes Markdown display on GitHub. Only README files and the Lean README checksum changed inside the ZIPs.

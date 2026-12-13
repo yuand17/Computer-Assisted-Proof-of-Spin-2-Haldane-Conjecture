@@ -7,7 +7,7 @@ Verification note and submission by **Dong Yuan**.
 On each even periodic ring with $N\ge4$, use the isotropic antiferromagnetic spin-two Hamiltonian $H_N(J)=J\sum_i\mathbf S_i\cdot\mathbf S_{i+1}$ with $J>0$. Order the full spectrum with multiplicity, starting at zero. We obtain
 
 $$
-\inf_{\substack{N\ge4\\N\ \mathrm{even}}}
+\inf_{N\ge 4,\ N\ \mathrm{even}}
 \bigl(E_1(N;J)-E_0(N;J)\bigr)>\frac{J}{120000}.
 $$
 
@@ -18,12 +18,14 @@ This compact verification builds on the [earlier spin-two argument](https://gith
 Set $K=4.761248216$ exactly and $G_N=H_N(1)+NK I$. The three external inequalities are
 
 $$
-\operatorname{Tr} e^{-(23/4)G_{296}}\le4800,\qquad
-\min\operatorname{spec}G_{296}\ge-1/4440,\qquad
-\min\operatorname{spec}G_{4736}\le0 .
+\mathrm{Tr} e^{-(23/4)G_{296}}\le4800,\qquad
+\min\mathrm{spec}G_{296}\ge-1/4440,\qquad
+\min\mathrm{spec}G_{4736}\le0 .
 $$
 
 The [program](physics/run.py) recomputes these inequalities, with its error assumptions and bounds in Sections 2–5 of the note. The [Lean project](lean/README.md) proves the analytic implication from the explicit spin matrices and these bounds. In particular, it checks all four branches and the continuation to every even length. The finite estimates are hypotheses in Lean. The proof uses no assumption that the gaps converge. It addresses the periodic spin-two case of the Haldane conjecture.
+
+The [Lean receipt](https://isitsolved.com/lean/receipts/5b743060d9a6) checks four theorems from the [original submitted archives](https://github.com/yuand17/Computer-Assisted-Proof-of-Spin-2-Haldane-Conjecture/tree/b5a4e14cd33e3a37a999146d783f65101b70e994/dist). This revision adjusts the Markdown for GitHub rendering. Only the README files and the Lean README checksum differ inside the two ZIPs. All proof sources, executable checks, input data and PDF are unchanged.
 
 ## Reproduce
 

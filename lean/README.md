@@ -1,6 +1,6 @@
 # The periodic spin-two gap from three finite bounds
 
-[SpinTwoRing.lean](SpinTwoRing.lean) starts with the five magnetic states, the spin matrices, and the sum over all nearest-neighbour bonds including the closing bond. The public theorem is `SpinTwoRing.periodic_gap`. Write $E_i(N;J)$ for the eigenvalues of that matrix, in increasing order with multiplicity starting at zero. Put $h_N=H_N(1)$, $K=4.761248216$ exactly, $x_N=E_0(N;1)+NK$ and $F_N(t)=\operatorname{Tr}\exp[-t(h_N+NKI)]$. The external inputs are
+[SpinTwoRing.lean](SpinTwoRing.lean) starts with the five magnetic states, the spin matrices, and the sum over all nearest-neighbour bonds including the closing bond. The public theorem is `SpinTwoRing.periodic_gap`. Write $E_i(N;J)$ for the eigenvalues of that matrix, in increasing order with multiplicity starting at zero. Put $h_N=H_N(1)$, $K=4.761248216$ exactly, $x_N=E_0(N;1)+NK$ and $F_N(t)=\mathrm{Tr}\exp[-t(h_N+NKI)]$. The external inputs are
 
 $$
 F_{296}(23/4)\le4800,\qquad
@@ -11,7 +11,7 @@ For every $J>0$ the conclusion is
 
 $$
 \frac{J}{120000}<
-\inf_{\substack{N\ge4\\N\ {\rm even}}}\big(E_1(N;J)-E_0(N;J)\big).
+\inf_{N\ge 4,\ N\ \mathrm{even}}\big(E_1(N;J)-E_0(N;J)\big).
 $$
 
 `SpinTwoRing.uniform_even` produces one common lower bound strictly above that threshold. `SpinTwoRing.even_liminf` proves the same strict lower bound for the liminf along $N=2k+4$, with upper bound $2J$. `SpinTwoRing.size_bounds` proves the latter upper bound for each ring with no numerical inputs. None of these statements assumes convergence or refers to an infinite-volume state. The separate numerical verifier supplies the three finite inequalities. Its sharper variational upper endpoint is outside this Lean project.
