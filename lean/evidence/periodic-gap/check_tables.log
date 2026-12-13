@@ -1,0 +1,15 @@
+First pressure comparison at t=448: passed
+Case 1 lower margins in millionths [5976, 238, 253]
+Blocks 23 steps 353 width 15016 B 4542340/113 strict covers 89
+Minimum X - P(3r/M) rounded down to 1e-12: 8675827603 units, w,W = 14868 15016
+Deficit threshold 13/100000
+Case 2 lower margins in millionths [11702, 836, 588]
+Blocks 19 steps 295 width 15764 B 17214288/419 strict covers 94
+Minimum X - P(3r/M) rounded down to 1e-12: 7417266908 units, w,W = 15608 15764
+Deficit threshold 1/20000
+Case 3 lower margins in millionths [11152, 1183, 1182]
+Blocks 15 steps 229 width 15940 B 482185/12 strict covers 95
+Minimum X - P(3r/M) rounded down to 1e-12: 7777764551 units, w,W = 15782 15940
+Deficit threshold 0
+Power comparisons 9940 exact fallbacks 0
+All finite inequalities passed.

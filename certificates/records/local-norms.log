@@ -1,0 +1,12 @@
+[  0.953s] reconstructed W fd3911258c368e761263cfd929bdee9ee79d534495321c91e4ced1749e307945
+[  0.953s] W physical insertion error < 1e-22, sites 1
+[  0.953s] W physical insertion error < 1e-22, sites 2
+[  1.758s] 25 physical eigenvectors, two-site endpoint sectors 79 magnetic rows checked individually 869
+[  3.046s] PASS W rounded T <= 101/100 22 positive-definiteness tests, scaled relative dominance lower /1e6 999999 999999
+[ 11.061s] PASS W rounded abs(Y) <= 26/25 22 positive-definiteness tests, scaled relative dominance lower /1e6 999999 999999
+[ 19.339s] PASS W rounded Y^2 <= 21/5 22 positive-definiteness tests, scaled relative dominance lower /1e6 999999 999999
+[ 19.344s] PASS W/DW unrounded local bounds 1.011, 1.041, 4.201
+[ 20.410s] PASS exact G T <= 101/100 22 positive-definiteness tests, scaled relative dominance lower /1e6 999999 999999
+[ 25.350s] PASS exact G abs(Y) <= 26/25 22 positive-definiteness tests, scaled relative dominance lower /1e6 999999 999999
+[ 30.614s] PASS exact G Y^2 <= 21/5 22 positive-definiteness tests, scaled relative dominance lower /1e6 999999 999999
+[ 30.617s] PASS exact G local bounds 1.01, 1.04, 4.2, max KiB 80868

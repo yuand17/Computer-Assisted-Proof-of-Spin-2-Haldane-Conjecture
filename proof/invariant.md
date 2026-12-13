@@ -1,6 +1,6 @@
 # A single invariant for the entire length tail
 
-This is the continuation used in the [standalone recursion proof](../lean/recursion/README.md). It applies up to $q=0.1$, while the [shorter proof](tail.md) in the paper starts at $q=0.001$. Both use the [thermal and spatial power sums](propagation.md), simplicity of the two leading weights, and at least three copies of the largest excited weight in each direction.
+This is the continuation used in the [Lean tail argument](../lean/Haldane/Potential.lean). It applies up to $q=0.1$, while the [shorter proof](tail.md) in the paper starts at $q=0.001$. Both use the [thermal and spatial power sums](propagation.md). After one largest weight is removed, the largest remaining weight occurs at least three times in each direction.
 
 For $P(q)=(1+q^2/3)/(1+q)^2$ take $Q$ to be its inverse on $0\le q\le3$. Suppose at a width $w\ge2000$ even and inverse temperature $B>0$ one has
 

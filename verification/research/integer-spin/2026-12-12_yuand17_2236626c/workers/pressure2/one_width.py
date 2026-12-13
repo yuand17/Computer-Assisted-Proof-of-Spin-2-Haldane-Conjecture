@@ -88,6 +88,7 @@ def seam():
     a,b,c=sorted(neutral[0])
     assert a[1]<b[0] and b[1]<c[0]
     # Use E_m >= E_0+2m^2/8 at zero twist and spin nesting.
+    assert a[0]+F(1,4)>a[1]
     assert a[0]+1>b[1] and a[0]+F(9,4)>c[1]
     f=0
     tail=ex(-8*(8*K+CUT))[1]

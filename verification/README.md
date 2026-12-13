@@ -1,6 +1,6 @@
 # Reproducing the finite checks
 
-The [English manuscript](../paper/spin2-en.pdf) separates the matrix computations from the inequalities that use their outputs. This directory contains the extracted [computational supplement](../paper/spin2-verification.zip) cited in Appendix B. The original [instructions](README.txt) and [SHA-256 manifest](SHA256SUMS) accompany the files.
+The [English manuscript](../paper/spin2-en.pdf) separates the matrix computations from the inequalities that use their outputs. This directory contains the extracted [computational supplement](../paper/spin2-verification.zip) cited in Appendix B. For an independent reconstruction of the four inequalities from trial data and candidate vectors, use the [CPU checker](../certificates/README.md).
 
 ## Check the recorded bounds
 
@@ -28,7 +28,7 @@ At length 146 the initial interval straddled zero at the outgoing endpoint. The 
 | [A](research/integer-spin/2026-12-12_LWKJJONAK_c858e61a/logs/medium_cone.log) | Keep all 37 blocks and tighten the insertion bounds | 1410848 | 866486 |
 | [B](research/integer-spin/2026-12-12_LWKJJONAK_c858e61a/logs/medium_refined.log) | Keep the original bounds and remeasure two blocks | 873765 | 331432 |
 
-Both A and B must pass all 31 pairs of endpoint tests. They share 35 blocks and are evaluated separately. The [Lean certificate](../lean/code/SpinTables.lean) encodes the same rows. A separate [Rust calculation](research/integer-spin/2026-12-12_LWKJJONAK_c858e61a/check_rate.rs) checks the finite iteration.
+Both A and B must pass all 31 pairs of endpoint tests. They share 35 blocks and are evaluated separately. The [Lean proof](../lean/SpinTwoRing.lean) takes the resulting energy and trace bounds into the uniform-gap argument. A separate [Rust calculation](research/integer-spin/2026-12-12_LWKJJONAK_c858e61a/check_rate.rs) checks the finite iteration.
 
 ## Regenerate the matrices on Linux
 
@@ -52,4 +52,6 @@ The repository also includes [small_moments.py](research/integer-spin/2026-12-12
 
 The original names correspond to the three sets of data cited in the paper. [ROUND](research/integer-spin/2026-12-12_yuand17_2236626c/) holds the main computation, [REPLICA](research/integer-spin/2026-12-12_LWKJJONAK_c858e61a/) contains the second run using shared matrix routines and [AUDIT](research/integer-spin/2026-12-12_yuand17_357536b6/) contains the independent scalar calculation.
 
-The signed-integer remeasurement covers 42 block labels and 38 exterior responses. The recorded comparisons and the additional checks of the 146-site case use results of completed jobs. The interrupted extra reconstruction contributed no inputs. Regenerating all large matrices with an independently written implementation remains open.
+The reference reconstruction checked 42 labels (41 nonempty blocks) and 38 exterior responses. The [independent calculation](../certificates/METHODS.md) uses a second implementation of the matrix measurements and verifies all 66 energy endpoints. See the [energy intervals](../certificates/records/endpoints.json) and [thermal-trace bounds](../certificates/records/thermal-trace.log).
+
+At zero twist the three comparisons in [one_width.py](research/integer-spin/2026-12-12_yuand17_2236626c/workers/pressure2/one_width.py#L86-L93) exclude low levels from the higher magnetizations. The charge-one comparison $a_-+1/4>a_+$ has margin $0.249991744$. The independent checker also sums every magnetization directly.

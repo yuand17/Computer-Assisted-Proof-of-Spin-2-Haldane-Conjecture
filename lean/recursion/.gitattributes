@@ -1,8 +1,0 @@
-/Haldane.lean text eol=lf
-/Check.lean text eol=lf
-/Haldane/**/*.lean text eol=lf
-/lean-toolchain text eol=lf
-/lakefile.toml text eol=lf
-/lake-manifest.json text eol=lf
-/tools/generate.py text eol=lf
-/evidence/* text eol=lf

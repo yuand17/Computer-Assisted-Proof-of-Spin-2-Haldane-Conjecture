@@ -1,0 +1,38 @@
+integer kernel comparisons 28 deliberate rejections 42
+auxiliary trace and squared trace matched c 0 seconds 5.57
+auxiliary trace and squared trace matched c 1 seconds 9.12
+auxiliary trace and squared trace matched c 2 seconds 23.03
+physical five angles matched m -16 seconds 23.2
+physical five angles matched m -15 seconds 23.27
+physical five angles matched m -14 seconds 23.34
+physical five angles matched m -13 seconds 23.43
+physical five angles matched m -12 seconds 23.54
+physical five angles matched m -11 seconds 23.72
+physical five angles matched m -10 seconds 24.02
+physical five angles matched m -9 seconds 24.58
+physical five angles matched m -8 seconds 25.5
+physical five angles matched m -7 seconds 27.08
+physical five angles matched m -6 seconds 29.35
+physical five angles matched m -5 seconds 32.73
+physical five angles matched m -4 seconds 37.21
+physical five angles matched m -3 seconds 42.67
+physical five angles matched m -2 seconds 49.31
+physical five angles matched m -1 seconds 56.54
+physical five angles matched m 0 seconds 63.77
+physical five angles matched m 1 seconds 70.99
+physical five angles matched m 2 seconds 77.59
+physical five angles matched m 3 seconds 83.09
+physical five angles matched m 4 seconds 87.49
+physical five angles matched m 5 seconds 90.86
+physical five angles matched m 6 seconds 93.1
+physical five angles matched m 7 seconds 94.59
+physical five angles matched m 8 seconds 95.54
+physical five angles matched m 9 seconds 96.07
+physical five angles matched m 10 seconds 96.36
+physical five angles matched m 11 seconds 96.54
+physical five angles matched m 12 seconds 96.65
+physical five angles matched m 13 seconds 96.74
+physical five angles matched m 14 seconds 96.82
+physical five angles matched m 15 seconds 96.89
+physical five angles matched m 16 seconds 96.95
+PASS matrix hashes and raw Tr H, Tr(H^2) for all 1313 blocks grouped by spin or charge

@@ -1,9 +1,23 @@
 * text=auto eol=lf
 *.pdf binary
 *.zip binary
-# The supplement includes files with mixed line endings. Preserve all recorded hashes.
+*.npz binary
+*.gz binary
+# Keep hashed inputs and archived measurements unchanged across platforms.
 /verification/** -text
+/certificates/** -text
 /paper/*.tex -text
-/lean/code/** -text
-/lean/results/** -text
 /proof/records/** -text
+/lean/audit/** -text
+# Preserve the terminal newlines in the checksum-pinned checker sources.
+/certificates/full_check.py whitespace=-blank-at-eof
+/certificates/Transfer/assemble.py whitespace=-blank-at-eof
+/certificates/Transfer/batch.py whitespace=-blank-at-eof
+/certificates/Transfer/cpu_dense.py whitespace=-blank-at-eof
+/certificates/Transfer/dense.py whitespace=-blank-at-eof
+/certificates/Transfer/engine.py whitespace=-blank-at-eof
+/certificates/Transfer/fixed.cpp whitespace=-blank-at-eof
+/certificates/Transfer/middle.py whitespace=-blank-at-eof
+/certificates/Transfer/reduced.py whitespace=-blank-at-eof
+/certificates/Transfer/response.py whitespace=-blank-at-eof
+/certificates/Upper/check_upper.py whitespace=-blank-at-eof

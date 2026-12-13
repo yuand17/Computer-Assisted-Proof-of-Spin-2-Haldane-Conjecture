@@ -1,0 +1,13 @@
+M=0 full dimension=856945 nonzeros=12255745 maximum_unweighted_row=320 threads=6
+iteration=100 ceil(1e8*max_i((C'u)_i/u_i))=17767807305
+iteration=200 ceil(1e8*max_i((C'u)_i/u_i))=17615969530
+iteration=300 ceil(1e8*max_i((C'u)_i/u_i))=17594862722
+iteration=400 ceil(1e8*max_i((C'u)_i/u_i))=17590767427
+iteration=500 ceil(1e8*max_i((C'u)_i/u_i))=17589916542
+iteration=600 ceil(1e8*max_i((C'u)_i/u_i))=17589737221
+iteration=700 ceil(1e8*max_i((C'u)_i/u_i))=17589699317
+iteration=800 ceil(1e8*max_i((C'u)_i/u_i))=17589691300
+iteration=900 ceil(1e8*max_i((C'u)_i/u_i))=17589689604
+iteration=1000 ceil(1e8*max_i((C'u)_i/u_i))=17589689245
+iteration=1050 ceil(1e8*max_i((C'u)_i/u_i))=17589689193
+PASS rho(80I-2h_10) <= 175.89689197 < 175.9, E_0(10)/J > -47.950

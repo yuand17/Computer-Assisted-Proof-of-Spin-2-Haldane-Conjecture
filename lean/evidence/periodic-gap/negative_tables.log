@@ -1,0 +1,4 @@
+Rejected: cap for the first branch below exp(-z) | assert high(-z) <= Q(cap,M) and Q(beta,M) <= low(-z/6200)
+Rejected: terminal rank inconsistent with the last block | assert point == final and point[0] >= 2000
+Rejected: insufficient cutoff at the last wide interval | assert gap > 0
+Rejected: unattainable cross bound at the first step | assert Q(X,M) <= Q(k,b)*(1 + Q(u*g, M*M)*Q(a,g))

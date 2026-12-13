@@ -1,0 +1,37 @@
+'IndependentAudit.ring_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IndependentAudit.rank_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IndependentAudit.partition_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IndependentAudit.fixed_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IndependentAudit.density_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IndependentAudit.relay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IndependentAudit.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IndependentAudit.last_two_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IndependentAudit.audit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exported theorem count 43708
+Exported axioms Classical.choice Quot.sound propext
+Endpoint IndependentAudit.density_mono present
+Endpoint IndependentAudit.fixed_floor present
+Endpoint IndependentAudit.last_two_steps present
+Endpoint IndependentAudit.partition_eq present
+Endpoint IndependentAudit.rank_count present
+Endpoint IndependentAudit.relay present
+Endpoint IndependentAudit.ring_entry present
+Endpoint IndependentAudit.upper present
+Earlier result present: Haldane.Model.physical_order
+Earlier result present: Haldane.Model.spatial_spectrum
+Earlier result present: Haldane.Model.space_trace
+Absent from the pre-certificate export: Haldane.Cert.finite_cases Haldane.Model.periodic_gap Haldane.Model.uniform_full_gap Haldane.SpinTwo.gap_from_four_bounds Haldane.SpinTwo.periodic_gap Haldane.start_cases Haldane.uniform_margin IndependentAudit.audit SpinTwoRing.periodic_gap
+Checked 58125 declarations with no errors
+Exported theorem count 44154
+Exported axioms Classical.choice Quot.sound propext
+Endpoint IndependentAudit.audit present
+Endpoint IndependentAudit.density_mono present
+Endpoint IndependentAudit.fixed_floor present
+Endpoint IndependentAudit.last_two_steps present
+Endpoint IndependentAudit.partition_eq present
+Endpoint IndependentAudit.rank_count present
+Endpoint IndependentAudit.relay present
+Endpoint IndependentAudit.ring_entry present
+Endpoint IndependentAudit.upper present
+Checked 58673 declarations with no errors
+Independent audit completed.

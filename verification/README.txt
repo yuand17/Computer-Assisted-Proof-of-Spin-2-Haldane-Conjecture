@@ -1,11 +1,13 @@
 The periodic spin-two Haldane gap
-Computational supplement for local verification, 12 December 2026
-Source revision 9b4c248bb9790e31865eb2ad7372a352c33224f2
+Computational supplement, 13 December 2026
 
-The files under research/ are unmodified Git blobs from this revision. The
-directory identifiers are preserved because the programs resolve related
-inputs by relative path. This separate package retains repository identifiers
-and is intended for local review. It is not an anonymized submission file.
+The calculations use the same inputs as the 12 December version.
+The eight-site checker now tests the zero-twist charge-one inequality
+a_- + 1/4 > a_+ explicitly, alongside the charge-two and charge-three
+comparisons. The certified margin is 0.249991744.
+
+Keep the directories together. The programs locate trial tensors and
+measurement records by relative path.
 
 1. Quick checks
 

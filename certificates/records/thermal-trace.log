@@ -1,0 +1,16 @@
+family a blocks 63 dimension sum 67399 rank sum 728 maximum n 4583 min omitted lower 5.0926868999367016 maximum sum of squared residual units 198910 maximum defect 0.0006638043533896
+family p blocks 1250 dimension sum 1953125 rank sum 55 maximum n 4783 min omitted lower -35.4818136023563709 maximum sum of squared residual units 2608670 maximum defect 0.0018136023474922
+auxiliary 0 dimension 18769 reduced roots 180 selected including spin 810 M [2.0629768812601414, 2.0629768845609809]
+auxiliary 1 dimension 93845 reduced roots 232 selected including spin 1050 M [2.0965345572016998, 2.0965345605565494]
+auxiliary 2 dimension 469225 reduced roots 316 selected including spin 1498 M [2.1308379998584710, 2.1308380032697989]
+direct angle 0 low counts {-2: 1, -1: 2, 0: 3, 1: 2, 2: 1} total 9 F8 [32.8689442681557577, 32.8693362622716023]
+direct angle 6 low counts {-2: 1, -1: 2, 0: 3, 1: 2, 2: 1} total 9 F8 [5.2612435862967049, 5.2616355362402283]
+direct angle 10 low counts {-2: 1, -1: 4, 0: 3, 1: 4, 2: 1} total 13 F8 [0.6090680083608514, 0.6094599468473202]
+direct angle 12 low counts {-2: 1, -1: 4, 0: 3, 1: 4, 2: 1} total 13 F8 [0.2912167647935699, 0.2916087027714767]
+direct angle 15 low counts {-1: 4, 0: 3, 1: 4} total 11 F8 [0.1931148387790345, 0.1935067786067650]
+direct A8 <= 1.9100011291076657
+character residues and transverse norm sqrt(22) checked
+signed quadratic form <= -12984843/25000000000000 scalar trace <= 56.8349880253595449
+imaginary twist factors <= 0.9867949393301252 0.0025457414554061
+denominator >= 0.8467787052832693 F224(8) <= 67.1190568099451380 slack >= 0.1809431900548620
+PASS all 1250 physical and 63 auxiliary measurement records
