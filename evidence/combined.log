@@ -1,0 +1,108 @@
+Sun Dec 13 12:23:19 UTC 2026
+spin2-120000-lean.zip 176 files 335630 bytes 4d80c0a4008f070f3b00c4741d9f7c0b93142e6ecab78f01d8737e0becaaf5c0
+spin2-120000-physics.zip 3 files 110512 bytes ebbe7e3f001b5c48a5b8ea9653a20da67676fb6de5aa6643e4f93c5f1c8453e7
+Magnetic coefficients verified up to virtual spin 7
+10-site lower bound -47.95 checked at iteration 480
+D, dimension, represented, maximum panel height 111 12321 5049 201
+Elapsed 2.702
+N 12 outgoing deficit 174/625 sign margins x 10^12 16405479371 504082729
+N 14 outgoing deficit 1169/5000 sign margins x 10^12 13605844044 370293921
+N 16 outgoing deficit 1257/6250 sign margins x 10^12 9826326400 400202667
+N 18 outgoing deficit 4383/25000 sign margins x 10^12 6949791404 345515144
+N 20 outgoing deficit 31/200 sign margins x 10^12 4895019666 274096381
+N 24 outgoing deficit 159/1250 sign margins x 10^12 1292922755 198098718
+N 28 outgoing deficit 679/6250 sign margins x 10^12 913250814 181983815
+N 32 outgoing deficit 58/625 sign margins x 10^12 612753540 127824590
+N 36 outgoing deficit 513/6250 sign margins x 10^12 316216646 33562309
+D, dimension, represented, maximum panel height 280 78400 1058 355
+Elapsed 4.304
+N 42 outgoing deficit 63/1000 sign margins x 10^12 134858204 91188140
+N 48 outgoing deficit 159/3125 sign margins x 10^12 440628391 55207104
+N 56 outgoing deficit 497/12500 sign margins x 10^12 264895835 35677063
+N 64 outgoing deficit 102/3125 sign margins x 10^12 187064702 22694668
+N 74 outgoing deficit 13431/500000 sign margins x 10^12 76348662 11995359
+N 80 outgoing deficit 31/1250 sign margins x 10^12 48065443 11293527
+D, dimension, represented, maximum panel height 500 250000 458 403
+Elapsed 5.643
+N 96 outgoing deficit 204/15625 sign margins x 10^12 43854410 8390671
+N 120 outgoing deficit 99/12500 sign margins x 10^12 56742934 5090289
+N 160 outgoing deficit 31/6250 sign margins x 10^12 13433085 1736110
+Dominant mode: lambda > 9999/10000, f < -1/10^10
+N 4736: Y/(N*lambda^(N-2)) < -1/10^10 + 1/10^13 < 0
+D, dimension, represented, maximum panel height 1357 1841449 154 724
+Elapsed 19.451
+N 240 outgoing deficit 21/31250 sign margins x 10^12 8395613 1300439
+N 296 outgoing deficit 1/4440 sign margins x 10^12 3702437 109060
+Verified all 40 signs with margins above 1/10^8
+A6 upper in millionths 1868769 auxiliary negative margin in millionths 19
+Thermal cap in millionths, rounded up: 4790818262
+Numerical inputs match the shift, lengths, temperature and thresholds.
+{"K": "595156027/125000000", "heat": {"n": 296, "t": "23/4", "upper": "4800"}, "hi4736": "0", "lo296": "-1/4440"}
+Source hashes match.
+Lean (version 4.36.0-rc1, x86_64-unknown-linux-gnu, commit c9afcddf514a6772bd4d649f7cfc04eff0b9f15e, Release)
+Build completed successfully (6558 jobs).
+SpinTwoRing.periodic_gap {J : ℝ} (hJ : 0 < J) (heat : SpinTwoRing.F 296 (23 / 4) ≤ 4800)
+  (lo296 : -1 / 4440 ≤ SpinTwoRing.x 296) (hi4736 : SpinTwoRing.x 4736 ≤ 0) :
+  J / 120000 < sInf ((fun n => SpinTwoRing.E J n 1 - SpinTwoRing.E J n 0) '' {n | 4 ≤ n ∧ Even n})
+SpinTwoRing.uniform_even {J : ℝ} (hJ : 0 < J) (heat : SpinTwoRing.F 296 (23 / 4) ≤ 4800)
+  (lo296 : -1 / 4440 ≤ SpinTwoRing.x 296) (hi4736 : SpinTwoRing.x 4736 ≤ 0) :
+  ∃ c, J / 120000 < c ∧ ∀ (n : ℕ), 4 ≤ n → Even n → c ≤ SpinTwoRing.E J n 1 - SpinTwoRing.E J n 0
+SpinTwoRing.even_liminf {J : ℝ} (hJ : 0 < J) (heat : SpinTwoRing.F 296 (23 / 4) ≤ 4800)
+  (lo296 : -1 / 4440 ≤ SpinTwoRing.x 296) (hi4736 : SpinTwoRing.x 4736 ≤ 0) :
+  have Δ := Filter.liminf (fun k => SpinTwoRing.E J (2 * k + 4) 1 - SpinTwoRing.E J (2 * k + 4) 0) Filter.atTop;
+  J / 120000 < Δ ∧ Δ ≤ 2 * J
+SpinTwoRing.size_bounds {J : ℝ} (hJ : 0 < J) {n : ℕ} (hn : 4 ≤ n ∧ Even n) :
+  0 ≤ SpinTwoRing.E J n 1 - SpinTwoRing.E J n 0 ∧ SpinTwoRing.E J n 1 - SpinTwoRing.E J n 0 ≤ 2 * J
+Haldane.Model.periodic_gap {J : ℝ} (hJ : 0 < J) (heat : SpinTwo.shiftedTrace 1 (levels model) 296 (23 / 4) ≤ 4800)
+  (lo296 : -1 / 4440 ≤ levels model 296 0 + 296 * SpinTwo.K) (hi4736 : levels model 4736 0 + 4736 * SpinTwo.K ≤ 0) :
+  J / 120000 < sInf ((fun n => physicalLevels model J n 1 - physicalLevels model J n 0) '' {n | 4 ≤ n ∧ Even n})
+Haldane.Model.uniform_full_gap {J : ℝ} (hJ : 0 < J)
+  (heat : Real.exp (-(23 / 4) * (296 * SpinTwo.K)) * model.partitionFunction 296 (23 / 4) ≤ 4800)
+  (lo296 : -1 / 4440 ≤ levels model 296 0 + 296 * SpinTwo.K) (hi4736 : levels model 4736 0 + 4736 * SpinTwo.K ≤ 0) :
+  ∃ c,
+    J / 120000 < c ∧
+      ∀ (n : ℕ),
+        4 ≤ n → Even n → ∃ g, ∀ (i : Fin n → Fin 5), i ≠ g → J * model.spectrum n g + c < J * model.spectrum n i
+Haldane.Model.hamiltonian_sum (L : ℕ) : model.hamiltonian L = ∑ j, CertifiedGaps.bondOp j ((finRotate L) j) exchange
+Haldane.Model.physical_order : SpinTwo.PhysicalOrder 1 (levels model)
+Haldane.Model.spatial_spectrum (t : ℝ) (ht : 0 < t) :
+  ∃ u, RankedLimit (fun n => model.partitionFunction n t) u ∧ TripleRank u
+Haldane.Model.space_trace : Nonempty (SpinTwo.SpaceTrace 1 (levels model))
+'SpinTwoRing.periodic_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Haldane.Model.periodic_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Haldane.Model.uniform_full_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Haldane.Model.hamiltonian_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Haldane.Model.casimir' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Haldane.Model.comm_xy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Haldane.Model.comm_yz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Haldane.Model.comm_zx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Haldane.Model.physical_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Haldane.Model.spatial_transfer_triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Haldane.Model.checkerboard_ranks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Haldane.Model.timeTrace_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Haldane.Model.spatial_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Haldane.Model.space_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Haldane.SpinTwo.gap_from_three_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Haldane.finite_to_infinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Haldane.Ready.advance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Haldane.Cert.terminal_of_inputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinTwoRing.even_liminf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinTwoRing.size_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Haldane.Model.spin_trial_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinTwoRing.uniform_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build, concrete statements and axiom checks passed.
+PASS: three external numerical checks and the Lean implication.
+	User time (seconds): 46.15
+	System time (seconds): 3.20
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:48.34
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 3417576
+	Average resident set size (kbytes): 0
+	Swaps: 0
+	Page size (bytes): 4096
+	Exit status: 0
+Sun Dec 13 12:24:07 UTC 2026

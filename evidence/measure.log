@@ -1,0 +1,69 @@
+Sun Dec 13 12:01:14 UTC 2026
+Magnetic coefficients verified up to virtual spin 7
+10-site lower bound -47.95 checked at iteration 480
+D, dimension, represented, maximum panel height 111 12321 5049 201
+Elapsed 2.484
+N 12 outgoing deficit 174/625 sign margins x 10^12 16405479371 504082729
+N 14 outgoing deficit 1169/5000 sign margins x 10^12 13605844044 370293921
+N 16 outgoing deficit 1257/6250 sign margins x 10^12 9826326400 400202667
+N 18 outgoing deficit 4383/25000 sign margins x 10^12 6949791404 345515144
+N 20 outgoing deficit 31/200 sign margins x 10^12 4895019666 274096381
+N 24 outgoing deficit 159/1250 sign margins x 10^12 1292922755 198098718
+N 28 outgoing deficit 679/6250 sign margins x 10^12 913250814 181983815
+N 32 outgoing deficit 58/625 sign margins x 10^12 612753540 127824590
+N 36 outgoing deficit 513/6250 sign margins x 10^12 316216646 33562309
+D, dimension, represented, maximum panel height 280 78400 1058 355
+Elapsed 3.852
+N 42 outgoing deficit 63/1000 sign margins x 10^12 134858204 91188140
+N 48 outgoing deficit 159/3125 sign margins x 10^12 440628391 55207104
+N 56 outgoing deficit 497/12500 sign margins x 10^12 264895835 35677063
+N 64 outgoing deficit 102/3125 sign margins x 10^12 187064702 22694668
+N 74 outgoing deficit 13431/500000 sign margins x 10^12 76348662 11995359
+N 80 outgoing deficit 31/1250 sign margins x 10^12 48065443 11293527
+D, dimension, represented, maximum panel height 500 250000 458 403
+Elapsed 4.874
+N 96 outgoing deficit 204/15625 sign margins x 10^12 43854410 8390671
+N 120 outgoing deficit 99/12500 sign margins x 10^12 56742934 5090289
+N 160 outgoing deficit 31/6250 sign margins x 10^12 13433085 1736110
+Dominant mode: lambda > 9999/10000, f < -1/10^10
+N 4736: Y/(N*lambda^(N-2)) < -1/10^10 + 1/10^13 < 0
+D, dimension, represented, maximum panel height 1357 1841449 154 724
+Elapsed 16.415
+N 240 outgoing deficit 21/31250 sign margins x 10^12 8395613 1300439
+N 296 outgoing deficit 1/4440 sign margins x 10^12 3702437 109060
+Verified all 40 signs with margins above 1/10^8
+A6 upper in millionths 1868769 auxiliary negative margin in millionths 19
+Thermal cap in millionths, rounded up: 4790818262
+Branch: starting width, joint steps, terminal width, terminal time 296 102 12574 226332/5
+Branch: starting width, joint steps, terminal width, terminal time 592 73 9754 419422/15
+Branch: starting width, joint steps, terminal width, terminal time 1184 63 12136 1796128/55
+Branch: starting width, joint steps, terminal width, terminal time 2368 54 16712 306698624/7105
+Checks completed in seconds 37.709
+{"interval": ["1/120000", "293746643/500000000"]}
+	User time (seconds): 36.98
+	System time (seconds): 1.07
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:38.07
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 468944
+	Average resident set size (kbytes): 0
+	Swaps: 0
+	Page size (bytes): 4096
+	Exit status: 0
+	User time (seconds): 36.98
+	System time (seconds): 1.08
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:38.08
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 468944
+	Average resident set size (kbytes): 0
+	Swaps: 0
+	Page size (bytes): 4096
+	Exit status: 0
+Sun Dec 13 12:01:52 UTC 2026

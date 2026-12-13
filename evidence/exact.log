@@ -1,0 +1,294 @@
+Sun Dec 13 12:22:03 UTC 2026
+4d80c0a4008f070f3b00c4741d9f7c0b93142e6ecab78f01d8737e0becaaf5c0  dist/spin2-120000-lean.zip
+mathlib 807d3836b165983210ee2ecf3cd28f239436949c
+plausible c2d7840c65673533e15b499f25beecdc6227f7d8
+LeanSearchClient 9d39f9bb0c30aa2f6200808805ff16e6ce950890
+importGraph b3cc36c295aa5e3e3c0197b09a6556298e710447
+proofwidgets 17137fad38a2cc782ff00b323a13c3a991d085ab
+aesop cbdde3aa2665915fb286c48bcd4cdf885c629511
+Qq 6d26f8bb4b2bb78f929ad160feac508866821316
+batteries 4453b52d2468f4c346a8711d728c0742e7483c9b
+Cli 34d2efffcb6dc8d5f3537cf6a7f88bfaa999ec49
+All dependency revisions matched. Decompressing the mathlib cache.
+✔ [5/62] Built Cache.Cli (270ms)
+✔ [7/62] Built Cache.Lean (318ms)
+✔ [9/62] Built Cache.Env (305ms)
+✔ [11/62] Built Cache.Cli:c.o (141ms)
+✔ [12/62] Built Cache.Lean:c.o (179ms)
+✔ [13/62] Built Cache.Env:c.o (169ms)
+✔ [14/62] Built Cache.Infra (402ms)
+✔ [16/62] Built Batteries.Tactic.OpenPrivate (932ms)
+✔ [18/62] Built Cache.Infra:c.o (233ms)
+✔ [19/62] Built Cache.Location (452ms)
+✔ [21/62] Built Cache.Location:c.o (251ms)
+✔ [22/62] Built Batteries.Tactic.OpenPrivate:c.o (1.1s)
+✔ [23/62] Built Cache.IO (1.7s)
+✔ [25/62] Built Cache.Hashing (687ms)
+✔ [27/62] Built Cache.Hashing:c.o (652ms)
+✔ [28/62] Built Cache.IO:c.o (1.6s)
+✔ [29/62] Built Cache.Requests (2.7s)
+✔ [31/62] Built Cache.Marker (376ms)
+✔ [33/62] Built Cache.Marker:c.o (210ms)
+✔ [34/62] Built Cache.Upload.Curl (346ms)
+✔ [36/62] Built Cache.Upload.Rclone (447ms)
+✔ [38/62] Built Cache.Query (512ms)
+✔ [40/62] Built Cache.Upload.Curl:c.o (199ms)
+✔ [41/62] Built Cache.Upload.Azure (370ms)
+✔ [43/62] Built Cache.Upload.Rclone:c.o (257ms)
+✔ [44/62] Built Cache.Query:c.o (283ms)
+✔ [45/62] Built Cache.Upload.S3 (427ms)
+✔ [47/62] Built Cache.Upload.Azure:c.o (154ms)
+✔ [48/62] Built Cache.Warning (455ms)
+✔ [50/62] Built Cache.Upload.Defs (326ms)
+✔ [52/62] Built Cache.Upload.S3:c.o (293ms)
+✔ [53/62] Built Cache.Warning:c.o (328ms)
+✔ [54/62] Built Cache.Upload.Defs:c.o (161ms)
+✔ [55/62] Built Cache.Upload (294ms)
+✔ [57/62] Built Cache.Upload:c.o (120ms)
+✔ [58/62] Built Cache.Requests:c.o (2.6s)
+✔ [59/62] Built Cache.Main (893ms)
+✔ [61/62] Built Cache.Main:c.o (995ms)
+✔ [62/62] Built cache:exe (898ms)
+Current branch: HEAD
+Using cache from origin: (some leanprover-community/mathlib4)
+Decompressing 3103 already-cached file(s)
+No files to download
+Decompressed 3103 already-cached file(s)
+Completed successfully in 5186 ms!
+Sun Dec 13 12:22:26 UTC 2026
+Cgroup memory limit 12884901888
+✔ [6121/6309] Built Haldane.Basic (2.1s)
+✔ [6123/6309] Built CertifiedGaps.Transfer.PiTensor (2.4s)
+✔ [6124/6309] Built Haldane.Model.SpinPerron (3.2s)
+✔ [6125/6309] Built Haldane.Model.SpinThree (3.8s)
+✔ [6126/6309] Built CertifiedGaps.Transfer.ProductLimit (4.4s)
+✔ [6127/6309] Built Haldane.Model.StableFour (3.7s)
+✔ [6128/6309] Built Haldane.Model.StableGates (4.2s)
+✔ [6129/6309] Built Haldane.Model.StableProduct (4.7s)
+✔ [6130/6309] Built Haldane.Model.MinorSpectral (4.3s)
+✔ [6131/6309] Built Haldane.Model.MinorHessian (4.4s)
+✔ [6134/6317] Built Haldane.Model.MinorBinet (2.8s)
+✔ [6143/6317] Built Haldane.Model.MinorExchange (3.2s)
+✔ [6144/6321] Built Haldane.Seeds (2.6s)
+✔ [6147/6321] Built Haldane.Monotone (3.5s)
+✔ [6149/6321] Built Haldane.Model.StablePair (2.6s)
+✔ [6151/6321] Built CertifiedGaps.PurityCriterion (12s)
+✔ [6153/6321] Built Haldane.Law (3.5s)
+✔ [6154/6321] Built CertifiedGaps.Ring.Hamiltonian (3.8s)
+✔ [6157/6323] Built Haldane.Bounds.TrialSectorProjection (2.6s)
+✔ [6159/6323] Built Haldane.Model.MinorOrder (2.5s)
+✔ [6161/6329] Built Haldane.Model.StableBlur (2.3s)
+✔ [6163/6329] Built Haldane.Model.StableSlice (3.2s)
+✔ [6164/6329] Built Haldane.Model.StableRayleigh (2.7s)
+✔ [6165/6329] Built CertifiedGaps.Transfer.MomentForm (3.3s)
+✔ [6166/6329] Built Haldane.StartBounds (5.6s)
+✔ [6167/6329] Built Haldane.Tangent (2.0s)
+✔ [6168/6331] Built Haldane.Axes (2.7s)
+✔ [6171/6331] Built Haldane.Inverse (2.9s)
+✔ [6173/6331] Built CertifiedGaps.Chain (4.2s)
+✔ [6179/6337] Built Haldane.Model.SpinBlocks (2.5s)
+✔ [6181/6337] Built CertifiedGaps.Ring.Model (2.5s)
+✔ [6182/6337] Built Haldane.Bounds.TrialSectorLadder (2.5s)
+✔ [6183/6337] Built Haldane.Model.StableUnit (2.3s)
+✔ [6185/6339] Built Haldane.Model.StableGateSymbols (3.2s)
+✔ [6186/6339] Built Haldane.Model.StableMinor (2.2s)
+✔ [6190/6339] Built Haldane.Model.FieldSVD (3.6s)
+✔ [6191/6345] Built Haldane.Corner (2.5s)
+✔ [6195/6345] Built Haldane.Damping (2.4s)
+✔ [6196/6345] Built Haldane.Spectra (2.8s)
+✔ [6197/6345] Built CertifiedGaps.ChainCheck (2.3s)
+✔ [6198/6345] Built Haldane.Moments (2.2s)
+✔ [6201/6345] Built Haldane.Model.FieldMin (2.3s)
+✔ [6204/6345] Built CertifiedGaps.Ring.Conjugation (2.9s)
+✔ [6206/6345] Built Haldane.Model.StableMul (2.0s)
+✔ [6207/6345] Built CertifiedGaps.Ring.Transfer (3.4s)
+✔ [6211/6345] Built Haldane.Model.StrandGate (2.6s)
+✔ [6212/6345] Built Haldane.Model.MinorStable (2.7s)
+✔ [6213/6345] Built Haldane.Model.StableEmbedding (3.4s)
+✔ [6214/6345] Built Haldane.IntegerTests (2.2s)
+✔ [6219/6345] Built CertifiedGaps.Ring.Variational (2.3s)
+✔ [6221/6345] Built Haldane.SpinTwo (2.2s)
+✔ [6222/6345] Built Haldane.Pressure (2.7s)
+✔ [6224/6345] Built Haldane.Direct (2.3s)
+✔ [6225/6345] Built Haldane.Crossing (2.4s)
+✔ [6229/6355] Built Haldane.Model.FieldSplit (2.9s)
+✔ [6231/6355] Built CertifiedGaps.Ring.Gap (3.3s)
+✔ [6232/6355] Built Haldane.Roots (2.4s)
+✔ [6235/6355] Built Haldane.Schedule (2.0s)
+✔ [6236/6355] Built Haldane.Model.StableEuler (2.8s)
+✔ [6237/6355] Built Haldane.Interpolation (2.1s)
+✔ [6241/6355] Built Haldane.Model.FieldCut (2.8s)
+✔ [6243/6355] Built Haldane.Model.Levels (3.3s)
+✔ [6244/6355] Built Haldane.Model.SpinTopRank (3.5s)
+✔ [6245/6355] Built Haldane.Factors (2.5s)
+✔ [6246/6355] Built Haldane.Chain (1.0s)
+✔ [6248/6357] Built Haldane.Aspect (2.1s)
+✔ [6252/6357] Built Haldane.Model.StableShuffle (8.7s)
+✔ [6253/6357] Built Haldane.Model.StableTrotter (3.6s)
+✔ [6254/6357] Built Haldane.Model.FieldInternal (2.7s)
+✔ [6255/6357] Built Haldane.Tail (4.0s)
+✔ [6256/6457] Built Haldane.Links (3.1s)
+✔ [6363/6467] Built Haldane.Certificates.Case4 (3.1s)
+✔ [6365/6467] Built Haldane.Certificates.Case3 (2.9s)
+✔ [6367/6473] Built Haldane.Certificates.Case2 (3.3s)
+✔ [6369/6473] Built Haldane.Certificates.Case1 (3.6s)
+✔ [6371/6489] Built Haldane.Model.MinorTransfer (3.6s)
+✔ [6373/6489] Built Haldane.Model.Checker (3.3s)
+✔ [6375/6497] Built Haldane.Model.MinorSqrt (4.3s)
+✔ [6377/6497] Built Haldane.Model.CheckerIndex (3.8s)
+✔ [6379/6497] Built Haldane.Finite (3.6s)
+✔ [6381/6503] Built Haldane.Model.TurnedPathExp (3.1s)
+✔ [6383/6515] Built Haldane.Model.StableLayerIndex (3.8s)
+✔ [6385/6531] Built Haldane.Model.MinorMaximum (3.4s)
+✔ [6387/6531] Built Haldane.Model.MinorPositive (3.1s)
+✔ [6389/6537] Built Haldane.Uniform (2.6s)
+✔ [6391/6539] Built Haldane.Model.SpaceMinorGram (2.6s)
+✔ [6393/6547] Built CertifiedGaps.Transfer.MatrixProduct (3.4s)
+✔ [6395/6547] Built Haldane.Model.StableRegroup (2.7s)
+✔ [6398/6558] Built Haldane.Model.CheckerTrace (2.9s)
+✔ [6400/6558] Built Haldane.Model.SpatialFinite (2.8s)
+✔ [6402/6558] Built Haldane.Model.MinorPerron (3.1s)
+✔ [6404/6558] Built Haldane.Model.TurnedSeries (2.3s)
+✔ [6406/6558] Built Haldane.Model.Spin (22s)
+✔ [6408/6558] Built Haldane.Model.SpatialPair (2.3s)
+✔ [6410/6558] Built Haldane.Model.TurnedSum (2.3s)
+✔ [6412/6558] Built Haldane.Model.SpatialUnique (3.0s)
+✔ [6414/6558] Built Haldane.Model.Orthogonal (2.4s)
+✔ [6416/6558] Built Haldane.Model.SpinSymmetry (2.5s)
+✔ [6418/6558] Built Haldane.Model.SpatialLimit (2.6s)
+✔ [6420/6558] Built Haldane.Model.FieldTerms (2.2s)
+✔ [6422/6558] Built Haldane.Model.LocalSum (2.9s)
+✔ [6424/6558] Built Haldane.Model.SpinTriplet (3.3s)
+✔ [6426/6558] Built Haldane.Model.FieldBasis (2.1s)
+✔ [6428/6558] Built Haldane.Model.FieldCost (2.4s)
+✔ [6430/6558] Built Haldane.Model.SpinZ (8.4s)
+✔ [6432/6558] Built Haldane.Model.FieldReflect (2.4s)
+✔ [6434/6558] Built Haldane.Model.TimeGate (2.2s)
+✔ [6436/6558] Built Haldane.Model.SpinRank (2.5s)
+✔ [6438/6558] Built Haldane.Model.SpinCharge (3.2s)
+✔ [6440/6558] Built Haldane.Model.Field (2.5s)
+✔ [6441/6558] Built Haldane.Model.TurnedBase (2.2s)
+✔ [6442/6558] Built Haldane.Model.SpinSector (2.0s)
+✔ [6445/6558] Built Haldane.Model.TurnedPath (4.3s)
+✔ [6448/6558] Built Haldane.Model.SpinPath (3.6s)
+✔ [6449/6558] Built Haldane.Model.SpinMarshall (3.9s)
+✔ [6450/6558] Built Haldane.Model.MinorStrands (3.7s)
+✔ [6454/6558] Built Haldane.Bounds.TrialSector (3.5s)
+✔ [6455/6558] Built Haldane.Model.SpinComparison (2.0s)
+✔ [6458/6558] Built Haldane.Model.TurnedWords (3.9s)
+✔ [6460/6558] Built Haldane.Model.TurnedFlip (4.1s)
+✔ [6461/6558] Built Haldane.Model.MinorLayer (3.1s)
+✔ [6462/6558] Built Haldane.Model.MinorKernel (2.4s)
+✔ [6463/6558] Built Haldane.Model.MinorProjector (2.8s)
+✔ [6467/6558] Built Haldane.Model.SpinFieldLift (2.3s)
+✔ [6470/6558] Built Haldane.Model.SpinRotate (10s)
+✔ [6472/6558] Built Haldane.Model.SpinLadder (2.7s)
+✔ [6473/6558] Built Haldane.Model.MinorReal (2.8s)
+✔ [6476/6558] Built Haldane.Model.StableTensor (2.2s)
+✔ [6477/6558] Built Haldane.Model.MinorBits (2.0s)
+✔ [6478/6558] Built Haldane.Model.StableGateForm (2.4s)
+✔ [6479/6558] Built Haldane.Model.MinorSigned (2.3s)
+✔ [6480/6558] Built Haldane.Model.SpinLayerBase (2.2s)
+✔ [6484/6558] Built Haldane.Model.SpinOrder (2.7s)
+✔ [6488/6558] Built Haldane.Model.SpaceSetup (2.2s)
+✔ [6489/6558] Built Haldane.Model.MultipletSector (2.6s)
+✔ [6490/6558] Built Haldane.Model.SpinGround (2.5s)
+✔ [6491/6558] Built Haldane.Model.SpinPairing (3.4s)
+✔ [6492/6558] Built Haldane.Model.StableProjector (2.5s)
+✔ [6493/6558] Built Haldane.Model.TimeLocal (2.9s)
+✔ [6500/6558] Built Haldane.Model.StableLayers (3.1s)
+✔ [6502/6558] Built Haldane.Model.StableReshape (2.9s)
+✔ [6503/6558] Built Haldane.Model.MinorRaising (4.3s)
+✔ [6504/6558] Built Haldane.Model.MinorSignedBond (2.5s)
+✔ [6505/6558] Built Haldane.Model.SpinField (2.3s)
+✔ [6506/6558] Built Haldane.Model.StrandPair (4.6s)
+✔ [6512/6558] Built Haldane.Model.SpaceSpin (2.4s)
+✔ [6513/6558] Built Haldane.Model.SpacePerronPath (2.5s)
+✔ [6514/6558] Built Haldane.Model.SpaceMinorBlock (2.3s)
+✔ [6518/6558] Built Haldane.Model.MultipletLadder (2.4s)
+✔ [6519/6558] Built Haldane.Model.MinorGram (2.4s)
+✔ [6522/6558] Built Haldane.Model.TimeLimit (3.2s)
+✔ [6524/6558] Built Haldane.Model.StrandExchange (2.7s)
+✔ [6526/6558] Built Haldane.Model.SpinSinglet (2.7s)
+✔ [6528/6558] Built Haldane.Model.SpacePerron (2.8s)
+✔ [6530/6558] Built Haldane.Model.SpaceMinorKernel (2.9s)
+✔ [6532/6558] Built Haldane.Model.SpaceVectors (2.8s)
+✔ [6534/6558] Built Haldane.Model.Multiplet (2.8s)
+✔ [6536/6558] Built Haldane.Model.MinorPhysical (2.4s)
+✔ [6538/6558] Built Haldane.Model.Upper (2.4s)
+✔ [6540/6558] Built Haldane.Model.StableKernel (2.3s)
+✔ [6542/6558] Built Haldane.Model.SpaceMinor (2.4s)
+✔ [6544/6558] Built Haldane.Model.MinorComplete (2.0s)
+✔ [6546/6558] Built Haldane.Model.TurnProof (2.5s)
+✔ [6548/6558] Built Haldane.Model.SpaceComparison (2.1s)
+✔ [6550/6558] Built Haldane.Model.SpaceTransfer (2.1s)
+✔ [6552/6558] Built Haldane.Model.SpaceTrace (2.2s)
+✔ [6554/6558] Built Haldane (2.3s)
+✔ [6556/6558] Built SpinTwoRing (2.5s)
+Build completed successfully (6558 jobs).
+SpinTwoRing.periodic_gap {J : ℝ} (hJ : 0 < J) (heat : SpinTwoRing.F 296 (23 / 4) ≤ 4800)
+  (lo296 : -1 / 4440 ≤ SpinTwoRing.x 296) (hi4736 : SpinTwoRing.x 4736 ≤ 0) :
+  J / 120000 < sInf ((fun n => SpinTwoRing.E J n 1 - SpinTwoRing.E J n 0) '' {n | 4 ≤ n ∧ Even n})
+SpinTwoRing.uniform_even {J : ℝ} (hJ : 0 < J) (heat : SpinTwoRing.F 296 (23 / 4) ≤ 4800)
+  (lo296 : -1 / 4440 ≤ SpinTwoRing.x 296) (hi4736 : SpinTwoRing.x 4736 ≤ 0) :
+  ∃ c, J / 120000 < c ∧ ∀ (n : ℕ), 4 ≤ n → Even n → c ≤ SpinTwoRing.E J n 1 - SpinTwoRing.E J n 0
+SpinTwoRing.even_liminf {J : ℝ} (hJ : 0 < J) (heat : SpinTwoRing.F 296 (23 / 4) ≤ 4800)
+  (lo296 : -1 / 4440 ≤ SpinTwoRing.x 296) (hi4736 : SpinTwoRing.x 4736 ≤ 0) :
+  have Δ := Filter.liminf (fun k => SpinTwoRing.E J (2 * k + 4) 1 - SpinTwoRing.E J (2 * k + 4) 0) Filter.atTop;
+  J / 120000 < Δ ∧ Δ ≤ 2 * J
+SpinTwoRing.size_bounds {J : ℝ} (hJ : 0 < J) {n : ℕ} (hn : 4 ≤ n ∧ Even n) :
+  0 ≤ SpinTwoRing.E J n 1 - SpinTwoRing.E J n 0 ∧ SpinTwoRing.E J n 1 - SpinTwoRing.E J n 0 ≤ 2 * J
+Haldane.Model.periodic_gap {J : ℝ} (hJ : 0 < J) (heat : SpinTwo.shiftedTrace 1 (levels model) 296 (23 / 4) ≤ 4800)
+  (lo296 : -1 / 4440 ≤ levels model 296 0 + 296 * SpinTwo.K) (hi4736 : levels model 4736 0 + 4736 * SpinTwo.K ≤ 0) :
+  J / 120000 < sInf ((fun n => physicalLevels model J n 1 - physicalLevels model J n 0) '' {n | 4 ≤ n ∧ Even n})
+Haldane.Model.uniform_full_gap {J : ℝ} (hJ : 0 < J)
+  (heat : Real.exp (-(23 / 4) * (296 * SpinTwo.K)) * model.partitionFunction 296 (23 / 4) ≤ 4800)
+  (lo296 : -1 / 4440 ≤ levels model 296 0 + 296 * SpinTwo.K) (hi4736 : levels model 4736 0 + 4736 * SpinTwo.K ≤ 0) :
+  ∃ c,
+    J / 120000 < c ∧
+      ∀ (n : ℕ),
+        4 ≤ n → Even n → ∃ g, ∀ (i : Fin n → Fin 5), i ≠ g → J * model.spectrum n g + c < J * model.spectrum n i
+Haldane.Model.hamiltonian_sum (L : ℕ) : model.hamiltonian L = ∑ j, CertifiedGaps.bondOp j ((finRotate L) j) exchange
+Haldane.Model.physical_order : SpinTwo.PhysicalOrder 1 (levels model)
+Haldane.Model.spatial_spectrum (t : ℝ) (ht : 0 < t) :
+  ∃ u, RankedLimit (fun n => model.partitionFunction n t) u ∧ TripleRank u
+Haldane.Model.space_trace : Nonempty (SpinTwo.SpaceTrace 1 (levels model))
+'SpinTwoRing.periodic_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Haldane.Model.periodic_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Haldane.Model.uniform_full_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Haldane.Model.hamiltonian_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Haldane.Model.casimir' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Haldane.Model.comm_xy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Haldane.Model.comm_yz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Haldane.Model.comm_zx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Haldane.Model.physical_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Haldane.Model.spatial_transfer_triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Haldane.Model.checkerboard_ranks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Haldane.Model.timeTrace_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Haldane.Model.spatial_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Haldane.Model.space_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Haldane.SpinTwo.gap_from_three_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Haldane.finite_to_infinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Haldane.Ready.advance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Haldane.Cert.terminal_of_inputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinTwoRing.even_liminf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinTwoRing.size_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Haldane.Model.spin_trial_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinTwoRing.uniform_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sampled peak cgroup bytes 5642993664 peak aggregate PSS KiB 5492314 elapsed s 108.99 exit 0
+All 168 compiled modules identical to the fresh-replay inputs.
+Exact ZIP rebuild passed.
+	User time (seconds): 470.46
+	System time (seconds): 144.37
+	Percent of CPU this job got: 464%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:12.50
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 3919836
+	Average resident set size (kbytes): 0
+	Swaps: 0
+	Page size (bytes): 4096
+	Exit status: 0
+Sun Dec 13 12:24:15 UTC 2026

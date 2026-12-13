@@ -1,0 +1,18 @@
+Sun Dec 13 12:24:06 UTC 2026
+PASS: disabled assertions were rejected.
+PASS: the spectral count rejected the omitted dominant mode.
+PASS: the kernel accepted the original entry and rejected the inflated purity.
+	User time (seconds): 3.24
+	System time (seconds): 1.94
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:05.14
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2801388
+	Average resident set size (kbytes): 0
+	Swaps: 0
+	Page size (bytes): 4096
+	Exit status: 0
+Sun Dec 13 12:24:11 UTC 2026

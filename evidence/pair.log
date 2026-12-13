@@ -1,0 +1,123 @@
+Sun Dec 13 12:22:03 UTC 2026
+Cgroup memory limit 23622320128
+Build completed successfully (6558 jobs).
+Lean default kernel accepts the solution
+theorem SpinTwoRing.periodic_gap :
+  forall {J : Real},
+  LT.lt (OfNat.ofNat 0) J → LE.le
+      (SpinTwoRing.F (OfNat.ofNat 296) (HDiv.hDiv (OfNat.ofNat 23) (OfNat.ofNat 4)))
+      (OfNat.ofNat 4800) →
+  LE.le (HDiv.hDiv (Neg.neg (OfNat.ofNat 1)) (OfNat.ofNat 4440))
+      (SpinTwoRing.x (OfNat.ofNat 296)) →
+  LE.le (SpinTwoRing.x (OfNat.ofNat 4736)) (OfNat.ofNat 0) → LT.lt
+    (HDiv.hDiv J (OfNat.ofNat 120000))
+    (InfSet.sInf
+      (Set.image
+        (fun (n : Nat) =>
+        HSub.hSub (SpinTwoRing.E J n (OfNat.ofNat 1)) (SpinTwoRing.E J n (OfNat.ofNat 0)))
+        (Set.ofPred (fun (n : Nat) => And (LE.le (OfNat.ofNat 4) n) (Even n))))) :=
+  _
+
+theorem SpinTwoRing.even_liminf :
+  forall {J : Real},
+  LT.lt (OfNat.ofNat 0) J → LE.le
+      (SpinTwoRing.F (OfNat.ofNat 296) (HDiv.hDiv (OfNat.ofNat 23) (OfNat.ofNat 4)))
+      (OfNat.ofNat 4800) →
+  LE.le (HDiv.hDiv (Neg.neg (OfNat.ofNat 1)) (OfNat.ofNat 4440))
+      (SpinTwoRing.x (OfNat.ofNat 296)) →
+  LE.le (SpinTwoRing.x (OfNat.ofNat 4736)) (OfNat.ofNat 0) → (let Δ : Real :=
+    Filter.liminf
+      (fun (k : Nat) =>
+      HSub.hSub
+        (SpinTwoRing.E J (HAdd.hAdd (HMul.hMul (OfNat.ofNat 2) k) (OfNat.ofNat 4)) (OfNat.ofNat 1))
+        (SpinTwoRing.E J (HAdd.hAdd (HMul.hMul (OfNat.ofNat 2) k) (OfNat.ofNat 4)) (OfNat.ofNat 0)))
+      Filter.atTop;
+  And (LT.lt (HDiv.hDiv J (OfNat.ofNat 120000)) Δ) (LE.le Δ (HMul.hMul (OfNat.ofNat 2) J))) :=
+  _
+
+theorem SpinTwoRing.uniform_even :
+  forall {J : Real},
+  LT.lt (OfNat.ofNat 0) J → LE.le
+      (SpinTwoRing.F (OfNat.ofNat 296) (HDiv.hDiv (OfNat.ofNat 23) (OfNat.ofNat 4)))
+      (OfNat.ofNat 4800) →
+  LE.le (HDiv.hDiv (Neg.neg (OfNat.ofNat 1)) (OfNat.ofNat 4440))
+      (SpinTwoRing.x (OfNat.ofNat 296)) →
+  LE.le (SpinTwoRing.x (OfNat.ofNat 4736)) (OfNat.ofNat 0) → Exists
+    (fun (c : Real) =>
+    And (LT.lt (HDiv.hDiv J (OfNat.ofNat 120000)) c)
+      (forall (n : Nat),
+      LE.le (OfNat.ofNat 4) n → Even n → LE.le c
+        (HSub.hSub (SpinTwoRing.E J n (OfNat.ofNat 1)) (SpinTwoRing.E J n (OfNat.ofNat 0))))) :=
+  _
+
+theorem Haldane.Model.periodic_gap :
+  forall {J : Real},
+  LT.lt (OfNat.ofNat 0) J → LE.le
+      (Haldane.SpinTwo.shiftedTrace (OfNat.ofNat 1) (Haldane.Model.levels Haldane.Model.model)
+        (OfNat.ofNat 296) (HDiv.hDiv (OfNat.ofNat 23) (OfNat.ofNat 4))) (OfNat.ofNat 4800) →
+  LE.le (HDiv.hDiv (Neg.neg (OfNat.ofNat 1)) (OfNat.ofNat 4440))
+      (HAdd.hAdd (Haldane.Model.levels Haldane.Model.model (OfNat.ofNat 296) (OfNat.ofNat 0))
+        (HMul.hMul (OfNat.ofNat 296) Haldane.SpinTwo.K)) →
+  LE.le
+      (HAdd.hAdd (Haldane.Model.levels Haldane.Model.model (OfNat.ofNat 4736) (OfNat.ofNat 0))
+        (HMul.hMul (OfNat.ofNat 4736) Haldane.SpinTwo.K)) (OfNat.ofNat 0) →
+  LT.lt (HDiv.hDiv J (OfNat.ofNat 120000))
+    (InfSet.sInf
+      (Set.image
+        (fun (n : Nat) =>
+        HSub.hSub (Haldane.Model.physicalLevels Haldane.Model.model J n (OfNat.ofNat 1))
+          (Haldane.Model.physicalLevels Haldane.Model.model J n (OfNat.ofNat 0)))
+        (Set.ofPred (fun (n : Nat) => And (LE.le (OfNat.ofNat 4) n) (Even n))))) :=
+  _
+
+theorem Haldane.Model.uniform_full_gap :
+  forall {J : Real},
+  LT.lt (OfNat.ofNat 0) J → LE.le
+      (HMul.hMul
+        (Real.exp
+          (HMul.hMul (Neg.neg (HDiv.hDiv (OfNat.ofNat 23) (OfNat.ofNat 4)))
+            (HMul.hMul (OfNat.ofNat 296) Haldane.SpinTwo.K)))
+        (CertifiedGaps.RPRing.partitionFunction Haldane.Model.model (OfNat.ofNat 296)
+          (HDiv.hDiv (OfNat.ofNat 23) (OfNat.ofNat 4)))) (OfNat.ofNat 4800) →
+  LE.le (HDiv.hDiv (Neg.neg (OfNat.ofNat 1)) (OfNat.ofNat 4440))
+      (HAdd.hAdd (Haldane.Model.levels Haldane.Model.model (OfNat.ofNat 296) (OfNat.ofNat 0))
+        (HMul.hMul (OfNat.ofNat 296) Haldane.SpinTwo.K)) →
+  LE.le
+      (HAdd.hAdd (Haldane.Model.levels Haldane.Model.model (OfNat.ofNat 4736) (OfNat.ofNat 0))
+        (HMul.hMul (OfNat.ofNat 4736) Haldane.SpinTwo.K)) (OfNat.ofNat 0) →
+  Exists
+    (fun (c : Real) =>
+    And (LT.lt (HDiv.hDiv J (OfNat.ofNat 120000)) c)
+      (forall (n : Nat),
+      LE.le (OfNat.ofNat 4) n → Even n → Exists
+        (fun (g : Fin n → Fin (OfNat.ofNat 5)) =>
+        forall (i : Fin n → Fin (OfNat.ofNat 5)),
+        Ne i g → LT.lt
+          (HAdd.hAdd (HMul.hMul J (CertifiedGaps.RPRing.spectrum Haldane.Model.model n g)) c)
+          (HMul.hMul J (CertifiedGaps.RPRing.spectrum Haldane.Model.model n i))))) :=
+  _
+
+axiom propext {a b : Sort 0} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Sort 0} {a b : α} :
+  r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+
+Checked 58510 declarations with no errors
+External type check passed for all five declarations.
+Sampled peak cgroup bytes 1505505280 peak aggregate PSS KiB 3062367 elapsed s 188.77 exit 0
+	User time (seconds): 184.79
+	System time (seconds): 12.54
+	Percent of CPU this job got: 104%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 3:08.81
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 3684756
+	Average resident set size (kbytes): 0
+	Swaps: 0
+	Page size (bytes): 4096
+	Exit status: 0
+Sun Dec 13 12:25:12 UTC 2026
