@@ -1,56 +1,84 @@
-# The spin-two Heisenberg gap from three finite bounds
+# The spin-2 Haldane gap on one CPU core
 
-Verification note and submission by **Dong Yuan**.
+**Verification note by Dong Yuan** · [Proof (PDF)](paper/spin2-120000.pdf) · [TeX source](paper/spin2-120000.tex) · [Numerical certificate](physics/README.md) · [Lean proof](lean/README.md)
 
-[Read the proof](paper/spin2-120000.pdf) · [TeX source](paper/spin2-120000.tex) · [Lean theorem](lean/SpinTwoRing.lean) · [Numerical method](physics/README.md)
+This branch makes it practical to verify a positive gap on **one CPU core with 8 GiB of RAM and no GPU**. It gives the weaker bound **$J/120000$**. With dependencies cached, allow about 11 minutes to recompute the numerical inputs and build the Lean proof from source. The two checks run in sequence.
 
-On each even periodic ring with $N\ge4$, use the isotropic antiferromagnetic spin-two Hamiltonian $H_N(J)=J\sum_i\mathbf S_i\cdot\mathbf S_{i+1}$ with $J>0$. Order the full spectrum with multiplicity, starting at zero. We obtain
+For the stronger **$J/6200$** bound, see the [main branch](https://github.com/yuand17/Computer-Assisted-Proof-of-Spin-2-Haldane-Conjecture/tree/main). Both branches study the same Hamiltonian and can be verified independently.
 
-$$
-\inf_{N\ge 4,\ N\ \mathrm{even}}
-\bigl(E_1(N;J)-E_0(N;J)\bigr)>\frac{J}{120000}.
-$$
+## Verification time and memory
 
-This compact verification builds on the [earlier spin-two argument](https://github.com/yuand17/Computer-Assisted-Proof-of-Spin-2-Haldane-Conjecture/blob/bbbf7a2820ca1890d9667581543381b16872abbd/README.md) of Dong Yuan, Weikang Li, Si Jiang and Qi Ye and the [296-site calculation](https://github.com/yuand17/open-math-agents/blob/360fe3a4863aee21fcf0d5c31a07799fed4b7f1a/evidence/physics/spin-two-heisenberg-chain-haldane-gap/yuand17-2/README.md). It uses a different shift and three inputs, with a direct finite variational test on 4736 sites. The previous lower bound and its numerical certificates are unnecessary here.
+We timed the numerical and Lean checks separately on Linux with an Intel Xeon Gold 6148. The 11-minute estimate combines the first two rows. It includes a clean build of the Lean project and excludes the one-time setup of Lean and Mathlib.
 
-## Verification boundary
+| Check | CPU cores | Elapsed | Memory |
+| --- | ---: | ---: | --- |
+| [Three numerical inputs](evidence/inputs.log) | 1 | 37 s | 2 GiB limit |
+| [Lean build and statement checks](evidence/one.log) | 1 | 10 min 2 s | 3.35 GiB peak PSS, 8 GiB limit |
+| [Same Lean checks in parallel](evidence/exact.log) | 6 | 1 min 49 s | 5.24 GiB peak PSS, 12 GiB limit |
 
-Set $K=4.761248216$ exactly and $G_N=H_N(1)+NK I$. The three external inequalities are
+We measured [458 MiB of peak resident memory](evidence/measure.log) for the full numerical interval check. It also passed in [38 seconds in an offline sandbox](evidence/official.log) with one core and 2 GiB of RAM. The Lean figures use proportional set size (PSS) sampled across the build processes to account for shared memory.
 
-$$
-\mathrm{Tr} e^{-(23/4)G_{296}}\le4800,\qquad
-\min\mathrm{spec}G_{296}\ge-1/4440,\qquad
-\min\mathrm{spec}G_{4736}\le0 .
-$$
+## Run both checks
 
-The [program](physics/run.py) recomputes these inequalities, with its error assumptions and bounds in Sections 2–5 of the note. The [Lean project](lean/README.md) proves the analytic implication from the explicit spin matrices and these bounds. In particular, it checks all four branches and the continuation to every even length. The finite estimates are hypotheses in Lean. The proof uses no assumption that the gaps converge. It addresses the periodic spin-two case of the Haldane conjecture.
-
-The [Lean receipt](https://isitsolved.com/lean/receipts/5b743060d9a6) checks four theorems from the [original submitted archives](https://github.com/yuand17/Computer-Assisted-Proof-of-Spin-2-Haldane-Conjecture/tree/b5a4e14cd33e3a37a999146d783f65101b70e994/dist). This revision adjusts the Markdown for GitHub rendering. Only the README files and the Lean README checksum differ inside the two ZIPs. All proof sources, executable checks, input data and PDF are unchanged.
-
-## Reproduce
-
-Download the repository at this revision or check out the `verification/spin2-120000` branch. Use Python 3.12, NumPy 2.2.6, Bash, Git and elan. The initial dependency setup needs a network connection. The checks themselves can run offline.
+Use Linux, Bash, Git, Python 3.12 with `venv`, and [elan](https://github.com/leanprover/elan). The repository pins Lean and Mathlib. The first run needs network access to install dependencies.
 
 ~~~sh
-python -IB verify.py --cache
+git clone --depth 1 --single-branch --branch spin2-weaker-bound \
+  https://github.com/yuand17/Computer-Assisted-Proof-of-Spin-2-Haldane-Conjecture.git \
+  spin2-weaker-bound
+cd spin2-weaker-bound
+python3.12 -m venv .venv
+source .venv/bin/activate
+python -m pip install numpy==2.2.6
+LEAN_NUM_THREADS=1 python -IB verify.py --cache
 ~~~
 
-Subsequent runs can omit `--cache`. Use `--fresh` to replay the complete Lean environment or `--independent` to check the exported declarations with both the Lean kernel and Nanoda. Alternatively, use either archive independently.
+The [driver](verify.py) checks both ZIPs against the source files, recomputes the three numerical bounds, builds `SpinTwoRing`, and checks the theorem statements and their axiom dependencies. Keep Python assertions enabled. A successful run ends with
 
-- [Numerical ZIP](dist/spin2-120000-physics.zip) · Run `python -IB run.py --inputs-only` for the three inputs. The default `python -IB run.py` also checks the scalar part of an alternative schedule and the sharper upper estimate in Section 7 of the numerical README.
-- [Lean ZIP](dist/spin2-120000-lean.zip) · Unpack in an empty directory and follow its README. The main module `SpinTwoRing` proves `periodic_gap`, `uniform_even` and `even_liminf`. The last theorem bounds the liminf by $2J$ from above. The numerical package's additional upper endpoint $0.587493286J$ has its own written proof outside Lean.
+~~~text
+PASS: three external numerical checks and the Lean implication.
+~~~
 
-## Recorded checks
+For subsequent offline runs, activate the same environment and use `LEAN_NUM_THREADS=1 python -IB verify.py`. To use six Lean threads, set `LEAN_NUM_THREADS=6`. The numerical verifier sets the BLAS thread count to one.
 
-| Check | Result |
-| --- | --- |
-| [Three numerical inputs](evidence/inputs.log) | 37.22 seconds on one CPU |
-| [Numerical interval](evidence/official.log) | 38 seconds in an offline local sandbox with a 2 GiB memory cap |
-| [Rebuild of the Lean ZIP](evidence/exact.log) | 108.99 seconds on six CPUs after dependency setup |
-| [Independent kernel replay](evidence/release.log) | 597.46 seconds including the imported libraries in the replay |
-| [Export checks](evidence/pair.log) | Lean and Nanoda accepted 58,510 declarations |
-| [Negative controls](evidence/reject2.log) | A missing transfer mode and an inflated purity were rejected |
+## What is proved
 
-The logs omit local paths, process identifiers and machine-specific command lines. The final ZIP rebuild matched the 168 replayed project modules byte for byte. The only reported axioms are propositional extensionality, classical choice and quotient soundness.
+Consider the isotropic spin-two Heisenberg antiferromagnet on an even periodic ring with $J>0$.
 
-**AI use.** OpenAI Codex assisted with the mathematics, numerical search, implementation, verification, Lean proofs and preparation of this note. The credited methods and dependencies are described in the paper and in the Lean and numerical READMEs. Third-party components retain their own license notices.
+$$
+H_N(J)=J\sum_{i=0}^{N-1}\mathbf S_i\cdot\mathbf S_{(i+1)\bmod N},\qquad \mathbf S_i^2=6I.
+$$
+
+Write $E_0(N;J)$ and $E_1(N;J)$ for the two lowest eigenvalues of the full Hamiltonian, counting multiplicity. The [main theorem](lean/SpinTwoRing.lean) gives a strict uniform bound over all even lengths starting at four.
+
+$$
+\inf_{N\ge 4,\ N\ \mathrm{even}}\bigl(E_1(N;J)-E_0(N;J)\bigr)>\frac{J}{120000}.
+$$
+
+The computation stays small because the thermal estimate uses six sites and the energy estimates use only the first two moments of trial states on rings of up to 296 sites. At 4736 sites, a single integer-power comparison controls the remaining contribution. The verifier never constructs the full matrix for either large ring.
+
+## What Python and Lean check
+
+At unit exchange set $K=4.761248216$ exactly, $G_N=H_N(1)+NK I$ and $x_N=\min\mathrm{spec}(G_N)$. The energy bounds below use total shifted energies.
+
+$$
+\mathrm{Tr}\exp[-(23/4)G_{296}]\le4800,\qquad
+x_{296}\ge-1/4440,\qquad x_{4736}\le0.
+$$
+
+1. **Python** recomputes these three inequalities from the embedded trial coefficients. [Sections 2–5 of the proof](paper/spin2-120000.pdf) give the derivation and rounding bounds. To run just this step, use `python -IB physics/run.py --inputs-only`.
+2. **Lean** takes these inequalities as explicit hypotheses. Starting with the spin matrices, it proves the spectral comparisons, checks four exhaustive cases and 149 finite transitions, then extends the bound to every even length by doubling. To run just this step after setup, use `LEAN_NUM_THREADS=1 bash lean/verify.sh`.
+
+[Is it solved?](https://isitsolved.com/lean/receipts/5b743060d9a6) rebuilt the project and accepted all four submitted Lean theorems. The only reported axioms were `propext`, `Classical.choice` and `Quot.sound`. The receipt covers the formal implication from the three numerical bounds.
+
+## Additional checks and downloads
+
+- `bash lean/verify.sh --fresh` also [replays the entire imported environment](evidence/release.log) in an empty Lean kernel. This took about 10 additional minutes.
+- `bash lean/tools/verify-nanoda.sh` runs the [Lean and Nanoda export checks](evidence/pair.log). They verified 58,510 declarations in about three minutes after the build.
+- [Lean ZIP](dist/spin2-120000-lean.zip) · [Numerical ZIP](dist/spin2-120000-physics.zip) · [Original submitted archives](https://github.com/yuand17/Computer-Assisted-Proof-of-Spin-2-Haldane-Conjecture/tree/b5a4e14cd33e3a37a999146d783f65101b70e994/dist). Inside the ZIPs, only the README files and the Lean README checksum differ from the submitted versions.
+
+Running `python -IB physics/run.py` without `--inputs-only` also checks a second propagation schedule and the scalar estimates for an upper bound of $0.587493286J$ on the even-length liminf. See Section 7 of the [numerical notes](physics/README.md) for the variational argument. The Lean theorem `SpinTwoRing.even_liminf` uses a separate upper bound of $2J$.
+
+## Credits
+
+This verification builds on the [spin-two proof](https://github.com/yuand17/Computer-Assisted-Proof-of-Spin-2-Haldane-Conjecture/blob/bbbf7a2820ca1890d9667581543381b16872abbd/README.md) by Dong Yuan, Weikang Li, Si Jiang and Qi Ye and the [296-site calculation](https://github.com/yuand17/open-math-agents/blob/360fe3a4863aee21fcf0d5c31a07799fed4b7f1a/evidence/physics/spin-two-heisenberg-chain-haldane-gap/yuand17-2/README.md). OpenAI Codex assisted with the mathematics, trial search, implementation, verification, Lean proofs and exposition. Third-party components retain their own license notices.
