@@ -2,7 +2,7 @@
 
 The five twists of an eight-site ring bound the scalar part of the spatial spectrum. We combine that estimate with [three bounds from a single auxiliary trial](auxiliary.md) and control the remaining winding sectors separately.
 
-Take the zero-field, periodic spin-two chain with unit antiferromagnetic bilinear exchange. Write $H_n(\theta)$ for a twist on the closing bond multiplying the term raising its left spin by $e^{i\theta}$ and its reverse by $e^{-i\theta}$. Throughout this note $K=4.76124821542906$ exactly, $F_n(8,\theta)=\operatorname{Tr}e^{-8(H_n(\theta)+nKI)}$ and $F_n(8)=F_n(8,0)$.
+Take the zero-field, periodic spin-two chain with unit antiferromagnetic bilinear exchange. Write $H_n(\theta)$ for a twist on the closing bond multiplying the term raising its left spin by $e^{i\theta}$ and its reverse by $e^{-i\theta}$. Throughout this note $K=4.76124821542906$ exactly, $F_n(8,\theta)=\mathrm{Tr}\ e^{-8(H_n(\theta)+nKI)}$ and $F_n(8)=F_n(8,0)$.
 
 ## Magnetic blocks and the count below the cut
 
@@ -11,7 +11,7 @@ Follow [one_width.py, lines 34–103](../verification/research/integer-spin/2026
 On eight sites use digits $x_i=m_i+2$. The sublattice sign makes hops negative and a sitewise axial rotation spreads the angle $2\pi h/30$ equally. A source orbit of period $d_x$ contributes at momentum $k$ precisely when $8$ divides $kd_x$. For a hop raising digit $a$ and lowering its neighbor $b$ at relative site $s=\pm1$, let the target be translate $\ell$ of a representative of period $d_z$. Its matrix contribution is
 
 $$
- -\sqrt{\frac{(4-a)(a+1)b(5-b)d_x}{4d_z}}\,
+ -\sqrt{\frac{(4-a)(a+1)b(5-b)d_x}{4d_z}}\enspace
  \exp\left(\frac{2\pi i(sh+30k\ell)}{240}\right).
 $$
 
@@ -20,25 +20,25 @@ The $d_x$ translated source terms cancel the two normalization factors down to $
 **Rounding.** The wrapper doubles numerator and denominator of the phase. [lyapunov10.py, lines 23–39](../verification/research/integer-spin/2026-12-12_yuand17_2236626c/workers/local/lyapunov10.py) uses the alternating [arctangent intervals](../verification/research/integer-spin/2026-12-12_yuand17_2236626c/workers/local/warm6.py) in Machin's identity, quadrant reduction and the degree-31 Taylor polynomials. The angle and Taylor errors together are below $2^{-63}$ before flooring. Each trigonometric component then errs by less than $2\cdot2^{-63}$. The integer square root gives magnitude error below $2^{-63}$ at magnitude at most ten. With $D=2^{29}$ the final $2/D$ grid therefore costs less than $2/D$ per component including these errors. At most 16 outgoing and 128 incoming summands give an operator error at most
 
 $$
- \epsilon=\sqrt{16\cdot128}\,\frac{2\sqrt2}{D}=\frac{128}{D}=2^{-22}.
+ \epsilon=\sqrt{16\cdot128}\ \frac{2\sqrt2}{D}=\frac{128}{D}=2^{-22}.
 $$
 
 Exact Hermitian averaging preserves this norm bound.
 
 **Inertia.** Put $t=-35.5$ and $T=t-2^{-20}$. At zero momentum and angle a positive integer vector gives strictly positive row sums after diagonal similarity on the retained principal minor shifted by $t+1/4$. Nonpositive off-diagonals therefore give strict positivity. In any target momentum and angle, extend a vector by zero on missing orbits. In the exact quadratic form each phased negative hop is bounded below by the corresponding reference hop on absolute values, including self-orbit hops. Paying both lattice errors gives the target complementary block $C$ at cut $t$ the bound $C>(1/4-2\epsilon)I>I/5$.
 
-Write the shifted lattice in blocks $A,B,B^*,C$ with $p$ pivot indices. For a proposed solve $X$ let $R=CX-B^*$, $S=A-BC^{-1}B^*$ and $W=A-\operatorname{Herm}(BX)$. Direct substitution gives
+Write the shifted lattice in blocks $A,B,B^{\ast},C$ with $p$ pivot indices. For a proposed solve $X$ let $R=CX-B^{\ast}$, $S=A-BC^{-1}B^{\ast}$ and $W=A-\mathrm{Herm}(BX)$. Direct substitution gives
 
 $$
- S-W=\operatorname{Herm}(X^*R)-R^*C^{-1}R,\qquad
- \|S-W\|\le\eta=\|R\|_F(\|X\|_F+5\|R\|_F).
+ S-W=\mathrm{Herm}(X^{\ast}R)-R^{\ast}C^{-1}R,\qquad
+ \Vert S-W\Vert\le\eta=\Vert R\Vert_F(\Vert X\Vert_F+5\Vert R\Vert_F).
 $$
 
-For $r$ proposed intervals the required positive dimension is $p-r$, vacuous at $p=r$. Rounding $W$ to $W_0$ at scale $Z=2^{23}$ costs at most $p/Z$ in norm even if tied imaginary entries break antisymmetry. With the checked trial columns $V$ and real diagonal $\Lambda$, put $\gamma=\|V^*V-I\|_F<10^{-3}$ and $e=\|W_0V-V\Lambda\|_F$. Expanding $V^*SV-\Lambda$ bounds its norm by $2e+256\gamma+(1+\gamma)(\eta+p/Z)$. The minimum diagonal of $\Lambda$ exceeds this bound. The two reported lower margins exceed $0.17819062$ and $0.22446257$. Since $V$ has full rank, Schur congruence allows at most $r$ nonpositive eigenvalues of the shifted lattice. The exact block thus has at most $r$ levels through $t-\epsilon>T$.
+For $r$ proposed intervals the required positive dimension is $p-r$, vacuous at $p=r$. Rounding $W$ to $W_0$ at scale $Z=2^{23}$ costs at most $p/Z$ in norm even if tied imaginary entries break antisymmetry. With the checked trial columns $V$ and real diagonal $\Lambda$, put $\gamma=\Vert V^{\ast}V-I\Vert_F<10^{-3}$ and $e=\Vert W_0V-V\Lambda\Vert_F$. Expanding $V^{\ast}SV-\Lambda$ bounds its norm by $2e+256\gamma+(1+\gamma)(\eta+p/Z)$. The minimum diagonal of $\Lambda$ exceeds this bound. The two reported lower margins exceed $0.17819062$ and $0.22446257$. Since $V$ has full rank, Schur congruence allows at most $r$ nonpositive eigenvalues of the shifted lattice. The exact block thus has at most $r$ levels through $t-\epsilon>T$.
 
 The wrapper checks the number and shape of proposed eigenvectors before the loop over intervals. For each center the integer residual divided by vector norm plus $\epsilon$ is at most the distance to the nearer endpoint. Disjoint intervals within each block lie strictly below $T$, exhausting that count with multiplicities. Overlap across distinct blocks is harmless.
 
-The signed 64-bit bounds cover intermediate operations. The reference vector uses the measured absolute row sum times its maximum entry. With $Y=Z$, $DY=2^{52}$, the solve residual and Schur numerator cost at most $960DY$ and $896DY$ respectively, with room for the rounding offset. The dense residual costs at most $(2p+1)256Z^2$ with $p\le128$. Each base-$2^{13}$ digit product in the isolation check costs at most $192D\,2^{22}$. Recombination and squared norm sums use unbounded integers.
+The signed 64-bit bounds cover intermediate operations. The reference vector uses the measured absolute row sum times its maximum entry. With $Y=Z$, $DY=2^{52}$, the solve residual and Schur numerator cost at most $960DY$ and $896DY$ respectively, with room for the rounding offset. The dense residual costs at most $(2p+1)256Z^2$ with $p\le128$. Each digit product in base $2^{13}$ in the isolation check costs at most $192D\ 2^{22}$. Recombination and squared norm sums use unbounded integers.
 
 ## Omitted charges and the angular sum
 
@@ -56,10 +56,10 @@ with weights $(1,12,20,12,15)/60$ in order $h=0,6,10,12,15$. The slightly smalle
 
 ## Scalar spectrum and winding
 
-The [history formula, Section 3](spatial.md) uses a real symmetric kernel of merged words in $iS^\alpha$, multiplied here by $e^{-8K}$ per site. The factorial volumes of the two ordered time simplices ensure a Hilbert–Schmidt kernel $L$. Interleaving independent bond histories recovers the exponential series with one rotation of the seam colors. Thus $F_n(8,\theta)=\operatorname{Tr}(L^nU_\theta)$, with integer-spin rotation multiplets on every nonzero eigenspace. Averaging the character increment $2\cos(s\theta)$ gives $-1+\sum_{j\in\{2,3,5\}}\mathbf{1}_{j\mid s}$. The resulting integer multiplicity satisfies
+The [history formula, Section 3](spatial.md) uses a real symmetric kernel of merged words in $iS^\alpha$, multiplied here by $e^{-8K}$ per site. The factorial volumes of the two ordered time simplices ensure a Hilbert–Schmidt kernel $L$. Interleaving independent bond histories recovers the exponential series with one rotation of the seam colors. Thus $F_n(8,\theta)=\mathrm{Tr}(L^nU_\theta)$, with integer-spin rotation multiplets on every nonzero eigenspace. Averaging the character increment $2\cos(s\theta)$ gives $-1+\sum_{j\in\lbrace2,3,5\rbrace}\mathbf{1}_{j\mid s}$. The resulting integer multiplicity satisfies
 
 $$
- d_s=1-s+\sum_{j\in\{2,3,5\}}\lfloor s/j\rfloor\ge(s-29)/30>-1
+ d_s=1-s+\sum_{j\in\lbrace2,3,5\rbrace}\lfloor s/j\rfloor\ge(s-29)/30>-1
 $$
 
 because $\lfloor s/j\rfloor\ge(s-j+1)/j$. Hence $d_s\ge0$ and $d_0=1$. Higher spins such as six survive, so $A_8$ is an upper bound on the scalar eighth moment.
@@ -72,10 +72,10 @@ $$
 
 Some scalar eigenvalue lies in $(y,H)$ by compact self-adjoint spectral calculus. Retain its eighth power $z$. The remaining eighth powers are nonnegative and sum to at most $1.911-z$. Convexity of $z^{28}+(1.911-z)^{28}$ and $H^8+y^8>1.911$ place the maximum at the upper endpoint $H^8$. This needs no rank assumption on the selected eigenvalue.
 
-At $n=224$ the winding coefficients $q_j$ are nonnegative even powers summed over spin copies with $s\ge |j|$. Thus $q_0-q_1$ is the scalar trace and the rest is $3q_1+2\sum_{j\ge2}q_j$. The finite physical trace is analytic in the seam variable off zero, so evaluation at $e^{nu}$ bounds $e^{nuj}q_j$ above. Distribute the seam by diagonal similarity before taking the Hermitian part. In a unitary triangularization scalar Jensen gives $|\operatorname{Tr}e^X|\le\operatorname{Tr}e^{\operatorname{Herm}X}$. The transverse exchange gains a factor $\cosh u$. Its single-bond norm is $\sqrt{22}$ from the neutral off-diagonals $2,3,3,2$. All other absolute charges have superdiagonal square sums $21,12,4,0$, bounding the squared norms by spectral pairing. Hence
+At $n=224$ the winding coefficients $q_j$ are nonnegative even powers summed over spin copies with $s\ge |j|$. Thus $q_0-q_1$ is the scalar trace and the rest is $3q_1+2\sum_{j\ge2}q_j$. The finite physical trace is analytic in the seam variable off zero, so evaluation at $e^{nu}$ bounds $e^{nuj}q_j$ above. Distribute the seam by diagonal similarity before taking the Hermitian part. In a unitary triangularization scalar Jensen gives $|\mathrm{Tr}\ e^X|\le\mathrm{Tr}\ e^{\mathrm{Herm}\ X}$. The transverse exchange gains a factor $\cosh u$. Its single-bond norm is $\sqrt{22}$ from the neutral off-diagonals $2,3,3,2$. All other absolute charges have superdiagonal square sums $21,12,4,0$, bounding the squared norms by spectral pairing. Hence
 
 $$
- q_j\le F_n(8)\exp\{n[8\sqrt{22}(\cosh u-1)-uj]\}
+ q_j\le F_n(8)\exp\lbrace n[8\sqrt{22}(\cosh u-1)-uj]\rbrace
  \le F_n(8)(0.9868)^n(0.003)^{j-1},\qquad j\ge1.
 $$
 

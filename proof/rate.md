@@ -1,9 +1,11 @@
 # The sharper finite calculation
 
 Under the [spectral hypotheses and four finite bounds](propagation.md), the [rational checker](../verification/research/integer-spin/2026-12-12_yuand17_2236626c/workers/powers2/fresh.py) gives
+
 $$
  \boxed{\quad\Delta_L>J/6200\qquad (L\ge4\ \text{even}) .\quad}
 $$
+
 Here $\Delta_L$ is the full physical first gap in the original units. Below divide the energies by $J$.
 
 ## 1. Independent starting inequalities
@@ -17,11 +19,13 @@ Apply the [thermal damping inequality](propagation.md) at 224 from 8 to 448, the
 |1248|50|10.65|100|2596|4114|1632|6.12|.664|.438|
 
 At each row the checker forms a rational upper $M$ on $e^{\tau d}(1+v e^{-2\tau/n})^2-1$. It verifies all three strict inequalities
+
 $$
  M e^{\tau/n}<V,\qquad
  p<(1+M e^{(\tau-B)/n})^{-2},\qquad
  s<e^{-2Bd}(1+v e^{-4B/n})^{-2}.
 $$
+
 Thus if $a_{2n}<2D-d$ the *next* pressure uses the rounded-up $V$. Otherwise the *present* thermal purity uses the tighter $M$ at $\tau$, with damping to $B$. In particular one need not replace $M$ by $V e^{-\tau/n}$ inside that purity bound. The spatial purity uses the parent coefficient $v$. The three acceptance margins, rounded down to units of $10^{-6}$, were respectively $(5976,238,253)$, $(11702,836,588)$ and $(11152,1183,1182)$. As before $a_{2496}\ge0$ excludes the final continuation. The alternatives are exhaustive even at equality.
 
 ## 2. Arithmetic independent of the earlier real-power library
@@ -35,17 +39,21 @@ The upper exponential routine scales the absolute argument to $[0,1]$, sums exac
 The first increase is from $n$ to $w_1$ at time $B$. Thereafter the aspect ratio $z=B/w_1$ stays fixed. At width $w$, use $W$ nearest even to $1.01w$ with upward ties, and $j=W/w$. The two directions follow the [simultaneous update](propagation.md), including the intermediate cap $e^{-z/j}$ when inverting the thermal lower bound at the increased width. All step thresholds are tested with true ratios of the integer widths.
 
 For even $2w\le L\le2W$, let $X$ be the certified thermal crossing at $2W$ at the old time $zw$. Both crossing factors are nonincreasing in $L/(2w)$, so this same $X$ applies throughout that interval. With $C=6200$, when $W<C$ the fixed-size bound gives $\Delta_L>1/C$. When $W\ge C$ the script tests
+
 $$
  X>P\big(3/U\big),\qquad
  U\ge e^{zw/C},\qquad
  P(q)=\frac{1+q^2/3}{(1+q)^2}.
 $$
+
 The use of an upper exponential inside the reciprocal is conservative since $P$ decreases on $[0,3]$. The multiplicity inverse gives relative tail below $3/U$. At least three equal largest excited weights imply $e^{-zw\Delta_L}<1/U\le e^{-zw/C}$. This also covers $L\equiv2\pmod4$, since the crossing does not require a trace at $L/2$. Lengths below $2w_1$ use $w_1<C$ and $\Delta_L\ge2/L$.
 
 At the terminal width the two purities exceed or equal $P(1/1000)$. The [local invariant](invariant.md) gives a lower bound $\Phi(1/1000)/T_f$ at all subsequent even lengths. The script tests
+
 $$
  .001\exp\big(8.001+(.001)^{3/4}/2\big)<3,
 $$
+
 equivalent to $\Phi(.001)>7$, and checks $T_f<7C$. This closes the tail without further computations.
 
 | First width | Simultaneous steps | Terminal width | Terminal time below | $7C$ |

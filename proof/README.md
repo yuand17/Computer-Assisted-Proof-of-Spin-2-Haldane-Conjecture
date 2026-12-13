@@ -8,7 +8,7 @@ Write $E_0(n)$ for the ground energy. The shift $K=4.76124821542906$ is an exact
 
 $$
 G_n=H_n/J+nKI,\qquad x_n=E_0(n)/J+nK,\qquad
-F_n(t)=\operatorname{Tr}e^{-tG_n}.
+F_n(t)=\mathrm{Tr}\exp(-tG_n).
 $$
 
 The shift leaves the gap unchanged. The propagation argument uses the following four estimates. In the code, $a_n=-x_n$. Both denote totals for the entire ring. Only the density comparison divides by the length.

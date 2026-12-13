@@ -2,7 +2,7 @@
 
 The three one-sided bounds below give a negative quadratic form. The [eight-site calculation](thermal-trace.md) supplies the separate input $A_8<1.911$.
 
-The physical application is the even periodic spin-two chain with unit isotropic nearest-neighbor exchange and zero field. Write $K=4.76124821542906$ and $F_n(8)=\operatorname{Tr}e^{-8(H_n+nK I)}$. The dimension 137 belongs to each end of a trial system. No 137-site physical estimate is used.
+The physical application is the even periodic spin-two chain with unit isotropic nearest-neighbor exchange and zero field. Write $K=4.76124821542906$ and $F_n(8)=\mathrm{Tr}\ e^{-8(H_n+nK I)}$. The dimension 137 belongs to each end of a trial system. No 137-site physical estimate is used.
 
 ## From the history trial to the three matrices
 
@@ -20,7 +20,7 @@ The trace word $f$ with intervening $e^{-uQ}$ is real, invariant under simultane
 
 $$
 M_c=e^{-8\cdot4.7612}\langle f,L^cf\rangle
-=\operatorname{Tr}e^{-8[Q_L+Q_R+V_c+(4.7612+cK)I]}.
+=\mathrm{Tr}\ e^{-8[Q_L+Q_R+V_c+(4.7612+cK)I]}.
 $$
 
 Here $V_0=\mathbf C_L\cdot\mathbf C_R$ occurs once, $V_1=(\mathbf C_L+\mathbf C_R)\cdot\mathbf S_1$, and $V_2=\mathbf C_L\cdot\mathbf S_1+\mathbf S_1\cdot\mathbf S_2+\mathbf S_2\cdot\mathbf C_R$. In particular the common boundary shift occurs once and both vector legs keep the same convention.
@@ -45,17 +45,17 @@ Rounding to $1/D$, $D=2^{45}$, and copying the lower triangle consequently cost 
 
 ## Integer verification and spectral completeness
 
-In [warm_compression.py, lines 32–184](../verification/research/integer-spin/2026-12-12_yuand17_2236626c/workers/pressure2/warm_compression.py), let $G=h/D$, $Y=y/T$, $Z=z/B$, $\Lambda=\operatorname{diag}(e)/D$ with $T=2^{51}$, $B=2^{21}$ and $D=8B^2$. The eigensolver and Cholesky routines only propose witnesses.
+In [warm_compression.py, lines 32–184](../verification/research/integer-spin/2026-12-12_yuand17_2236626c/workers/pressure2/warm_compression.py), let $G=h/D$, $Y=y/T$, $Z=z/B$, $\Lambda=\mathrm{diag}(e)/D$ with $T=2^{51}$, $B=2^{21}$ and $D=8B^2$. The eigensolver and Cholesky routines only propose witnesses.
 
 * **Integer products.** Before testing the sparse row sums there are at most 256 entries per row of magnitude below $50D$. The shift adds less than $15D$. For dense products $5000(16B)^2<2^{63}$ protects the initial squared norms. Checking both needed orientations of $z$ and the witness rows then bounds every absolute dot sum by $128B^2$ by Cauchy–Schwarz. Gram row sums fit since $5000\cdot129B^2<2^{63}$. [warm_int.py, lines 19–45](../verification/research/integer-spin/2026-12-12_yuand17_2236626c/replay/warm_int.py) calls [dot64](../verification/research/integer-spin/2026-12-12_yuand17_2236626c/replay/intdot.py) with the second argument transposed. It checks the signed 32-bit range and copies contiguous rows. The [kernel, lines 16–69](../verification/research/integer-spin/2026-12-12_yuand17_2236626c/replay/intdot.cpp) sign-extends packed entries, multiplies the low signed 32 bits per 64-bit lane, carries the preceding 128-term tiles forward and zero-pads unused output columns. The dot bound protects all partial sums.
 * **Signed residual.** Five Euclidean digits of base 512 give $D=512^5$. Taking a floor at each carry is exact because $\lfloor(\lfloor x\rfloor+a)/512\rfloor=\lfloor(x+a)/512\rfloor$ for integer $a$, including negative $x$. Bounds $64D$ on absolute row sums and $8D$ on energies imply carry magnitude at most $72D$ by induction. The predivision bound $512\cdot72D<2^{63}$ also covers the leading word of magnitude at most 128. Thus $w=\lfloor T(GY-Y\Lambda)\rfloor$ entrywise. The upper magnitude $\max(-w,w+1)<2^{18}$ allows $5000\cdot32$ squares per signed sum before conversion to Python integers.
-* **Complement.** The Gram defect below $1/10$ and $\|Y-Z\|\le5000/(2B)$ imply $\sigma_{\min}(Y)>.9$ when columns are present. The signed discrepancy of $G$ rounded to grid $1/B^2$, plus $16ZZ^*-(21/4)I$, minus the witness Gram matrix has absolute row sums below $1/8$. The numerator bound $(64+1+6+16\cdot128+128)B^2<2^{63}$ precedes the tighter per-entry check below $B^2$ for row summation. On $\operatorname{ran}(Y)^\perp$, the penalty costs at most $16\|Z-Y\|^2$. This compression of $G$ is bounded below by
+* **Complement.** The Gram defect below $1/10$ and $\Vert Y-Z\Vert\le5000/(2B)$ imply $\sigma_{\min}(Y)>.9$ when columns are present. The signed discrepancy of $G$ rounded to grid $1/B^2$, plus $16ZZ^{\ast}-(21/4)I$, minus the witness Gram matrix has absolute row sums below $1/8$. The numerator bound $(64+1+6+16\cdot128+128)B^2<2^{63}$ precedes the tighter per-entry check below $B^2$ for row summation. On $\mathrm{ran}(Y)^\perp$, the penalty costs at most $16\Vert Z-Y\Vert^2$. This compression of $G$ is bounded below by
 
 $$
 21/4-1/8-5000/(2B^2)-16(5000/(2B))^2>5.
 $$
 
-For the polar decomposition $Y=UP$, put $R=GY-Y\Lambda$ and $X=U^*GU-\Lambda$. Then $XP+PX=U^*R+R^*U$. Diagonalizing $P$ bounds $\|X\|_F$ by $\|R\|_F/.9$. Projecting $R$ off $U$ gives the same bound for the off-diagonal block. Its Hermitian completion has the norm of that one block. Thus the exact shifted matrix lies within
+For the polar decomposition $Y=UP$, put $R=GY-Y\Lambda$ and $X=U^{\ast}GU-\Lambda$. Then $XP+PX=U^{\ast}R+R^{\ast}U$. Diagonalizing $P$ bounds $\Vert X\Vert_F$ by $\Vert R\Vert_F/.9$. Projecting $R$ off $U$ gives the same bound for the off-diagonal block. Its Hermitian completion has the norm of that one block. Thus the exact shifted matrix lies within
 
 $$
 5001/D+2\cdot10^{-10}/.9<\epsilon=5\cdot10^{-10}

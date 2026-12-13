@@ -56,11 +56,11 @@ The proof needs two facts about the first excited level. Its energy exceeds the 
 At each fixed $t>0$, the spatial representation gives one list of weights for all even lengths $n\ge4$,
 
 $$
-\operatorname{Tr}\exp(-tH_n/J)=\sum_{i=0}^{\infty}u_i(t)^n,
+\mathrm{Tr}\exp(-tH_n/J)=\sum_{i=0}^{\infty}u_i(t)^n,
 \qquad u_0\ge u_1=u_2=u_3\ge u_4\ge\cdots\ge0.
 $$
 
-[CheckerTrace.lean](Haldane/Model/CheckerTrace.lean) reads the finite checkerboard along the ring. [TurnProof.lean](Haldane/Model/TurnProof.lean) proves positivity and stability of the turned gate. Write $A,B$ for the two layers and $T=\sqrt A B\sqrt A$. The identity $\sqrt A\,T^r\sqrt A=(AB)^rA$ lets the proof use the spectrum on the left and stable symbols on the right.
+[CheckerTrace.lean](Haldane/Model/CheckerTrace.lean) reads the finite checkerboard along the ring. [TurnProof.lean](Haldane/Model/TurnProof.lean) proves positivity and stability of the turned gate. Write $A,B$ for the two layers and $T=\sqrt A B\sqrt A$. The identity $\sqrt A\ T^r\sqrt A=(AB)^rA$ lets the proof use the spectrum on the left and stable symbols on the right.
 
 [SpaceMinor.lean](Haldane/Model/SpaceMinor.lean) and [SpaceComparison.lean](Haldane/Model/SpaceComparison.lean) bound the non-leading neutral eigenvalues by the neighboring charged maxima. [Multiplet.lean](Haldane/Model/Multiplet.lean) constructs three independent vectors. If their eigenvalue ties for first place, [SpaceVectors.lean](Haldane/Model/SpaceVectors.lean) supplies a fourth. This explains why the equalities at ranks 1, 2 and 3 in [SpaceTransfer.lean](Haldane/Model/SpaceTransfer.lean) survive a tie.
 

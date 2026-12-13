@@ -44,7 +44,7 @@ $$
 Its Hessian has nonpositive determinant by the preceding signature test, also when the quadratic is zero. Setting $a=d_U d_I$, $b=d_S d_{S'}$, $e=c^2$, direct expansion gives determinant $(a-b-e)^2-4be$. This yields $|\sqrt b-\sqrt e|\le\sqrt a$. Positive semidefiniteness gives $b\ge e$, so
 
 $$
- 0\le \det D[\{S,S'\},\{S,S'\}]
+ 0\le \det D[\lbrace S,S'\rbrace,\lbrace S,S'\rbrace]
  = b-e\le 2\sqrt{ab}.
  \tag{2}
 $$
@@ -56,7 +56,7 @@ $$
  \left(u_i(S)u_j(S')-u_i(S')u_j(S)\right)^2 .
 $$
 
-The coefficient for $i=1,j=2$ is strictly positive. Each diagonal entry at size $l$ is at most $\|W\|^2\lambda_l^r$. In (2) the four sizes are $k,k,k-1,k+1$. Taking $r$-th roots and canceling $\lambda_k$ gives
+The coefficient for $i=1,j=2$ is strictly positive. Each diagonal entry at size $l$ is at most $\Vert W\Vert^2\lambda_l^r$. In (2) the four sizes are $k,k,k-1,k+1$. Taking $r$-th roots and canceling $\lambda_k$ gives
 
 $$
  \boxed{\lambda_{k,2}\le\sqrt{\lambda_{k-1}\lambda_{k+1}}}.
@@ -93,14 +93,14 @@ $$
 
 Its bottom has a global minimum over the fields by continuity and coercivity. Choose a minimizer of smallest support size. If a field is nonzero, cut there and at the opposite bond. Identify the reflected half with the first half by spatial reflection and spin time reversal. A vector in these bases has coefficient matrix $C$ of Hilbert–Schmidt norm one. Right multiplication is transposed when an operator acts on the second tensor factor. As time reversal sends each spin to its negative, the action of $S_l^\alpha+S_{\sigma(l)}^\alpha$ on a cut becomes $LC-CL$ with $L=S_l^\alpha$ Hermitian. For a cut bond, adding $6I$ to its energy gives one half the sum of squared Hilbert–Schmidt norms of $LC-CL-bC$, with $b=b_i$ on the $z$ component and zero otherwise.
 
-Put $P=(CC^*)^{1/2}$, $Q=(C^*C)^{1/2}$. Then
+Put $P=(CC^{\ast})^{1/2}$, $Q=(C^{\ast}C)^{1/2}$. Then
 
 $$
- \|LC-CL-bC\|_{\rm HS}^2
- \ge \tfrac12\big(\|LP-PL\|_{\rm HS}^2+\|LQ-QL\|_{\rm HS}^2\big).
+ \Vert LC-CL-bC\Vert_{\rm HS}^2
+ \ge \tfrac12\big(\Vert LP-PL\Vert_{\rm HS}^2+\Vert LQ-QL\Vert_{\rm HS}^2\big).
 $$
 
-In a singular value decomposition $C=U\operatorname{diag}(s_i)V_0^*$ put $A=U^*LU$, $B=V_0^*LV_0$. Each pair $i<j$ contributes excess $2s_i s_j|A_{ij}-B_{ij}|^2$. The diagonal contribution is nonnegative. The left and right internal energies on $C$ agree in sum with the average of the two reflected trials with matrices $P,Q$. To see this, the two marginal matrices are $CC^*$ and $(C^*C)^{\mathsf T}$. The $P$ trial copies the left half to the right, reversing the internal fields under time reversal. The $Q$ trial copies the right half to the left with the same reversal. The copy has the same internal expectation as the retained half because its marginal is the transposed matrix in the reflected basis. Both crossing fields are set to zero. The cut estimate therefore bounds the average of the trial energies by the original ground energy at the minimizing fields.
+In a singular value decomposition $C=U\mathrm{diag}(s_i)V_0^{\ast}$ put $A=U^{\ast}LU$, $B=V_0^{\ast}LV_0$. Each pair $i<j$ contributes excess $2s_i s_j|A_{ij}-B_{ij}|^2$. The diagonal contribution is nonnegative. The left and right internal energies on $C$ agree in sum with the average of the two reflected trials with matrices $P,Q$. To see this, the two marginal matrices are $CC^{\ast}$ and $(C^{\ast}C)^{\mathsf T}$. The $P$ trial copies the left half to the right, reversing the internal fields under time reversal. The $Q$ trial copies the right half to the left with the same reversal. The copy has the same internal expectation as the retained half because its marginal is the transposed matrix in the reflected basis. Both crossing fields are set to zero. The cut estimate therefore bounds the average of the trial energies by the original ground energy at the minimizing fields.
 
 Each trial must attain the global minimum. The two numbers of nonzero fields average to the number of nonzero internal fields, strictly less than the original support size. This contradicts minimality. Consequently $H(b)\ge E_0 I$ for every $b$. In sector $M=w$ take all $b_i=2w/N$ to obtain $E_w\ge E_0+2w^2/N$. This finishes (1). In particular the magnetic argument alone would leave the energy of a further singlet unspecified.
 

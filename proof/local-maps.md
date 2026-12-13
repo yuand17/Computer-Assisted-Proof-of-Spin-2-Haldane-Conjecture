@@ -12,19 +12,19 @@ Write $w$ for the product of site binomials and $W$ for its diagonal matrix. For
 
 Compare [the trial decoder](../verification/research/integer-spin/2026-12-01_yuand17_ad16b1b8/workers/variational/stationary_trial.py) with [stationary_recheck.py](../verification/research/integer-spin/2026-12-12_yuand17_2236626c/workers/review/stationary_recheck.py), lines 27–70. Because the repeated spins in [the trial](../verification/research/integer-spin/2026-12-10_yuand17_10de5579/workers/field26/energy/trial_further.json) are sorted, the row-first decoder consumes precisely the same allowed multiplicity blocks $M_{jl}$ in both implementations.
 
-Use binary monomials $x^a y^{2l-a}$ with $J_+=x\partial_y$, $J_-=y\partial_x$. The second decoder applies $(\partial_x\partial_{y'}-\partial_y\partial_{x'})^t$ with $t=2+l-j$ to a degree-four and a degree-$2l$ monomial and then identifies the variables. The determinant of derivatives commutes with simultaneous rotations. Thus its angular array obeys the first decoder's generator recursions. At physical digit four and input digit zero only the positive term survives. The highest entry and primitive greatest-common-divisor normalization fix the sign and scale. With $D_l(q)=\binom{2l}{l+q}$ the orthonormal tensor entry for $m=a-2$ is
+Use binary monomials $x^a y^{2l-a}$ with $J_+=x\partial_y$, $J_-=y\partial_x$. The second decoder applies $(\partial_x\partial_{y'}-\partial_y\partial_{x'})^t$ with $t=2+l-j$ to two monomials of degrees four and $2l$ and then identifies the variables. The determinant of derivatives commutes with simultaneous rotations. Thus its angular array obeys the first decoder's generator recursions. At physical digit four and input digit zero only the positive term survives. The highest entry and primitive greatest-common-divisor normalization fix the sign and scale. With $D_l(q)=\binom{2l}{l+q}$ the orthonormal tensor entry for $m=a-2$ is
 
 $$
  A_m(j,q+m;l,q)=
- \frac{G_j M_{jl}G_l^{-1}}{10^{16}}\,
+ \frac{G_j M_{jl}G_l^{-1}}{10^{16}}\enspace
  P_a^{jl}(j+q+m,l+q)\sqrt{\frac{\binom4a D_l(q)}{D_j(q+m)}} .
 $$
 
 Here $P_a^{jl}$ is that primitive angular array. The sum of the squared angular factors for fixed output row is independent of the row by covariance, as also checked in `one`. Denote it by $c_{jl}$. The factor $\sqrt{c_{jl}}$ enters the normalized multiplicity leg once. The angular factor in [magnetic.py](../verification/research/integer-spin/2026-12-12_yuand17_2236626c/workers/energy/magnetic.py), lines 164–175, divides by this same factor.
 
-For a word $u$ of site digits, let $A_u=\prod_i A_{u_i-2}$ in spatial order. The periodic amplitude is $\operatorname{Tr}A_u$, so the similarities cancel exactly. Vectorization gives the insertion $\Phi_O(X)=\sum_{u,v}O_{vu}A_uXA_v^\dagger$ and squared trial norm $\operatorname{Tr}(T^N)$ with $T=\Phi_I$ on one site. The trace counts all virtual matrix coordinates. No averaging over physical words occurs.
+For a word $u$ of site digits, let $A_u=\prod_i A_{u_i-2}$ in spatial order. The periodic amplitude is $\mathrm{Tr}\ A_u$, so the similarities cancel exactly. Vectorization gives the insertion $\Phi_O(X)=\sum_{u,v}O_{vu}A_uXA_v^\dagger$ and squared trial norm $\mathrm{Tr}(T^N)$ with $T=\Phi_I$ on one site. The trace counts all virtual matrix coordinates. No averaging over physical words occurs.
 
-For the angular reduction see [core.py](../verification/research/integer-spin/2026-12-12_yuand17_2236626c/workers/energy/core.py), lines 53–74 and 180–249, and [integer_blocks.py](../verification/research/integer-spin/2026-12-12_yuand17_2236626c/workers/energy/integer_blocks.py), lines 63–129. The raising commutator on the spin-$s$ highest diagonal gives the entries
+For the angular reduction see [core.py](../verification/research/integer-spin/2026-12-12_yuand17_2236626c/workers/energy/core.py), lines 53–74 and 180–249, and [integer_blocks.py](../verification/research/integer-spin/2026-12-12_yuand17_2236626c/workers/energy/integer_blocks.py), lines 63–129. The raising commutator on the highest diagonal for spin $s$ gives the entries
 
 $$
  u(q)=\frac{\binom{j+k-s}{k+q}}{\sqrt{D_j(q+s)D_k(q)}},
@@ -33,7 +33,7 @@ $$
 
 Its squared norm is $g_{jk}$. At $q=-k$ only the numerator equals one. The input binomial denominators cancel against the two incoming Kraus factors, and the output denominator cancels when extracting the coefficient. Thus the radical contains $g_{jk}/(g_{lh}c_{jl}c_{kh})$ for input $(l,h)$. Transposition and the virtual half-turn send $q$ to $-q-s$ with phase $(-1)^{j+k-s}$. The two orbit entries have equal norm. Folding adds the reversed input only for a two-element orbit and multiplies by the square root of output over input orbit size. Fixed points have parity $(-1)^s$. The [geometry log](../verification/research/integer-spin/2026-12-12_yuand17_2236626c/results/primary/logs/geom.log) covers all 42 labels with total magnetic count $1573^2$.
 
-In `core.py` lines 95–148, $G_j$ is the frozen matrix on the $2^{-120}$ grid. The two inverse updates use denominator $p b^2$ for prior denominators $p,b$. The bound $\eta=\max_j\|I-G_jH_j\|_F<2^{-120}$ implies invertibility. For $\widetilde B_{jl}=\sqrt{c_{jl}}G_jM_{jl}H_l/10^{16}$ the exact leg is $\widetilde B_{jl}(G_lH_l)^{-1}$. Using the checked norm below 64, and at most 43 rows and columns, the stored integer leg divided by $2^{128}$ has error at most $64\eta/(1-\eta)+43\cdot2^{-128}<2^{-110}$ in Frobenius norm.
+In `core.py` lines 95–148, $G_j$ is the frozen matrix on the $2^{-120}$ grid. The two inverse updates use denominator $p b^2$ for prior denominators $p,b$. The bound $\eta=\max_j\Vert I-G_jH_j\Vert_F<2^{-120}$ implies invertibility. For $\widetilde B_{jl}=\sqrt{c_{jl}}G_jM_{jl}H_l/10^{16}$ the exact leg is $\widetilde B_{jl}(G_lH_l)^{-1}$. Using the checked norm below 64, and at most 43 rows and columns, the stored integer leg divided by $2^{128}$ has error at most $64\eta/(1-\eta)+43\cdot2^{-128}<2^{-110}$ in Frobenius norm.
 
 ## Positive maps on the full virtual space
 
@@ -41,7 +41,7 @@ For the cone tests `scalar_transfer.legs` further divides each stored integer by
 
 At the lowest output row the terminal magnetic number for two digits is $4-a-b-j$. Its binomial weight stays constant on every exchange transition. The two physical binomials make the first gauge above self-adjoint in the weighted product. This explains the placement of the weights and the application of one bond on each side for $Y^2$ in `scalar_transfer.table`. In [positive_abs.py](../verification/research/integer-spin/2026-12-12_yuand17_2236626c/workers/review/positive_abs.py), lines 10–58, the eigenvalues of $2h$ are $e_r=r(r+1)-12$ for $r=0,\ldots,4$, from the two-site total spin square. The polynomial projectors are checked for their eigenvalue, scaled idempotence, rank and sum. With common multiplier $s$ and $H=10^{14}$ the weight $\sum_r|H\kappa+He_r/2|^m P_r$ represents $sH^m|Y|^m$ in this same gauge. For $m=2$ the full path Gram arrays must agree with the weighted two-sided construction up to $s$.
 
-For $O\ge0$ a factorization of $O$ gives Kraus operators for $\Phi_O$. Thus $\Psi=\Phi_O^*\Phi_O$ preserves positive order. Covariance preserves scalar blocks in both directions. Writing $A_p$ for the integer path product and $B_p=\sum_t G_{pt}A_t$ for the Gram combination, [positive_cone.py](../verification/research/integer-spin/2026-12-12_yuand17_2236626c/workers/review/positive_cone.py), lines 9–25 and 43–63, computes
+For $O\ge0$ a factorization of $O$ gives Kraus operators for $\Phi_O$. Thus $\Psi=\Phi_O^{\ast}\Phi_O$ preserves positive order. Covariance preserves scalar blocks in both directions. Writing $A_p$ for the integer path product and $B_p=\sum_t G_{pt}A_t$ for the Gram combination, [positive_cone.py](../verification/research/integer-spin/2026-12-12_yuand17_2236626c/workers/review/positive_cone.py), lines 9–25 and 43–63, computes
 
 $$
  Y_j=\sum_{l,p} A_p X_l B_p^{\mathsf T},
@@ -53,21 +53,21 @@ The scalar-block inner product has weight $2j+1$. For forward denominator $d$ th
 
 Consequently $\Psi(X)\le b^2X$ for a positive definite $X$ on the full virtual space. The maximal eigenvalue of this Hilbert–Schmidt self-adjoint positive semidefinite map admits a Hermitian eigenmatrix by taking Hermitian parts. Bounding that eigenmatrix between $\pm cX$ and iterating proves the norm bound $b$ for the original map. No location of the maximal singular vector is presumed.
 
-The [ordinary and squared tests](../verification/research/integer-spin/2026-12-12_yuand17_2236626c/results/primary/logs/cone.log) report $1.01,4.2$ and the [absolute test](../verification/research/integer-spin/2026-12-12_yuand17_2236626c/results/primary/logs/abs.log) reports $1.04,4.2$. One can restore the legs without a separate marginal estimate. For a unit vector $u$, the rank-one positive matrix $\widehat A_m uu^\dagger\widehat A_m^\dagger$ lies below $\widehat T(uu^\dagger)$, whose Frobenius norm is at most $1.01$. Thus $\|\widehat A_m\|^2\le1.01$, and the exact and approximate Kraus norms are below two. Telescoping a word pair costs at most $5^{2n}162(2n)3^{2n-1}2^{-100}<10^{-20}$ for $n=1,2$. The exact induced Hilbert–Schmidt norms therefore obey
+The [ordinary and squared tests](../verification/research/integer-spin/2026-12-12_yuand17_2236626c/results/primary/logs/cone.log) report $1.01,4.2$ and the [absolute test](../verification/research/integer-spin/2026-12-12_yuand17_2236626c/results/primary/logs/abs.log) reports $1.04,4.2$. One can restore the legs without a separate marginal estimate. For a unit vector $u$, the rank-one positive matrix $\widehat A_m uu^\dagger\widehat A_m^\dagger$ lies below $\widehat T(uu^\dagger)$, whose Frobenius norm is at most $1.01$. Thus $\Vert\widehat A_m\Vert^2\le1.01$, and the exact and approximate Kraus norms are below two. Telescoping a word pair costs at most $5^{2n}162(2n)3^{2n-1}2^{-100}<10^{-20}$ for $n=1,2$. The exact induced Hilbert–Schmidt norms therefore obey
 
 $$
- \|T\|\le1.011,\qquad \|\Phi_{|Y|}\|\le1.041,\qquad \|\Phi_{Y^2}\|\le4.201 .
+ \Vert T\Vert\le1.011,\qquad \Vert\Phi_{|Y|}\Vert\le1.041,\qquad \Vert\Phi_{Y^2}\Vert\le4.201 .
 $$
 
 ## Physical norm bounds and omitted insertions
 
-For $X=U|X|$ and $Z=V|Z|$, put $L_a=|Z|^{1/2}V^\dagger A_aU|X|^{1/2}$ and $R_b=|Z|^{1/2}A_b|X|^{1/2}$. The Hilbert–Schmidt pairing is $\sum_{a,b}O_{ba}\langle R_b,L_a\rangle$. For $O=PMQ$ with $P,Q$ Hermitian, multiplying the two families by $Q,P$ gives squared norms $\operatorname{Tr}|Z^\dagger|\Phi_{Q^2}(|X^\dagger|)$ and $\operatorname{Tr}|Z|\Phi_{P^2}(|X|)$. Cauchy–Schwarz gives
+For $X=U|X|$ and $Z=V|Z|$, put $L_a=|Z|^{1/2}V^\dagger A_aU|X|^{1/2}$ and $R_b=|Z|^{1/2}A_b|X|^{1/2}$. The Hilbert–Schmidt pairing is $\sum_{a,b}O_{ba}\langle R_b,L_a\rangle$. For $O=PMQ$ with $P,Q$ Hermitian, multiplying the two families by $Q,P$ gives squared norms $\mathrm{Tr}\ |Z^\dagger|\Phi_{Q^2}(|X^\dagger|)$ and $\mathrm{Tr}\ |Z|\Phi_{P^2}(|X|)$. Cauchy–Schwarz gives
 
 $$
- \|\Phi_{PMQ}\|\le\|M\|_{\rm op}\sqrt{\|\Phi_{P^2}\|\|\Phi_{Q^2}\|}.
+ \Vert\Phi_{PMQ}\Vert\le\Vert M\Vert_{\rm op}\sqrt{\Vert\Phi_{P^2}\Vert\Vert\Phi_{Q^2}\Vert}.
 $$
 
-Choosing $P=Q=|Y|^{1/2}$ and $M=\operatorname{sgn}Y$ controls the indefinite insertion. Choosing identities on $n$ sites gives $\|\Phi_M\|\le1.011^n\|M\|_{\rm op}$. For a word of $k\ge2$ visits to $\ell$ consecutive bonds, take its first and last factors as $P,Q$. Each squared insertion leaves $\ell-1$ identity sites. The middle norm is at most $9^{k-2}$. Thus the bounds in [recheck.py](../verification/research/integer-spin/2026-12-12_yuand17_2236626c/workers/long2/recheck.py), lines 33–46, are valid after counting onto words and dividing by $k!$. Order reversal pairs the words, so their sum preserves transpose parity.
+Choosing $P=Q=|Y|^{1/2}$ and $M=\mathrm{sgn}\ Y$ controls the indefinite insertion. Choosing identities on $n$ sites gives $\Vert\Phi_M\Vert\le1.011^n\Vert M\Vert_{\rm op}$. For a word of $k\ge2$ visits to $\ell$ consecutive bonds, take its first and last factors as $P,Q$. Each squared insertion leaves $\ell-1$ identity sites. The middle norm is at most $9^{k-2}$. Thus the bounds in [recheck.py](../verification/research/integer-spin/2026-12-12_yuand17_2236626c/workers/long2/recheck.py), lines 33–46, are valid after counting onto words and dividing by $k!$. Order reversal pairs the words, so their sum preserves transpose parity.
 
 ## The 22 physical tables and their use
 

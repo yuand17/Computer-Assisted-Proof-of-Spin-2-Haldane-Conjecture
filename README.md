@@ -14,7 +14,7 @@ We prove that the spin-2 antiferromagnetic Heisenberg chain has a unique ground 
 
 $$
 \boxed{\displaystyle
-\inf_{\substack{n\ge4\\n\ \mathrm{even}}}
+\inf_{n\ge 4,\ n\ \mathrm{even}}
 \bigl(E_1(n)-E_0(n)\bigr)>\frac{J}{6200}.}
 $$
 
@@ -119,7 +119,7 @@ Set $h_n=H_n/J$ and take $K=4.76124821542906$ exactly. We add the same constant 
 
 $$
 G_n=h_n+nKI,\qquad
-x_n=\min\operatorname{spec}G_n,\qquad F_n(t)=\operatorname{Tr} e^{-tG_n}.
+x_n=\min\mathrm{spec}(G_n),\qquad F_n(t)=\mathrm{Tr}\exp(-tG_n).
 $$
 
 The $x_n$ are shifted **total energies**. The trace includes the ground state and every excited state with its multiplicity.
