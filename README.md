@@ -36,7 +36,7 @@ Here $E_0(n)$ and $E_1(n)$ are the two lowest eigenvalues of the full $5^n$-dime
 
 **A note on the exposition**
 
-The current nature-language manuscripts rely heavily on detailed, model-specific numerical certificates for finite systems. We are aware that these technical details can obscure the underlying physical intuition and make it difficult to see which aspects of the proof may generalize to other quantum many-body systems.
+The current natural-language manuscripts rely heavily on detailed, model-specific numerical certificates for finite systems. We are aware that these technical details can obscure the underlying physical intuition and make it difficult to see which aspects of the proof may generalize to other quantum many-body systems.
 
 We are actively working to distill the essential ideas, simplify the argument, and develop a more transparent and physically intuitive presentation of the proof. We hope to share a revised exposition here as soon as possible.
 
