@@ -34,6 +34,14 @@ Here $E_0(n)$ and $E_1(n)$ are the two lowest eigenvalues of the full $5^n$-dime
 | **Complete analytic proof in Lean** | [`SpinTwoRing.periodic_gap`](lean/SpinTwoRing.lean#L87-L105) starts with the explicit spin matrices, positive exchange and four finite inequalities. It proves the strict uniform bound, including the spectral comparisons and the induction over all even lengths. |
 | **Numerical certificates** | A [CPU checker](certificates/full_check.py) verifies all four inequalities from trial data and proposed vectors. The [reference calculation](verification/README.md) provides a second implementation. Both passed every required comparison. |
 
+**A note on the exposition**
+
+The current nature-language manuscripts rely heavily on detailed, model-specific numerical certificates for finite systems. We are aware that these technical details can obscure the underlying physical intuition and make it difficult to see which aspects of the proof may generalize to other quantum many-body systems.
+
+We are actively working to distill the essential ideas, simplify the argument, and develop a more transparent and physically intuitive presentation of the proof. We hope to share a revised exposition here as soon as possible.
+
+In the meantime, the numerical certificates and the Lean proof have been independently checked, and the verification procedures are fully reproducible using the instructions below.
+
 ## Reproduce the result
 
 Start from a fresh checkout. All commands in this section run from the repository root.
